@@ -25,6 +25,9 @@ The faith bleeds at its edges into the **[[_Elven Faith and the Fae|Elven tradit
 
 The Empire's annexation of Aldari land is, in this faith's terms, *blasphemy*: Elda owns the land, and Armisian deed-law treating it as chattel is heresy the Eldamothren are counting.
 
+## The Old King
+The Aldari founding legend is that of **Roderic**, who united the tribes with a Crown, drove back the goblinoids of the north, and became their only king, until the Crown broke. See [[The Shattered Crown]] and [[The Shattered Keep]]. The goblinoids of the north are still there: see [[The Wildlands]].
+
 ## Hooks (GM)
 - The Aldari are this campaign's quiet powder keg: a subjugated, longer-rooted people whose grievance the Empire has never taken seriously. *(See [[Timeline (Armis)]] for what they eventually do about it.)*
 - **[[Athregal]]**, watching the Empire's ambitions grow, may find more sympathy with the conquered Aldari than with Armis itself — a thread worth seeding early.

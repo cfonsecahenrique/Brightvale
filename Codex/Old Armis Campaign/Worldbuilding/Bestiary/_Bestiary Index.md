@@ -10,6 +10,7 @@ The curses, servants and spawn the gods left behind when they withdrew. See **[[
 - **[[The Gorgon Ysmene]]**: the mother whose prayer for vengeance was answered, in the [[The Garden of Stone|Garden of Stone]].
 
 ## Other Creatures
+- **[[Beasts of the Wildlands]]**: trolls, bog-hags, winter wolves and the Wild Hunt of the northern bog and tundra.
 - **[[Glacier Giants]]**: the ice-borne enemy of [[Athregal]].
 - **[[Marvels and Beasts]]**: the Pliny-style catalogue of the age's wonders.
 

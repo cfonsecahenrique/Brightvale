@@ -8,7 +8,7 @@
 > Name: **Azhdašar** (anglicised *Azhdashar*) — from the old Ziramati for "Dragon-Sovereign." To her people it is not a name but a *fact*, the way fire is a fact.
 
 ## Overview
-**Azhdašar** is the Ancient Red Dragon who rules the crimson empire of **[[Ziramat]]** — not as a distant patron but as its literal **god-queen**, throned in the deep red heart of its greatest cliff-city. The **[[Ziramati Dragonkin]]** are reckoned her **brood and lesser kin**: their blood, their cliff-carved civilisation, and their strange Aetherweaving all trace back, in their own telling, to her. She is the axis the entire empire turns upon, and has been for as long as any record reaches.
+**Azhdašar** is the Ancient Red Dragon who rules the crimson empire of **[[Ziramat]]** — not as a distant patron but as its literal **god-queen**, throned in the temple-city of **[[Asharhadae]]**, built into a tall peak of the Red Mountains. The **[[Ziramati Dragonkin]]** are reckoned her **brood and lesser kin**: their blood, their cliff-carved civilisation, and their strange Aetherweaving all trace back, in their own telling, to her. She is the axis the entire empire turns upon, and has been for as long as any record reaches.
 
 ## Daughter of the World-Mother
 Ziramati faith names Azhdašar a **Dragon-Goddess**: one of the **five dragon offspring** of the primordial creator **[[Tiamat|Tiamat, the World-Mother]]**, each set to dominate a portion of the world Tiamat made. Azhdašar's portion is the **[[The Topaz Sea]]** and the bay of [[Ziramat]]. Her **four siblings** are lost to knowledge — where they rule, sleep, or have fallen, none can say (see [[Tiamat]]). To rule beside a living scion of the World-Mother is the bedrock of Ziramati identity.
@@ -19,8 +19,8 @@ Azhdašar is a **[[Primordial Dragons|primordial dragon]]** — not a mere great
 ## A Matriarchal Empire
 Ziramat is a **matriarchy**, and Azhdašar is its apex and its template. Descent, authority, and the priesthood pass through the female line; the great cliff-cities are governed by matriarchs and dragon-blooded daughters who answer, ultimately, to the Crimson Mother. To be of Azhdašar's brood is the root of all status, and her daughters and grand-daughters form the empire's true aristocracy.
 
-## The Five Archon Priests
-Azhdašar rules supreme but remote — a god-queen throned in the deep red heart of her greatest cliff-city, not a day-to-day administrator. The machinery of the empire is held together by her **[[The Archon Priests|five Archon Priests]]**: the scaled high-clergy who govern its cities, its temples, and its dragon-rites in her name. Remove the Archons, Imperial intelligence reasons, and the Crimson Empire stumbles — which makes them, not the unreachable queen, the first targets of any Armisian move to break Ziramat from within.
+## The Dragonspeakers
+Azhdašar rules supreme but remote. She dwells in **[[Asharhadae]]**, deep in the Red Mountains, and though she sometimes — rarely — flies and travels within the Empire, her power is exerted chiefly through the **[[The Dragonspeakers|Dragonspeakers]]**: a Magii class of spiritual, aetherweaving sages who advise the local governors, chieftains, and generals and ensure the **Will of the Dragon** is enforced. Remove the Dragonspeakers, Imperial intelligence reasons, and the Crimson Empire stumbles — which makes them, not the unreachable queen, the first targets of any Armisian move to break Ziramat from within.
 
 ## The Unwaning Reign
 Where **[[An'Hiseret]]**'s god-princes stretched their lives across centuries with necromancy, Azhdašar has simply *endured* — an apex predator of deep time who has outlasted dynasties, droughts, and the rise and fall of neighbours the Ziramati no longer have names for. Her age is not measured; it is assumed. To her people, a world without Azhdašar is as unthinkable as a world without the sun.
@@ -40,4 +40,4 @@ A primordial dragon may recognise a primordial thing. The Ziramati name for **[[
 - **Stat block:** generate with the `generate-daggerheart-adversary` skill when needed — a solo, legendary-tier threat, not a fight the party simply *wins*.
 
 ---
-**Related:** [[Ziramat]] · [[Ziramati Dragonkin]] · [[Adamantis]] · [[Plot Hooks]]
+**Related:** [[Ziramat]] · [[Asharhadae]] · [[The Dragonspeakers]] · [[Ziramati Dragonkin]] · [[Adamantis]] · [[Plot Hooks]]
