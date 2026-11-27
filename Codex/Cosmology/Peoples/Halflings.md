@@ -11,7 +11,7 @@
 - Their burrow-homes and their **oral tradition** both date from that age. Their songs are the most intimate memory of the Falling Sky that any people keeps (the Elves' account is fuller), and they form the oldest layer of the **Concordance**.
 
 ## The oldest friends of the Fae
-- After **the Return** (about 24,000 years before the Apostasy, the same pass as the Falling Sky), the Archfae found the halflings living quietly near the thresholds of their valleys: small, harmless farmers, the kind of "naive peoples" the Fae enjoy. See [[The Faewild]].
+- After **the Return** (about 23,000 years before the Apostasy, soon after the Falling Sky), the Archfae found the halflings living quietly near the thresholds of their valleys: small, harmless farmers, the kind of "naive peoples" the Fae enjoy. See [[The Faewild]].
 - The friendship never needed a formal Pact, unlike the Lesser Elves of Eldion (the Good Neighbours). The Elves **negotiate** with the Fae; the halflings are simply **neighbours**.
 - The friendship has lasted so long that a trace of **lent fae aether** runs through halfling families. This is the source of **halfling luck**: not a magic of their own, but a small, inherited gift, in the way that fae-blooded elves carry a trace of the old high sensitivity.
 - In Brightvale, halflings still keep the Fae from fading with communal storytelling, and carry much of the Concordance in song, seasonal ritual and the names of days and weather.

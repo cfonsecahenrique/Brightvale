@@ -27,7 +27,7 @@
 - At some point a **Pact** was formed between the Fae and the **Lesser Elves** of ancient grove-enclaves such as **Eldion**, who are called the **Good Neighbours** under it.
 - They became the **Protectors of the Thresholds**.
 - In return, the two peoples exchange frequent diplomatic visits, and the Fae bestow significant **aether power** on the enclaves' **Druidic leaders**.
-- The Pact was formed about **20,000 years before the Apostasy**, after the Return, during the **Demon War**. *(proposed)* The grove-enclaves held out against demons with the Fae's help, and the Pact is what held them together.
+- The Pact was formed about **22,000 years before the Apostasy**, after the Return, during the **Demon War**. It sets how Fae, elves and halflings live together, and through it the Fae helped mortals fight the Demon War. *(proposed)* The grove-enclaves held out against demons with the Fae's help, and the Pact is what held them together.
 
 ## The halflings
 - The **halflings** of the Medessos valleys are the Fae's **oldest friends**: neighbours since the Return, with no formal Pact. The Elves negotiate with the Fae; the halflings are simply neighbours. Lent fae aether in halfling families is the source of **halfling luck**. See [[Halflings]].

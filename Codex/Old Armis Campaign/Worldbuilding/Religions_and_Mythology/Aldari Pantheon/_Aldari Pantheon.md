@@ -33,9 +33,9 @@ Where Elda is the sovereign and the earth, the lesser powers of the Aldari faith
 
 | Power | Domains | Character |
 |---|---|---|
-| **Waldher** *(the Green Lord)* | Hunt, forest, the wild, the beast | Elda's consort in the warm season; the untamed world's personification. He is present but not sovereign — and disappears into the dark half of the year, which the Aldari mark as a mourning. |
-| **Grasberin** *(the Bone-Keeper)* | The honored dead, barrows, memory | Tends the dead in Elda's earth; summoned at grave-rites and the winter ancestor-feast. He does not judge the dead — the Armisian notion of soul-weighing at [[Eanna]]'s threshold is alien to the Aldari. Grasberin only *keeps*. |
-| **Donnershand** *(the Storm-Son)* | War, thunder, lightning | Elda's most rebellious child — storms and battle are his. Aldari war-chiefs invoke Donnershand before a raid; the clan-mother still has the final word on whether the war is righteous. Thunder without her blessing is just noise. |
+| **Waldar** *(the Green Lord)* | Hunt, forest, the wild, the beast | Elda's consort in the warm season; the untamed world's personification. He is present but not sovereign — and disappears into the dark half of the year, which the Aldari mark as a mourning. |
+| **Marwos** *(the Bone-Keeper)* | The honored dead, barrows, memory | Tends the dead in Elda's earth; summoned at grave-rites and the winter ancestor-feast. He does not judge the dead — the Armisian notion of soul-weighing at [[Eanna]]'s threshold is alien to the Aldari. Marwos only *keeps*. |
+| **Doinnean** *(the Storm-Son)* | War, thunder, lightning | Elda's most rebellious child — storms and battle are his. Aldari war-chiefs invoke Doinnean before a raid; the clan-mother still has the final word on whether the war is righteous. Thunder without her blessing is just noise. |
 | **The Spinners** | Fate, the thread of a life, death-in-its-time | Three ancient women who sit at Elda's feet and weave — or cut — the threads of lives. They are observed rather than worshipped; the Aldari do not pray to the Spinners for fate-change, only to Elda to be granted a worthy thread to run. |
 
 ---
@@ -67,13 +67,13 @@ This is a political failure as much as a cultural one. Every Armisian deed-title
 |---|---|---|
 | **Elda** | **Eanna** | Armisian (arrived god) |
 | **Erde** *(the later synthesis)* | Elda joined with **Terra** | Armisian (here-born) |
-| **Donnershand** *(the Storm-Son)* | **Skolgrim**, the Shield-Breaker | Athregalian (here-born) |
-| **Grasberin** *(the Bone-Keeper)* | **Valdrun**, the Doom-Reader | Athregalian (here-born) |
-| **The Spinners** | Forgotten Athregalian fate-gods, the sisters of Valdrun | Athregalian (here-born) |
-| **Waldher** *(the Green Lord)* | A here-born child of Daeghom | The forgotten god's line |
+| **Doinnean** *(the Storm-Son)* | **Skallagrim**, the Shield-Breaker | Athregalian (here-born) |
+| **Marwos** *(the Bone-Keeper)* | **Valki**, the Doom-Reader | Athregalian (here-born) |
+| **The Spinners** | Forgotten Athregalian fate-gods, the sisters of Valki | Athregalian (here-born) |
+| **Waldar** *(the Green Lord)* | A here-born child of Daeghom | The forgotten god's line |
 | **Daeghom** | Unknown to the Aldari: the **Green Father**, an arrived god of the hunt, the wild and the open road | Arrived god, forgotten by both pantheons |
 
-- **Daeghom** *(working domain)* is the oldest god behind the faith. Neither the Armisians nor the Dwarves still remember him. Only his child, Waldher, is still worshipped, as Elda's warm-season consort.
+- **Daeghom** *(working domain)* is the oldest god behind the faith. Neither the Armisians nor the Dwarves still remember him. Only his child, Waldar, is still worshipped, as Elda's warm-season consort. Daeghom was a **friend of the Fae**, and all the arrived gods behind the Aldari faith had good relations with the Elves and the Fae.
 - Why the Aldari have such a mix: they lived between **Armis** and **Athregal**, and borrowed what they wanted from each.
 
 ## Hooks (GM)
@@ -82,7 +82,7 @@ This is a political failure as much as a cultural one. Every Armisian deed-title
 - **The Eldamothren as intelligence network.** Grove-keepers travel between clans freely, pass information, and are not obviously combatants — they are the Aldari's covert infrastructure. An [[The Armisian Empire|Empire]] that doesn't recognise female religious authority won't notice them as a threat until it's too late.
 - **Eichenholt as a crisis point.** The joint Aldari-elf grove is sacred to both peoples; threatening or desecrating it will unite them in a way no military campaign has managed.
 - **The Bone-Keeper and displaced ancestors.** A ruined Aldari barrow in Armisian territory means displaced honored dead — a wrong that demands redress in Aldari law. Families do not forget.
-- **Waldher's disappearance.** The Green Lord is absent in winter, which the Aldari mark as a time of mourning. A prolonged absence — an endless winter, a dying forest — would be read as Elda's grief made manifest. Something has gone wrong.
+- **Waldar's disappearance.** The Green Lord is absent in winter, which the Aldari mark as a time of mourning. A prolonged absence — an endless winter, a dying forest — would be read as Elda's grief made manifest. Something has gone wrong.
 
 ---
 
@@ -104,7 +104,7 @@ Over the six centuries of the Cold Centuries, the eleven remaining gods of the [
 
 Three schools of interpretation emerge, and all three coexist:
 
-- **The Servant school** — the other gods are real, but they serve Erde as Waldher and Donnershand serve Elda. [[Thalassos]] is Erde's voice on the water; [[Aetheon]] is her arm in battle; [[Kalvris]] her foot in the marketplace. Their temples stand and their names are spoken, but every rite ends with acknowledgment of the one from whom all flows.
+- **The Servant school** — the other gods are real, but they serve Erde as Waldar and Doinnean serve Elda. [[Thalassos]] is Erde's voice on the water; [[Aetheon]] is her arm in battle; [[Kalvris]] her foot in the marketplace. Their temples stand and their names are spoken, but every rite ends with acknowledgment of the one from whom all flows.
 - **The Envoy school** — the gods are divine messengers sent by Erde into the world to tend her domains. They are her hands, not independent powers. Popular among former Armisian civic priests: it preserves the structure of temple life while repositioning authority upward.
 - **The Facets school** — the gods are expressions of Erde's singular divine nature, not separate beings but the goddess seen through different lenses. The most theologically radical reading, trending toward outright monotheism; most common in the Aldari heartland, least welcome among former Armisian elites who liked their patron gods distinct and personal.
 

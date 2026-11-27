@@ -22,7 +22,7 @@ Mammoths [mammoth], woolly rhinoceroses [woolly rhinoceros], giant elk [giant el
 Harpies, griffons or hippogriffs, wyverns, manticores, chimeras, stone giants (lower slopes only), rocs on the deepest peaks.
 
 ## The Bog Bodies
-The peat preserves what falls into it. The Aldari bury their honoured dead in barrows under Grasberin, the Bone-Keeper, and the goblinoids and earlier peoples sank their dead, their war-captives and their offerings into the bog. Some of those dead are not at rest.
+The peat preserves what falls into it. The Aldari bury their honoured dead in barrows under Marwos, the Bone-Keeper, and the goblinoids and earlier peoples sank their dead, their war-captives and their offerings into the bog. Some of those dead are not at rest.
 
 - **What they are:** a drowned war-host, a sacrificed chief, a hag's collection. Choose a **unique flavour** (vampiric thirst, a drowned guard, a hag's puppet) so that they are not generic undead.
 - **Suggested stat blocks:** wights, specters, ghouls, mummies (peat-tanned), or a vampire. A few, not hundreds.

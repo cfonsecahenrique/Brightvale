@@ -7,7 +7,7 @@ The gods of **[[The Armisian Empire]]** — a **Bronze Age Mediterranean** faith
 ---
 
 ## The Three
-> **GM truth.** The Three are **arrived gods**, who left with the Departure (Eanna only pretended to; see [[_The Goddess — GM Truth]]). The Ten are **here-born gods** (Divine Offspring), not demigods; the Armisians remember only ten, but there were many more, now forgotten. **Anaru** is also the Orcs' **Tenghar**, the Endless Sky, who shaped the Orcs. See Cosmology: [[The Gods]].
+> **GM truth.** The Three are **arrived gods**, who left with the Departure (Eanna only pretended to; see [[_The Goddess — GM Truth]]). The Ten are **here-born gods** (Divine Offspring), not demigods; the Armisians remember only ten, but there were many more, now forgotten. **Anaru** is also the Orcs' **Tenghar**, the Endless Sky, who shaped the Orcs. **Thalassos** is one of the **Dissenters** (the Deep Court). Parentage *(proposed)*: Anaru fathered Setharis and the Orcs' Aoi; Thalassos fathered Kalvris and Aetheon; Eanna bore Aelun and Elennē; and **Aster, the Dawnfather** (see Brightvale) is a child of both Anaru and Eanna. See Cosmology: [[The Gods]].
 
 
 The cosmos, in Armisian theology, was divided at the beginning between three siblings — sky, sea, and the dark beneath the earth. Every other god serves, attends, or answers to one of these three domains. The Three are not merely the strongest gods; they are the shape of the world itself.

@@ -10,6 +10,8 @@ Faith in Brightvale is not a single doctrine. It is a spectrum of belief centred
 
 The dominant position, held by the [[Caretakers of the Beacon]] and a significant portion of the common population. The Beacon is the literal residue of the Dawnfather's divine sacrifice — sacred fire, holy beyond mortal comprehension. Its flickering is not a mechanical failure; it is a **sign of displeasure**, a divine response to the sins or failings of the Enduring. To study it, to tamper with it, to treat it as a mechanism rather than a miracle, is blasphemy. 
 
+> **GM truth (see Cosmology: [[The Gods]]).** The Dawnfather's true name is **Aster**, a Divine Offspring born to the arrived gods **Anaru** and **Eanna**. *(proposed)*
+
 The faithful weathered famines with prayer. They will weather the flickering the same way.
 
 ### The Stoics — *"The Light Endures, and So Must We"*

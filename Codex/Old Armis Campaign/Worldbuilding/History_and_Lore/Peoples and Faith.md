@@ -24,7 +24,7 @@ The **[[Aldari]]** are older than Armisian contact and never truly absorbed by t
 
 Their faith is centred on **Elda** — the Ancient, the Elder, the earth herself given presence. The Empire calls her simply **"the Goddess,"** because she stands alone above all lesser powers with no rival in the Aldari sky. She governs earth and sovereignty, the turning seasons, the honored dead, and the sacred weight of oaths sworn on the ground.
 
-Below her: **Waldher** the Green Lord (hunt and the wild), **Grasberin** the Bone-Keeper (the honored dead in their barrows), **Donnershand** the Storm-Son (war and thunder), and **the Spinners** (fate, unnamed and observed rather than prayed to). None of them are placed above Elda; all answer to her.
+Below her: **Waldar** the Green Lord (hunt and the wild), **Marwos** the Bone-Keeper (the honored dead in their barrows), **Doinnean** the Storm-Son (war and thunder), and **the Spinners** (fate, unnamed and observed rather than prayed to). None of them are placed above Elda; all answer to her.
 
 Religious authority rests with the **Eldamothren** — clan-mothers and elder-women who tend the sacred grove-sanctuaries. There are no male priests. An Armisian eye looking for a temple and a civic cult finds nothing and concludes the Aldari have no religion — a misreading with serious political consequences. The Aldari's land-tenure, oath-culture, and ancestor-practice are all sacred obligations, invisible to a conqueror who doesn't know how to look.
 

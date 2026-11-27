@@ -17,11 +17,11 @@ Left over from reconciling this Cosmology with the older Codex notes (Nov 2026).
 - Why do dwarves distrust the fae: did they fight in the war against the Aelders, or suffer a specific loss?
 
 ## Divinity
-- A name for the **Devils**, and which side they took in the schism (see [[The Soul Cycle]]).
-- Confirm the **working names** of the Athregali, Orcen and Seretian gods (Bergharr, Hrimvald, Tenghar and the rest) and which god shaped which people.
+- Confirm the **Dissenters'** third path in the schism, and which Armisian gods belong to them (see [[The Soul Cycle]]).
+- Confirm the **working names** of the Athregali, Orcen and Seretian gods (Tjaldi Silverbeard, Hrimvald, Tenghar and the rest) and which god shaped which people.
 - Did Amun and Sume leave at the Departure? Sume is the arrived goddess of life, her body the old jungle that became the Seretian desert (the Sumidi Jungles are what is left).
-- **The Gods' War (the schism):** the divine civil war between gods who stayed and gods who left, running from the Meddling through the Demon War to the Departure. Amun-Saidz fought Amun-Seret and Amun-Atir in it *(proposed)*. Which sides did each take?
-- Confirm **Daeghom**'s domain and the Aldari mappings (Donnershand = Skolgrim, Grasberin = Valdrun, the Spinners = forgotten Athregali fate-gods).
+- **The Gods' War (the schism):** the divine civil war between gods who stayed and gods who left, running from the Arrival of the Aether-Demons through the Demon War to the Departure. Amun-Saidz fought Amun-Seret and Amun-Atir in it *(proposed)*. Which sides did each take?
+- Confirm **Daeghom**'s domain and the Aldari mappings (Doinnean = Skallagrim, Marwos = Valki, the Spinners = forgotten Athregali fate-gods).
 - What happened to the **death rites** of Eanna's priests when the cycle broke?
 - Who built the Ancients' civilizations (36,000–24,000 years ago), and how advanced were they? See [[The Ancients and Their Ruins]].
 - How do Armisian omens read the **Wanderer**, and which pantheon myths describe it?

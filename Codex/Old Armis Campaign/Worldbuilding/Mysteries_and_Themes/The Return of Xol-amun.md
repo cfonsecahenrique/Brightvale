@@ -10,7 +10,7 @@ When the Armisians stormed the high sanctum of **[[Xol]]** in the chaos of the c
 **Xol-amun did not die, and was never reborn.** His soul remains — bodiless, conscious, bound to the material plane, caught between unmaking and apotheosis. He is a god in waiting: aware, patient with the patience only the deathless can afford, and unable to act until his binding is completed. The surviving death-priests of **[[An'Hiseret]]** know this. Their resistance is not rebellion — it is *eschatology*. They are clergy preparing a resurrection.
 
 ## The Amun Brothers' War
-Xol-amun and his brother — demi-god princes, sons of **Amun-Atir, the Death God** (see **[[_An'Hiseretian Pantheon]]**) — fought a civil war over which would be made eternal. To win it, each brother had to learn the most dangerous art in the world: how to **truly and permanently unmake a soul-bound being** — to end even a deathless god.
+Xol-amun and his brother **Fel-amun** — demi-god princes, sons of **Amun-Atir, the Death God** (see **[[_An'Hiseretian Pantheon]]**) — fought a civil war over which would be made eternal. To win it, each brother had to learn the most dangerous art in the world: how to **truly and permanently unmake a soul-bound being** — to end even a deathless god.
 
 ## The Loosed Knowledge — the God-Killing Weapon
 That unmaking-knowledge survived the war and the Armisian conquest, scattered and hidden, and it is among the most dangerous things in the world:

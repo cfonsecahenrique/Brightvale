@@ -863,11 +863,13 @@ function renderHome() {
   codex.full.then((s) => (totalWords.textContent = fmtNum(s.words)));
   const acts = h("div", "vh-pills", paper);
   pill(acts, "Cosmology", "Codex/Cosmology/_Cosmology Index");
+  pill(acts, "The Chronicle", "The Chronicle", "vh-pill-solid");
   pill(acts, "Deep History", "Codex/Cosmology/Deep History Timeline");
   pill(acts, "Ground Rules", "Codex/Cosmology/Ground Rules");
 
   // The three ages
-  divider(root, "The Three Ages", "in the order they happened");
+  const agesDiv = divider(root, "The Three Ages", "in the order they happened");
+  pill(agesDiv, "Walk the Chronicle →", "The Chronicle", "vh-pill-sm");
   const rail = h("div", "vh-rail", root);
   WORLDS.forEach((w) => {
     const stop = h("div", "vh-rail-stop", rail);

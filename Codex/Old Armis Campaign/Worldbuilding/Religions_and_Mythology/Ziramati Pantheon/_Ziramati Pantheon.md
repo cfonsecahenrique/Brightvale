@@ -4,13 +4,13 @@ The faith of **[[Ziramat]]** — **Akkadian-Persian** in form, **draconic** at i
 
 > **Flavour:** ziggurat-temples and cliff-shrines, a present and terrible goddess, ancestor-and-dragon veneration, the female line as sacred.
 
-> **GM truth (see Cosmology: [[The Gods]]).** **Tiamat** is an **arrived god**, and her five dragons are **here-born Divine Offspring**. She **shaped the Ziramatian Dragonkin** (and the other draconic peoples) with her gift of draconic aether. She is also one of the **Devils**.
+> **GM truth (see Cosmology: [[The Gods]]).** **Tiamat** is an **arrived god**, and her five dragons are **here-born Divine Offspring**. She **shaped the Ziramatian Dragonkin** (and the other draconic peoples) with her gift of draconic aether. She is also one of the **Dissenters**.
 
 ## The Creation Myth *(Ziramati belief; Tiamat is a real ancient god but did not create the world, see [[Tiamat]])*
 At the root of the faith stands **[[Tiamat|Tiamat, the World-Mother]]** — the primordial dragon-goddess who **created the world** and bore **five dragon offspring**, charging each to **dominate over it**:
 - **[[Azhdashar|Azhdašar]]** is one of the five — a **daughter of Tiamat**, set to rule the **[[The Topaz Sea]]** and the bay of [[Ziramat]]. She is the living goddess the Ziramati actually serve.
 - The **four other dragons** are gone from knowledge — their whereabouts the great mystery beneath this religion (see [[Tiamat]]).
-- The Ziramati name for **[[Adamantis]]**, ***Tiâmtu***, invokes the World-Mother directly: they sense her ancient blood in it.
+- The Ziramati name for **[[Adamantis]]**, ***Tiâmtu***, invokes the World-Mother directly: they sense her ancient blood in it. *(GM: the dead dragon resting in Adamantis is **Irishtae-mardu**, one of Tiamat's five Divine Offspring.)*
 
 ## The Faith (scaffold — fill in)
 | Element | Figure | Notes |

@@ -13,11 +13,12 @@
 - They master **how they weave** aether, but not **how the planet (and the universe) produces it**: the planet's **floating aether waves** escaped their control, though they studied them deeply. See [[Aether]].
 - **Elves** already existed by then, products of the independent aether field rather than of the gods' design. See [[Elves]].
 
-## The Meddling and the Departure
+## The Arrival of the Aether-Demons and the Departure
 - The star that brought the gods returns close to our system **every ~12,000 years**, sometimes passing nearer the planet, sometimes further away. See [[Celestial Events]].
-- **c. 30,000–24,000 years before the Apostasy** (the Meddling), the gods began to meddle **directly** in conflicts between and within hominid species: raising factions, leading wars. In truth this was a war against the first **demons** to land on the world, which split the gods in a **schism**. It ended in the **Falling Sky** (24,000 years before the Apostasy), which destroyed the civilizations of the Ancients, and was followed by twelve thousand years of **Demon War** in which almost no civilization survived and the gods who stayed sheltered the last enclaves. See [[The Soul Cycle]], [[The Ancients and Their Ruins]] and [[Deep History Timeline]].
+- Through the **Last Era of Harmony** (36,000–26,000 years before the Apostasy) divine beings and their Offspring lived alongside the mortal peoples and shared **Aros** with them in peace.
+- **c. 25,000 years before the Apostasy** (the Arrival of the Aether-Demons, once called the Meddling), the gods began to meddle **directly** in conflicts between and within hominid species: raising factions, leading wars. In truth this was a war against the first **demons** to land on the world, which split the gods in a **schism**; the **Dissenters** formed their own resistance. The **Falling Sky** (24,000 years before the Apostasy) ravaged the Ancients' civilizations, and the **Second Cycle** of Demon War followed. About 14,000 years ago the gods **summoned the Primeval Titans** against the demons; about 13,000 years ago they lost control of them, and the last-ditch effort to stop Titans and demons razed the world: **the Fall of the First Civilizations**. See [[The Soul Cycle]], [[The Ancients and Their Ruins]] and [[Deep History Timeline]].
 - One **goddess, Eanna**, especially favoured humans and helped them build their first civilizations, **Armis** among the first human metropolises; elves call humans "her sons" and "her daughters".
-- At the next starby, twelve thousand years after the Falling Sky, **Origin declared this planet lost** to chaos and demon invasion and ordered the **Originals** home: **the Departure**. Some oral traditions still remember them sharing our world.
+- At the next starby, twelve thousand years after the Falling Sky, **Origin declared this planet lost** to chaos and demon invasion and ordered the **Originals** home: **the Departure**. The gods and Offspring who stayed in secret with Eanna to watch over the survivors are **Those Who Remain**. Some oral traditions still remember them sharing our world.
 - They grant divine magic to their worshippers and affect the world only indirectly.
 
 ## A civilization, not a pantheon
@@ -30,9 +31,9 @@
 | Armisian | Anaru, Thalassos, Eanna | The Ten; Eanna's Elaia, Merene, Alexios |
 | Ziramati | Tiamat | Her five dragons, Azhdašar among them |
 | Seretian (An'Hiseret) | Amun and Sume (both arrived) | Their children Amun-Atir, Amun-Seret, Amun-Saidz* and others unknown |
-| Athregali (Dwarves) | Bergharr* and Hrimvald* | Hjalmgerd*, Skolgrim*, Valdrun*, Rundal*, Vagnhild* |
-| Orcen | Tenghar (= Anaru) | Ulgara*, Kharzul*, Ertzul* |
-| Aldari | Eanna (as Elda), **Daeghom*** (forgotten by all) | Waldher*; borrowed Athregali gods (Donnershand, Grasberin, the Spinners) and Terra, see [[Aldari Pantheon]] |
+| Athregali (Dwarves) | Tjaldi Silverbeard* and Hrimvald* | Ragna* (arrived); Halla*, Skallagrim*, Vlaki*, Rundal* |
+| Orcen | Tenghar (= Anaru) | Aoi*, Kharzul*, Kuro* |
+| Aldari | Eanna (as Elda), **Daeghom*** (forgotten by all) | Waldar*; borrowed Athregali gods (Doinnean, Marwos, the Spinners) and Terra, see [[Aldari Pantheon]] |
 
 ## Gods who shaped peoples
 Every **non-elvish** people was **shaped by a god** (the Elves arose from the independent aether field): by an arrived god in the Garden Era, or by one of their children.
@@ -42,10 +43,10 @@ Every **non-elvish** people was **shaped by a god** (the Elves arose from the in
 | Humans | **Eanna** (arrived) | Her favoured; she helped them build their first civilizations |
 | Halflings | **Merene** (here-born, Eanna's daughter) | See [[Halflings]] |
 | Dragonkin and the other draconic peoples | **Tiamat** (arrived) | Draconic aether on a common ancestor |
-| Dwarves | **Bergharr*** (arrived) | Made for life on and in the mountains |
-| Giants | **Hrimvald*** (arrived, a Devil) | The Dwarves' ancient enemies |
+| Dwarves | **Tjaldi Silverbeard*** (arrived) | Made for life on and in the mountains |
+| Giants | **Hrimvald*** (arrived, a Dissenter) | The Dwarves' ancient enemies |
 | Orcs | **Anaru** (as **Tenghar**, arrived) | Made for the open steppe |
-| Goblinoids | The **goblinoid-shaper** (arrived, a Devil, unnamed) | See [[The Soul Cycle]] |
+| Goblinoids | The **goblinoid-shaper** (arrived, a Dissenter, unnamed) | See [[The Soul Cycle]] |
 
 ## Their children
 The gods left their children behind to rule the **divine cycles** in their stead:
@@ -64,6 +65,15 @@ Where they went:
   - **Azhdašar**, the Unwaning Flame, of [[Ziramat]] and [[Asharhadae]]: a **Divine Offspring** (one of Tiamat's five), not an original god.
   - **Amun-Atir** of An'Hiseret: a **rebellious Divine Offspring**, a child of the arrived gods **Amun** and **Sume**; erased in the Apex Wars. Her sons, the An'Hiseretian god-kings, are **demigods**, and like her they are **deathless**.
 
+## Parentage on the board *(proposed)*
+
+- **Anaru** is the father of **Setharis**, **Aster (the Dawnfather)** and, as Tenghar, **Aoi**.
+- **Eanna** is the mother of **Aelun**, **Elennē** and **Aster**, and Erde is the later synthesis of Elda and Terra.
+- **Thalassos**, a Dissenter, is the father of **Kalvris** and **Aetheon**.
+- **Elaia** is the mother of **Alexios**; **Elennē** of the demigod **Llira**. The dead dragon in Adamantis is **Irishtae-mardu**, one of Tiamat's five.
+- **Tjaldi Silverbeard** and **Ragna** are the parents of **Halla**, **Skallagrim** and **Rundal**; **Hrimvald** of **Vlaki**; **Skallagrim** of the hero **Aurrag, the Shieldbearer**.
+- **Amun** and **Sume** are the parents of **Amun-Atir**, **Amun-Seret** and **Amun-Saidz**; **Daeghom** is the father of **Waldar**.
+
 ## The Armisian Pantheon
 - **The Three** (Anaru, Thalassos, Eanna) are **arrived gods**.
 - **The Ten** are **here-born gods** (Divine Offspring), not demigods. They are only those Armis remembers; many more were forgotten.
@@ -74,7 +84,7 @@ Where they went:
 - Some Divine Offspring took the flyby to **escape** the rebellious mortal uprising and left the planet for good.
 - Those who stayed played important parts in the Apostasy, **on both sides** of the fight. This is the root of the great mysteries of Brightvale:
   - some Divine Offspring (known to mortals as gods) stayed and were **corrupted by the Umbra**;
-  - the **Dawnfather**, a **Divine Offspring**, gave his divine energy in sacrifice to make one last **Beacon** against the Umbra. He had both **mortal and immortal demigod children**.
+  - the **Dawnfather** (**Aster**, a child of Anaru and Eanna), a **Divine Offspring**, gave his divine energy in sacrifice to make one last **Beacon** against the Umbra. He had both **mortal and immortal demigod children**.
 
 ## Eanna's secret
 - **Eanna never left.** She is the **God of the Cycle**. Her directive was to return to Origin at the Departure and hand her operations to a second god of the cycle; out of love for humanity she refused, pretended to depart, and has stayed in secret ever since, watching over humanity and its cousins. Her staying meant no second God of the Cycle was ever installed. When something happened to her at the Apostasy, nobody was at the controls and the cycle broke: the Umbra is the cost of her love. See [[The Soul Cycle]].
@@ -97,4 +107,4 @@ Where they went:
 - *(proposed)* The elves resent that the gods ignored them for ages, then lavished attention on the young human species.
 
 ## Open
-- See [[The Soul Cycle]] for the open questions about the Devils.
+- See [[The Soul Cycle]] for the open questions about the Dissenters (the Deep Court).

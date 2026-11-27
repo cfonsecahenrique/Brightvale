@@ -1,5 +1,7 @@
 # World Geography
 
+The world is called **Aros**.
+
 What lies where, read from the high-resolution world map in the Atlas folder (`Atlas/aros-imported-12288x10528.png`). This map is the **canon source of truth for geography** across Old Armis, The Shattered Crown and Brightvale. The older, smaller map (`Atlas/old-armisian-empire.jpg`) is superseded where they disagree.
 
 The map shows the world at the **height of the Armisian Empire** (the Old Armis campaign, c. 4850 AF). Borders before and after that moment differ: see [[Deep History Timeline]].
