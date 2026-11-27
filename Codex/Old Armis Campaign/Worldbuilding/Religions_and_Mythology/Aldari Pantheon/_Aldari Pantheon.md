@@ -34,7 +34,7 @@ Where Elda is the sovereign and the earth, the lesser powers of the Aldari faith
 | Power | Domains | Character |
 |---|---|---|
 | **Waldher** *(the Green Lord)* | Hunt, forest, the wild, the beast | Elda's consort in the warm season; the untamed world's personification. He is present but not sovereign — and disappears into the dark half of the year, which the Aldari mark as a mourning. |
-| **Grasberin** *(the Bone-Keeper)* | The honored dead, barrows, memory | Tends the dead in Elda's earth; summoned at grave-rites and the winter ancestor-feast. He does not judge the dead — the Armisian notion of soul-weighing at [[Morvath]]'s threshold is alien to the Aldari. Grasberin only *keeps*. |
+| **Grasberin** *(the Bone-Keeper)* | The honored dead, barrows, memory | Tends the dead in Elda's earth; summoned at grave-rites and the winter ancestor-feast. He does not judge the dead — the Armisian notion of soul-weighing at [[Eanna]]'s threshold is alien to the Aldari. Grasberin only *keeps*. |
 | **Donnershand** *(the Storm-Son)* | War, thunder, lightning | Elda's most rebellious child — storms and battle are his. Aldari war-chiefs invoke Donnershand before a raid; the clan-mother still has the final word on whether the war is righteous. Thunder without her blessing is just noise. |
 | **The Spinners** | Fate, the thread of a life, death-in-its-time | Three ancient women who sit at Elda's feet and weave — or cut — the threads of lives. They are observed rather than worshipped; the Aldari do not pray to the Spinners for fate-change, only to Elda to be granted a worthy thread to run. |
 
@@ -60,6 +60,22 @@ This is a political failure as much as a cultural one. Every Armisian deed-title
 
 ---
 
+## The Gods Behind the Aldari Faith *(GM)*
+> **GM truth (see Cosmology: [[The Gods]]).** The Aldari faith is a **mix of Athregalian and Armisian gods**, plus **Daeghom**, an **arrived god** that both of those pantheons forgot. All identifications below are *(proposed)*. The Aldari do not know that the gods they name have other names elsewhere.
+
+| Aldari name | Who the god is | Origin |
+|---|---|---|
+| **Elda** | **Eanna** | Armisian (arrived god) |
+| **Erde** *(the later synthesis)* | Elda joined with **Terra** | Armisian (here-born) |
+| **Donnershand** *(the Storm-Son)* | **Skolgrim**, the Shield-Breaker | Athregalian (here-born) |
+| **Grasberin** *(the Bone-Keeper)* | **Valdrun**, the Doom-Reader | Athregalian (here-born) |
+| **The Spinners** | Forgotten Athregalian fate-gods, the sisters of Valdrun | Athregalian (here-born) |
+| **Waldher** *(the Green Lord)* | A here-born child of Daeghom | The forgotten god's line |
+| **Daeghom** | Unknown to the Aldari: the **Green Father**, an arrived god of the hunt, the wild and the open road | Arrived god, forgotten by both pantheons |
+
+- **Daeghom** *(working domain)* is the oldest god behind the faith. Neither the Armisians nor the Dwarves still remember him. Only his child, Waldher, is still worshipped, as Elda's warm-season consort.
+- Why the Aldari have such a mix: they lived between **Armis** and **Athregal**, and borrowed what they wanted from each.
+
 ## Hooks (GM)
 
 - **Blasphemy by deed-law.** Every Armisian land-sale in Aldari territory is, to the Aldari, a sacrilege that accumulates. This is fuel for the eventual uprising, and the Eldamothren are tracking the count.
@@ -70,13 +86,13 @@ This is a political failure as much as a cultural one. Every Armisian deed-title
 
 ---
 
-## The Erde Synthesis — After the Sacking of Armis-Caen (1144 AF onward)
+## The Erde Synthesis — After the Sacking of Armis-Caen (5000 AF onward)
 
-When the Aldari sack [[Armis-Caen]] and found the Realm of [[Ezaro]] in 1145 AF, their faith enters a new phase — transforming from the religion of a highland tribe into the dominant spiritual force of half the former Empire.
+When the Aldari sack [[Armis-Caen]] and found the Realm of [[Ezaro]] in 5001 AF, their faith enters a new phase — transforming from the religion of a highland tribe into the dominant spiritual force of half the former Empire.
 
 ### The Terra Merger
 
-The key is [[Ezaro]], the Aldari's chosen capital. Ezaro was already the seat of the Armisian goddess **[[Terra]]** — harvest, earth, seasons, grief, endurance. Her Ezarian devotees and the Aldari Eldamothren find each other remarkably legible: both venerate an earth-mother who governs the seasons and holds the dead; both locate the sacred in the ground rather than in heaven.
+The key is [[Ezaro]], the Aldari's chosen capital. Ezaro was already the seat of the Armisian goddess **[[Terra]]** — harvest, earth, seasons, grief, endurance, and in Ezaro above all the **Aether as a natural energy**, the current its Aetherweavers celebrate. Her Ezarian devotees and the Aldari Eldamothren find each other remarkably legible: both venerate an earth-mother who governs the seasons and holds the dead; both locate the sacred in the ground rather than in heaven.
 
 The merger is not imposed or decreed. It is organic — Eldamothren walk into Terra's stone temples and find the iconography halfway familiar; Ezarian priestesses encounter the grove-practices of the conquerors and recognize something older than their own tradition, not alien to it. Within a generation, joint rites are common. Within two, separate identities are blurring.
 
@@ -84,7 +100,7 @@ The linguistic trace is the faith's new name: **Erde** — the Aldari *Elda* and
 
 ### Demotion of the Armisian Pantheon
 
-Over the 250 years of the Cold Centuries, the eleven remaining gods of the [[_Armisian Pantheon|Armisian Pantheon]] are gradually reinterpreted — not by edict, but through a hundred local accommodations between temple-priests and Eldamothren, between Ezarian laypeople and Aldari settlers.
+Over the six centuries of the Cold Centuries, the eleven remaining gods of the [[_Armisian Pantheon|Armisian Pantheon]] are gradually reinterpreted — not by edict, but through a hundred local accommodations between temple-priests and Eldamothren, between Ezarian laypeople and Aldari settlers.
 
 Three schools of interpretation emerge, and all three coexist:
 
@@ -94,7 +110,7 @@ Three schools of interpretation emerge, and all three coexist:
 
 The result across the Cold Centuries is a functional **henotheism** — one supreme deity acknowledged above all others — trending toward monotheism in its most devout expressions.
 
-The hard exception: **[[Morvath]]**, god of death and soul-judgment. His cult conflicts directly with Elda's foundational claim — the dead go *into the earth*, not to judgment at a threshold. Morvath's temples are the last to be absorbed into the Erdean framework, the least successfully, and his cult quietly persists at the margins of the Realm in forms the Eldamothren prefer not to examine too closely.
+The hard exception: **[[Eanna]]**, goddess of death and soul-judgment. Her cult conflicts directly with Elda's foundational claim — the dead go *into the earth*, not to judgment at a threshold. Eanna's temples are the last to be absorbed into the Erdean framework, the least successfully, and her cult quietly persists at the margins of the Realm in forms the Eldamothren prefer not to examine too closely.
 
 ### The Pattisian Contrast
 
@@ -106,7 +122,9 @@ This is not atheism. It is something more dangerous: the sincere conviction that
 
 This belief is the road to the **Pattisian Apotheosis**.
 
-### The Waking of the Gods — The Race (~1395 AF)
+### The Waking of the Gods — The Race (~5600 AF)
+> **GM truth (see Cosmology: [[The Gods]]).** The original gods returned to their home world with the passing star 12,000 years before the Apostasy (the Departure), leaving their children to rule the divine cycles: souls, terraforming, the elemental planes and, imperfectly, the aether. The "withdrawn gods" who keep the edges of the World are their children: **Divine Offspring** (such as Tiamat's dragons) and **demigods** of the Age of Heroes.
+
 
 The **slaying of [[Azhdashar]]** is the trigger.
 

@@ -1,4 +1,4 @@
-﻿# Ziramat
+# Ziramat
 
 A foreign **empire** set on a great **bay of the [[The Topaz Sea]]**, **south of the [[The Azurian Ocean]]**, only just discovered by the **[[The Armisian Empire|Armisian Empire]]** — contact has barely begun. Where the Dwarven realm of **[[Athregal]]** sits to the ocean's north, Ziramat holds its southern reaches. (See the [[The Known World|world map]].)
 
@@ -27,16 +27,56 @@ Ziramat climbs in three bands from the sea:
 - **First contact, just begun.** The Empire knows Ziramat only at its edges; little of its power, culture, or intentions is yet understood.
 - **Known cities** (besides the eponymous capital, **Ziramat**, inspired by Babylon): **[[Elikrys]]**, **[[Hiraks]]**, **[[Arakses]]**, and **[[Yaviks]]** — and, far inland among the Red Mountains, the dragon-queen's seat, **[[Asharhadae]]**.
 
+## The Cliff-Cities
+The Ziramati build *into* the land, not on it. Their cities are carved from the
+faces of red sandstone canyons and mesas — tiered facades, pillared halls, and
+tomb-temples hewn directly into the rock, cool against the desert sun and all but
+unassailable. A Ziramati city has no walls because the cliff *is* the wall; an
+attacker faces a vertical stone honeycomb of defenders looking down. The grandest
+are processional canyons whose every surface is worked into the faces of dragons
+and ancestors, painted once in colours the desert has half-stripped away.
+
+## Their Weave, and the Dead
+The Ziramati practise **a form of the Weave unlike the Empire's own** — not the
+command of Water and Air, but something older and more intimate, bound up with
+blood, fire, scale, and the honouring of the dead. They do not speak of it to
+outsiders, and Armisian Aetherwrights who have glimpsed it come away unsettled,
+unable to fit it to their planar models.
+
+It is tied to their reverence for the dead and for dragons both — which is why,
+alone among the three powers, the Ziramati treat the **[[Adamantis]]** not as a
+mine but as a **grave**. They name it *Tiâmtu*, for the World-Mother, and their
+expeditions there move like mourners, not prospectors. The Empire finds this
+inconvenient. The Empire is wrong to.
+
+## A Bronze Age Power
+For all their strangeness, the Ziramati are, in the hard currency of metal,
+**behind**. Theirs is a **Bronze Age society** — bronze blades, bronze tools,
+no iron-craft of their own — as the Empire was a century ago, and well behind
+the iron-mastering Dwarves. Their Weave and their dragons make this a more
+dangerous gap than it sounds, but a gap it is, and an anxious one: a proud power
+that senses it is falling behind in the one race it cannot win by faith is a
+power that may take terrible risks to catch up.
+
+## The Empire's Interest
+It is not friendly. The Empire means, in time, to break or subdue Ziramat as it
+broke [[An'Hiseret]] — for the crimson empire sits astride the southern Azurian and
+between Armis and much it covets. For now there is wary first-contact trade,
+mutual study, and the slow circling of two powers each certain of its own
+superiority. Adamantis is where their reaches grind together hardest.
+
 ## The Race for the Isle
 Ziramat is one of three powers — with **[[The Armisian Empire]]** and **[[Athregal]]** — colonising **[[Adamantis]]** to the **northwest**, each from its own base-town. The Ziramati approach the Isle from the southeast.
 
 ## The Long Grinding-Down (GM — looking forward)
-First contact in 994 AF is the high point of Ziramat's relationship with the outside world. Over the **[[Timeline (Armis)|Cold Centuries]]** that follow the Empire's civil war, both successor powers — **[[Pattis]]** and the **[[Ezaro|Aldari Realm of Ezaro]]** — turn on Ziramat in turn, each wanting what the other must not have: its residuum, its dragon-blood, and above all the secrets of **dragon hatching** that the Ziramati die rather than surrender. By the time Pattis reaches for true godhood, Ziramat has been bled to near-extinction — its queen **[[Azhdashar|Azhdašar]]** slain, her primal core harvested, and **[[The Eye of the Desert]]** looted from its temple-cult. What both empires take from Ziramat's ruin becomes the seed of their own **dragon-rider noble houses** (see **[[Primordial Dragons]]**).
+First contact in 4850 AF is the high point of Ziramat's relationship with the outside world. Over the **[[Timeline (Armis)|Cold Centuries]]** that follow the Empire's civil war, both successor powers — **[[Pattis]]** and the **[[Ezaro|Aldari Realm of Ezaro]]** — turn on Ziramat in turn, each wanting what the other must not have: its residuum, its dragon-blood, and above all the secrets of **dragon hatching** that the Ziramati die rather than surrender. By the time Pattis reaches for true godhood, Ziramat has been bled to near-extinction — its queen **[[Azhdashar|Azhdašar]]** slain, her primal core harvested, and **[[The Eye of the Desert]]** looted from its temple-cult. What both empires take from Ziramat's ruin becomes the seed of their own **dragon-rider noble houses** (see **[[Primordial Dragons]]**).
 
 ## Hooks (GM)
 - An unknown empire is the campaign's open frontier — potential trade partner, rival, threat, or all three. Define what the Ziramati *want* from the strangers who have just sailed up out of the Azurian.
 - Cliff-cities and a red-desert interior invite ruins, hidden depths, and a people very unlike either the Empire or [[An'Hiseret]].
 - A Ziramati survivor of the centuries to come — a Dragonspeaker or otherwise — who escaped the slaughter knows things about Azhdašar's death and the Eye that neither successor empire admits to.
+- The Ziramati are the campaign's truth-tellers: let them be *right* in ways the Empire scorns, especially about the Isle. A venturer who listens to them learns things no imperial expedition will.
+- A dragon-folk who fears falling behind in iron is a powder-keg of a diplomatic partner.
 
 ---
 **Related:** [[The Azurian Ocean]] · [[The Known World]] · [[The Armisian Empire]] · [[The Western Reaches]]

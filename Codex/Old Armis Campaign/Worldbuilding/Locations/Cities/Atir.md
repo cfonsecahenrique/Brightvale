@@ -5,7 +5,7 @@ A temple-city of **[[An'Hiseret]]**, the subjugated necromantic empire of the **
 ## The City of the Death God
 Where **[[Xol]]** is the seat of the bound prince, Atir is the seat of the **mother** — the temple-city of **Amun-Atir**, divine source of the deathless royal line and the central power of the death-cult. Its great mortuary-temples and judgement-halls are the theological heart of An'Hiseret: the place the weighing of souls and the rites of the deathless were codified, and the doctrine that *death is a throne one can hold* was first taught.
 
-> **GM-only.** Amun-Atir is the god the **[[Apostasy|Century of Blood]]** will see *erased from existence*, unmade by her own sons' loosed knowledge turned against the gods. Atir is where the cult that her death dooms still burns brightest. See **[[The Return of Xol-amun]]**.
+> **GM-only.** Amun-Atir is the god the **[[Apostasy|Apex Wars]]** will see *erased from existence*, unmade by her own sons' loosed knowledge turned against the gods. Atir is where the cult that her death dooms still burns brightest. See **[[The Return of Xol-amun]]**.
 
 ## Hooks (GM)
 - The doctrinal centre of the death-cult under occupation — proud, ancient, and quietly certain the conquerors are a passing season.

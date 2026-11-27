@@ -1,6 +1,7 @@
 # The Silence at Ember 7
 
-**Quest ID:** q_silence_ember7
+> *Synced from The Endlessness (templates/brightvale_tier1/quests/silence_ember7.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Investigation (with combat)
 **Difficulty:** Moderate (suggested level 2–3)
 **Destination:** Ember 7, a remote Checkpoint several days down the Trail, past the well-patrolled stretch
@@ -10,12 +11,12 @@
 
 ## Premise
 
-Ember 7 reports by runner-relay every two weeks without fail. It has now been **silent for a month.** The Guild needs to know whether the Checkpoint still stands, whether its garrison lives, and whether the link can be restored — or whether Ember 7 has to be struck from the network. The crew is to reach it, find the truth, fix what can be fixed, and bring back the rest.
+Ember 7 reports by runner-relay every two weeks without fail. It has now been **silent for a month.** On the evening the hero reached Emberfort, a relay-runner, **Jory Barrow**, came up the Trail with Ashen Husks behind him and the warden's report in his satchel ([[the_gate_of_souls]]); whatever cause you pick below, he and the report should match it. The Guild needs to know whether the Checkpoint still stands, whether its garrison lives, and whether the link can be restored — or whether Ember 7 has to be struck from the network. The crew is to reach it, find the truth, fix what can be fixed, and bring back the rest.
 
 ## The Crew
 
 - **Petra** — veteran Explorer, expedition lead and navigator. Speaks rarely; when she changes the marching order, follow it.
-- **Kaze Swift-Arrow** — Orc Slayer, the muscle; reads a fight before it starts.
+- **Kaze Swift-Arrow** — half-orc Slayer (a man, he/him), longbow, the muscle; reads a fight before it starts.
 - **A support caster** (pick one): **Seln** (Pragmatist field-healer) or **Brother Eddan** (Caretaker — brings Last Rites, which may matter here).
 
 ## Structure
@@ -51,8 +52,8 @@ Real and expected: Revenants and Umbra-touched creatures (the DM can pull approp
 - Whatever the cause, the crew likely returns with a thread that feeds Venturer rumor and the wider fracture (the Beacon's dimming emboldening the Umbra; or veiled-feather evidence the Order would rather suppress).
 
 ## Related
-
-- Resupply Run to Ember 4 (`quests/resupply_ember4.md`) — where this is first seeded
-- The Crypts of King Zothu (`quests/crypts_of_zothu.md`) — the hard option
+- The Gate of Souls ([[the_gate_of_souls]]) — where this is first seeded, by the runner
+- Resupply Run to Ember 4 ([[resupply_ember4]])
+- The Crypts of King Zothu ([[crypts_of_zothu]]) — the hard option
 - Umbra · Revenants · The Somber Gorge
 - Caretakers of the Beacon · Cult of the Goddess · Current Religious and Political Landscape

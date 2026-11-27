@@ -1,9 +1,11 @@
 ﻿# Aetherweave Mastery
 
-The engine of the **[[The Armisian Empire|Armisian]]** golden age. Two and a half centuries before the campaign present — in **744 AF** (see [[Timeline (Armis)]]) — Armisian arcanists achieved mastery over **strongly flowing Aetherweave**, the deep currents of planar magic. Everything that defines the Empire's height — its fleets, its wealth, its wonders — flows from that single breakthrough.
+The engine of the **[[The Armisian Empire|Armisian]]** golden age. Two and a half centuries before the campaign present — in **4600 AF** (see [[Timeline (Armis)]]) — Armisian arcanists achieved mastery over **strongly flowing Aetherweave**, the deep currents of planar magic. Everything that defines the Empire's height — its fleets, its wealth, its wonders — flows from that single breakthrough.
 
-## The Awakening (744 AF)
-Where earlier ages could only *channel* faint resonances, the Armisians learned to *command* the Weave at full flood — drawing power directly and reliably from the elemental planes. This is **250 years** of accumulated mastery by the time play begins in **994 AF**.
+## The Awakening (4600 AF)
+Where earlier ages could only *channel* faint resonances, the Armisians learned to *command* the Weave at full flood — drawing power directly and reliably from the elemental planes. This is **250 years** of accumulated mastery by the time play begins in **4850 AF**.
+
+Until then, intuitive Aetherweavers (sorcerers, druids and the like) existed, but none understood the nature of the aetherflow well enough to manipulate it. At the Awakening, Armisian Aetherweavers learned to manipulate aether **artificially, by depleting its sources**. The first **Wizards** and **academies** appeared with it. This Wizardry is the youngest kind of aetherweaving, **logical and scientific**, and different from the magic of the gods, the Elves and the intuitive traditions. *(See Cosmology: [[Aether]].)*
 
 ## Planar Seafaring
 The Empire's command of the sea is, at root, command of **two planes**:

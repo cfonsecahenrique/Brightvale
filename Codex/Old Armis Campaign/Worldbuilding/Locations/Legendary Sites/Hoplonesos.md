@@ -25,7 +25,7 @@ A small hereditary order, the **Oath-Keepers**, has guarded the arms since the d
 - **A pilgrimage of state.** The party escorts an Anax-designate, or a pretender, to touch the Anaktoros. Not everyone wants the coronation to happen.
 - **A theft.** A peg was emptied last night. The keepers are certain it was not the Cyclopes. Someone in the Empire wants a hero's weapon, and has decided the oath doesn't apply to them.
 - **A request.** A dying keeper asks the party to return something taken centuries ago, beginning with the Conch, and Pattis will not give it up gladly.
-- **The question no one asks (GM).** The demi-gods laid down their arms so that mortals could stand on their own. When the Empire comes to want godhood for itself *(see [[Apostasy]])*, the arms of Hoplonesos will be among the first things it reaches for. The oath was the first promise humanity's champions made to the withdrawn gods, and breaking it will be the first step of the Century of Blood.
+- **The question no one asks (GM).** The demi-gods laid down their arms so that mortals could stand on their own. When the Empire comes to want godhood for itself *(see [[Apostasy]])*, the arms of Hoplonesos will be among the first things it reaches for. The oath was the first promise humanity's champions made to the withdrawn gods, and breaking it will be the first step of the Apex Wars.
 
 ---
 **Related:** [[_Heroes and Legends]] · [[The Central Sea]] · [[Anaru]] · [[Armis-Caen]]

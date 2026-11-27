@@ -29,7 +29,7 @@ Status is worn and displayed in a handful of precious things:
 
 - **Dress:** linen for the heat, wool for the cold and the sea, draped and pinned rather than tailored; dyed bright by those who can afford it, with the purple border as the mark of standing. Sailors go plainer and barefoot on deck.
 - **Table:** bread, olives, salt fish, figs and dates, cheese; **wine cut with water** (to drink it neat is a barbarian's habit); the rich add roast meat and imported delicacies. Fresh water is itself precious at sea.
-- **Household gods:** every home keeps a shrine to [[Maeris]] and the ancestors of the house; the dead of one's own line are honoured at the hearth.
+- **Household gods:** every home keeps a shrine to [[Kythera]] and the ancestors of the house; the dead of one's own line are honoured at the hearth.
 
 ## The Unfree
 

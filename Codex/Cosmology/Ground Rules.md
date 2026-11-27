@@ -1,0 +1,9 @@
+# Ground Rules
+
+The fantastical premises of the universe. Everything else should follow from these.
+
+1. **The humanoid races are hominid cousins.** All of them evolved, Darwinian-style, from a common ancestor. This is an alternate world where many hominid species coexisted and built complex civilizations. Each branched off at a different time and place, shaped by its environment and by how much aether was present when it evolved. See [[Origins of the Peoples]].
+2. **Magic exists as aether.** Aether (also called the Weave) is a raw channel of power and potential. Some beings are naturally attuned to it; others learn to attune to it, as sorcerers or wizards. Its strength waxes and wanes over time. See [[Aether]].
+3. **Real astronomical events shaped history.** The world lived through sky events that are possible in reality but never happened on our Earth so close to complex life: a nearby supernova, a stellar flyby and its comet age, magnetic pole reversals, planetary rings and a second moon. See [[Celestial Events]] and [[The Rings and Moons]].
+4. **The gods are real.** They are an extraterrestrial civilization from a star called **Origin**, who travel to systems holding life and help it grow; they arrived eons ago with a passing star: superhuman and truly immortal. They did not create life, but terraformed the world and steered the evolution of its hominids. They returned to their home world with that star's pass 12,000 years before the Apostasy, leaving their Divine Offspring to rule the divine cycles, and now act on it indirectly. See [[The Gods]].
+5. **All complex life produces souls.** A soul dislodged from its body becomes **soul-aether**, a polarised, "negative" form of aether that wizards call necromantic energy. Harvesting it is the gods' true purpose. See [[The Soul Cycle]] *(worldbuilder secret)*.

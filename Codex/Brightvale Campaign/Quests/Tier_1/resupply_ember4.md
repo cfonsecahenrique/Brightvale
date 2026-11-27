@@ -1,6 +1,7 @@
 # Resupply Run to Ember 4
 
-**Quest ID:** q_resupply_ember4
+> *Synced from The Endlessness (templates/brightvale_tier1/quests/resupply_ember4.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Resupply / escort
 **Difficulty:** Easy (suggested level 1)
 **Destination:** Ember 4, a garrisoned Checkpoint roughly a day and a half down the Venturer's Trail
@@ -35,7 +36,7 @@ This run **must** include one combat encounter. It is the player's first fight a
 
 **The trigger.** Roughly halfway to Ember 4, in a thinner stretch of ward-light, the wagon draws something out of the murk — flavor it as a "random encounter," but it is scripted. Old Ferrin calls the halt; the Emberguard form up; the player is expected to act.
 
-**The foes.** A small, clearly-beatable pack of Umbra-touched creatures — e.g. **2–3 Ashen Husks** (shambling, Umbra-warped scavengers; the DM can pull a low-CR SRD stat block such as zombies/giant rats and reskin, or use the bestiary `revenant` entry scaled down). Aim for a CR/number a level-1 character plus NPC support clears in 3–4 rounds. Keep one foe alive long enough for the player to land a killing blow themselves.
+**The foes.** A small, clearly-beatable pack of Umbra-touched creatures — e.g. **2–3 Ashen Husks** (shambling, Umbra-warped scavengers; the DM can pull a low-CR SRD stat block such as zombies/giant rats and reskin, or use the bestiary revenant entry scaled down). Aim for a CR/number a level-1 character plus NPC support clears in 3–4 rounds. Keep one foe alive long enough for the player to land a killing blow themselves.
 
 **Teach the loop.** Use this fight to surface, in order: rolling initiative, moving and positioning, making an attack roll vs. AC, dealing damage, a save or a condition (one Husk grapples or frightens), and the turn economy (action / bonus action / movement). Narrate each step the first time it happens so the player learns by doing.
 
@@ -50,7 +51,7 @@ This run **must** include one combat encounter. It is the player's first fight a
 
 ## Seed for Later
 
-Ember 4's garrison mentions, in passing, that **Ember 7 has missed its last relay** — they assume a fouled signal-line, but it's been longer than usual. (This quietly plants `q_silence_ember7`.)
+Ember 4's garrison mentions, in passing, that **Ember 7 has missed its last relay** — they assume a fouled signal-line, but it's been longer than usual.
 
 ## Outcomes & Rewards
 
@@ -59,8 +60,7 @@ Ember 4's garrison mentions, in passing, that **Ember 7 has missed its last rela
 - Good entry point for first-level play and first contact with the Umbra at low stakes.
 
 ## Related
-
 - The Call of the Wilds (Venturing primer)
 - Emberfort · The Somber Gorge
 - Explorers' Guild · Emberguard
-- The Silence at Ember 7 (`quests/silence_ember7.md`) — the natural next step up
+- The Silence at Ember 7 ([[silence_ember7]]) — the natural next step up

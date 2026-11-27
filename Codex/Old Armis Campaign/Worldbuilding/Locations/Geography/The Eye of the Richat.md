@@ -2,7 +2,7 @@
 
 A place of **primeval power** deep in the southern desert, below **[[Ziramat]]** and the Seretian sands: **concentric rings of mountain** rippling outward from a single rocky centre — which the sand-dwellers say is the **eye of a primordial set into the earth.**
 
-> **GM-only.** The Eye is the **seat of a withdrawn god** — and it *rhymes* with the dead primordial of **[[Adamantis]]**. Whether the god and the primordial's eye are the same thing, or a god has simply made its seat upon something far older, is a dial for you.
+> **GM-only.** The Eye is the **seat of a withdrawn power** (a Divine Offspring or demigod; the original gods retreated elsewhere, see [[The Gods]]) — and it *rhymes* with the dead primordial of **[[Adamantis]]**. Whether the god and the primordial's eye are the same thing, or a god has simply made its seat upon something far older, is a dial for you.
 
 ## What Is Spoken Of
 Few claim to have stood at its centre, and fewer still will say what they found. The reports agree only on the shape — rings within rings of red rock, too regular to be wholly natural and too vast to be wholly made — and on the feeling: that something **looks back** from the centre, and that the closer one comes, the truer that feeling gets.

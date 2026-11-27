@@ -1,6 +1,7 @@
 # The Veiled Goddess
 
-**Quest ID:** q_veiled_goddess
+> *Synced from The Endlessness (templates/brightvale_tier1/quests/the_veiled_goddess.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Investigation / social (with combat)
 **Difficulty:** Moderate (suggested levels 4–5; 3–4 sessions)
 **Destination:** The Venturer's trail, deep past Ember 7
@@ -76,7 +77,6 @@ Not the primary mode; optional and political. The Slayer escort is a combat enco
 - Guild pay; the translation of the inscription if the player pursued it (a handout that feeds *The Dimming Beacon* and the Apostasy mystery).
 
 ## Related
-
-- The Silence at Ember 7 (`Tier_1/silence_ember7.md`) — where the veiled-feather is first seen
-- The Dimming Beacon (`Tier_3/the_dimming_beacon.md`) — the fourth position's political arrival
+- The Silence at Ember 7 ([[silence_ember7]]) — where the veiled-feather is first seen
+- The Dimming Beacon ([[the_dimming_beacon]]) — the fourth position's political arrival
 - Caretakers of the Beacon · The Apostasy · Religions of Brightvale · The Umbra

@@ -1,6 +1,6 @@
 # Armis-Caen
 
-The **twin capital** of **[[The Armisian Empire]]** — once two rival cities, now one sprawling, half-merged metropolis ringed by impossibly tall white stone walls. **[[Armis]]** was the conqueror; **[[Caen]]** was the prize; today the old boundary between them is a seam of tension and ambition rather than a wall. The combined city is the Empire's political, religious, and martial heart: the place all roads, all sea lanes, and all returning expeditions ultimately answer to.
+The **twin capital** of **[[The Armisian Empire]]** — once two rival cities, now one sprawling, half-merged metropolis ringed by impossibly tall white stone walls. **[[Armis]]** was the conqueror; **[[Caen]]** was the prize; today the old boundary between them is a seam of tension and ambition rather than a wall. The combined city is the Empire's political, religious, and martial heart: the place all roads, all sea lanes, and all returning expeditions ultimately answer to. It stands on the **Messenios Peninsula**; Armis and Caen were two of the **first four** city-states of the **Messenian League** (with [[Himilkos]] and [[Ezaro]]) from which the Empire grew, and its tradition is the **militaristic and shipbuilding** one: the League's sword and its shipyards.
 
 > **Inspiration:** **Bronze Age Hellenic and Phoenician** city at its apex — the grandeur of Carthage before the fall, the civic density of Athens, the palatial excess of Minoan Knossos. White stone. Salt air. The smell of money and war.
 
@@ -33,7 +33,7 @@ Where the channels narrow, **pale freestanding towers** rise directly from the w
 Miles off, at the neck of the bay, a rocky headland carries a **walled palace-citadel** — towers, terraces, and a keep-mass of pale stone above the strait, commanding the approach. Everything that enters the capital passes beneath it first.
 
 ### The Horizon
-The bay is closed in by **forested green headlands**, then rising ridges, then a far wall of **blue-grey mountains with snow still on them**. The Empire's heart sits in a bowl: sea in front, mountains all around, weather coming in over both.
+The bay is closed in by **forested green headlands**, then rising ridges, then a far wall of **blue-grey mountains with snow still on them**. The Empire's heart sits in a bowl: sea in front, mountains all around, weather coming in over both. Over it all looms **Mount Alexion** to the north-east, its eastern face shattered, whose eruption the city once survived by divine intervention. See [[The Great Eruption]].
 
 ### Ships and Light
 On the deep-water approach, **big lateen-rigged merchantmen** come up under tan sail, three and four in the lane at once, while a lone small boat cuts across mid-channel on some errand of its own. The light is high, hazy and washed out — sun through sea-haze, the far distance bleaching almost to white, the whole city looking less built than *watercoloured* onto the bay.
@@ -79,11 +79,17 @@ On a natural slope of the inner ring, facing the agora: a **carved stone theatre
 
 ## The Sacred Quarter
 
-### The Temples
-A full **temple for every god of the [[_Armisian Pantheon|Armisian Pantheon]]**, each unique in form and sited with deliberate care: the sea-god faces the harbour, the forge-god is nearest the smithing district, the war-god occupies high ground with a clear view of the walls. No two temples share the same architectural plan. Together they make the sacred quarter look less like a district and more like a collection of arguments.
+### The Temple of Anaru
+On the old Armis side of the seam, crowning the acropolis island alongside the palace: the **Temple of [[Anaru]]**, the great colonnaded structure with the pedimented portico described from the sea approach — the single grandest building the Armis half of the city has ever raised. This is one of only **two temples** the twin capital holds, a mark of the old rivalry between Armis and Caen that outlived their political union. Anaru's high priest is, by ancient custom, always drawn from a family that can trace itself to the founding of Armis itself.
+
+### The Temple of Eanna
+Across the old seam, on the Caen side, overlooking the **Necropolis**: the **Temple of [[Eanna]]**, the twin capital's second temple and the counterweight to Anaru's. Where Anaru's temple faces the palace and the harbour — the living business of empire — Eanna's faces the city of the dead. The two temples are, by long tradition, never visited on the same day by a pious Armisian: to court both sky and death in a single morning is considered a dangerous vanity.
+
+### The Shrines
+Every other god of the **[[_Armisian Pantheon|Armisian Pantheon]]** keeps a **shrine**, not a temple, scattered through both halves of the city — the sea-god's shrine faces the harbour, the forge-god's sits nearest the smithing district, the war-god's occupies a stretch of high ground with a clear view of the walls. No two shrines share the same architectural plan, and several are lavish enough that a visitor unfamiliar with Armisian custom mistakes them for temples in their own right — an error the shrine's priests are not always in a hurry to correct. Together they make the sacred quarter look less like a district and more like a collection of arguments conducted at different volumes.
 
 ### The Temple-Tomb of the Anaxos
-Near the civic centre: a **massive mortuary complex** in white stone and black obsidian, dedicating to the greatest of the Empire's *Anaxos* — specifically those who conquered **[[Venagillium]]** and **[[An'Hiseret]]**. The entombed lie in sarcophagi beneath the nave; their effigies stand above in painted marble. It is simultaneously a place of worship, of state ceremony, and of warning: the Empire does not forget its greatest, and the greatest are expected to be extraordinary.
+Near the civic centre, distinct from Eanna's temple proper: a **massive mortuary complex** in white stone and black obsidian, dedicated to the greatest of the Empire's *Anaxos* — specifically those who conquered **[[Venagillium]]** and **[[An'Hiseret]]**. The entombed lie in sarcophagi beneath the nave; their effigies stand above in painted marble. It is simultaneously a place of worship, of state ceremony, and of warning: the Empire does not forget its greatest, and the greatest are expected to be extraordinary. Eanna's priesthood maintains it, though the cult of the Anaxos and the cult of the god are, in careful theological terms, distinct.
 
 ---
 
@@ -111,7 +117,7 @@ Beneath the city, largely invisible to those who live above them: **concentric r
 
 ## The Necropolis
 
-Outside the outer wall, on a low hill facing the sea: a **city of the dead** in miniature. Wealthy families maintain *tholos* tombs — circular beehive-chambers sealed with a single carved lintel stone. Lesser citizens use shaft graves marked with stelae recording name, lineage, and epitaph. The processional road to the necropolis is lined with these markers; it is considered poor form to die without providing one. On the festival of the dead (the *Nekrysia*), the road is walked by all classes together, making it briefly the most democratic place in Armis-Caen.
+**[[Eanna]]'s domain in the world of the living.** Outside the outer wall, on a low hill facing the sea: a **city of the dead** in miniature. Wealthy families maintain *tholos* tombs — circular beehive-chambers sealed with a single carved lintel stone. Lesser citizens use shaft graves marked with stelae recording name, lineage, and epitaph. The processional road to the necropolis is lined with these markers; it is considered poor form to die without providing one. On the festival of the dead (the *Nekrysia*), the road is walked by all classes together, making it briefly the most democratic place in Armis-Caen.
 
 ---
 
@@ -136,4 +142,4 @@ A century and a half from now, none of this survives. As the Empire's elites gro
 
 ---
 
-**Related:** [[The Armisian Empire]] · [[Armis]] · [[Caen]] · [[_Armisian Pantheon]] · [[Pattis]] · [[Himilkos]]
+**Related:** [[The Armisian Empire]] · [[Armis]] · [[Caen]] · [[_Armisian Pantheon]] · [[Anaru]] · [[Eanna]] · [[Pattis]] · [[Himilkos]]

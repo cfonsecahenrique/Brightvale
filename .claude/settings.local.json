@@ -21,7 +21,9 @@
       "Bash(git stash *)",
       "Bash(pandoc --version)",
       "PowerShell(pandoc *)",
-      "PowerShell(pip show *)"
+      "PowerShell(pip show *)",
+      "Bash(pip install *)",
+      "Bash(graphify install *)"
     ]
   }
 }

@@ -1,16 +1,16 @@
 # The Elves — the Elder People
 
-The first civilisation: the people who raised cities and walked the threshold of the Otherworld before humankind was anything at all. By the golden age the Elves are a conquered people, subjugated and assimilated into a younger empire — but they are old in a way the Empire can barely comprehend, and they tend monuments older than their own memory. Their defining mood is **twilight**: a people who know their dawn is behind them, keeping faith with a world the bright young Empire is paving over.
+The first civilisation: before the Dimming, a highly advanced **Elven-led civilisation in Annwn** flourished long before complex human civilisation existed. By the golden age the Elves are a conquered people, subjugated and assimilated into a younger empire — but they are old in a way the Empire can barely comprehend, and they tend monuments older than their own memory. Their defining mood is **twilight**: a people who know their dawn is behind them, keeping faith with a world the bright young Empire is paving over.
 
 > **Cultural model:** the **Brythonic Celts** — Iron Age Britain by way of the Picts, the druids, and the Mabinogion's Otherworld — set as the *elder* race rather than a contemporary one.
 
 ---
 
-## Deathless, and Remembering
+## "Deathless", and Remembering
 
-The Elves are the **elder people** in the most literal sense: their long communion with the Otherworld reached into them and rewrote them into **deathless, ageless beings**. They do not die of years. This is why "they remember" is not metaphor — an Elf alive in the golden age may have *witnessed* the **[[Age of Heroes and the Withdrawal of the Gods|Age of Heroes]]** with their own eyes, watched the gods walk, and seen what humanity has since forgotten. They call humans, still, **"Her sons and daughters,"** a phrase worn so smooth by time that few even among the Elves recall what it once meant.
+The Elves are the **elder people** in the most literal sense. They are not truly immortal: their lifespans depend on how much **aether** they absorb in life, and in this age of rising aether they average **2,000–3,000 years**. To short-lived humans, who see dozens of their own generations pass while one Elf grows old, they *seem* deathless and ageless, and that is what humans call them. This is why "they remember" is not metaphor: the oldest Elves alive in the golden age carry first-hand memory of ages humans know only as myth. They call humans, still, **"Her sons and daughters,"** a phrase worn so smooth by time that few even among the Elves recall what it once meant. *(See [[Cosmology/Peoples/Elves|Cosmology: Elves]].)*
 
-But their immortality is **Otherworld-fed, not innate** — and the spreading iron that seals the thresholds is, slowly, taking it back. The Elves are beginning to die of time again, by degrees, as the doors close: a diminishment they feel in their own bones and that no one else even perceives. See [[The Closing Doors]].
+Their longevity rises and falls with the aether. When it wanes, Elves age faster; in aether-null eras they lose their long lives entirely. The oldest among them feel the tide before anyone else.
 
 ## Tribes, Not a Nation
 
@@ -48,7 +48,7 @@ A people who refuse ink for knowledge nonetheless write on **themselves**. The E
 
 ## The Iron Dread
 
-The Elves work no iron, and it is not only craft-conservatism. **Cold iron is anathema to the Fae** — it breaks glamour, repels the Good Neighbours, and seals the thresholds shut. To live alongside the Otherworld is to keep iron out. The deeper consequence of the Empire's spreading iron is the Elves' quiet catastrophe; see [[The Faewilds]] and [[The Closing Doors]].
+The Elves work no iron, and it is not only craft-conservatism. **Cold iron** is not ordinary iron but a special iron-like ore with the property of **absorbing aether**. It is the bane of the **High Elves** (the Aelders, now the Archfae); Lesser Elves, the ancestors of today's Elves, are far less susceptible. Cold-iron blades were the weapon of the alliance of non-fae peoples in the ancient wars against the Fae, and the Elves remember. Cold iron is one of the several metals the **Dwarves** introduced, and where it spreads it drinks the aether that keeps the thresholds open. See [[The Closing Doors]].
 
 ## The Conquest — How the Elder People Fell
 

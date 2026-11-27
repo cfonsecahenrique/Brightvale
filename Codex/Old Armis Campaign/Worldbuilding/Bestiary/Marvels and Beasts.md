@@ -20,7 +20,7 @@ A Pliny-style natural history: the creatures, monsters, and wonders of the age, 
 
 ## Monsters of the Elder Days
 
-These are not the unknown terrors at the edge of the map. They are the old, *named* ones: the curses and servants the gods left behind when they withdrew, still living in the Empire's own backwaters. Every child knows their stories from the stage at [[Thespia]], and every educated Armisian calls them superstition. (See **[[_Heroes and Legends]]**.)
+These are not the unknown terrors at the edge of the map. They are the old, *named* ones: the curses and servants the gods left behind when they withdrew, still living in the Empire's own backwaters. Every child knows their stories from the stage at[[Thespis]]], and every educated Armisian calls them superstition. (See **[[_Heroes and Legends]]**.)
 - **[[The Bull-King of the Horned Court|The Bull-King]]**, bellowing his broken vow beneath [[Ambrakis and the Horned Court|Ambrakis]].
 - **[[The Hydra of Enneara|The Hydra]]**, the reason Armisian convoys take the Long Lane to Adamantis.
 - **[[The Cyclopes of the Pyrrhai|The Cyclopes]]**, who keep one emissary every spring as the price of the stolen fire.
@@ -37,9 +37,9 @@ These are not the unknown terrors at the edge of the map. They are the old, *nam
 - **The Mindless of [[An'Hiseret]]** — corpses raised by necromancy into tireless labour and war; the undead the south is built on. Soulless tools, controlled by living (or souled) masters.
 - **The Isle-Touched** — not undead at all, but the *living* unmade: those who channel the raw residuum of the [[Adamantis|Adamantis]] and come apart by degrees into the Aether that saturates that ground. A wholly different horror, and a warning the Empire is not heeding.
 
-## The Fae — the Good Neighbours
+## The Fae
 
-The folk of the **[[_Elven Faith and the Fae|Faewilds]]**, communed with by the Elves at the thin places: court-fae and small folk, the Wild Hunt, the river-mothers and the Hag of Winter. Bound by bargain and glamour; banished by cold iron. To Hannor they are a charming northern superstition. They are nothing of the kind.
+The folk of the **[[_Elven Faith and the Fae|Faewilds]]**, dealt with by the Elves at the thin places (the Elves of the grove-enclaves are the Fae's *Good Neighbours*, bound to them by Pact): court-fae and small folk, the Wild Hunt, the river-mothers and the Hag of Winter. Bound by bargain and glamour; banished by cold iron. To Hannor they are a charming northern superstition. They are nothing of the kind.
 
 ## Wonders of the Made World
 

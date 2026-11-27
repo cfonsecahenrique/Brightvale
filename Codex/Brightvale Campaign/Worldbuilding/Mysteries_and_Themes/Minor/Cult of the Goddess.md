@@ -16,7 +16,7 @@ The Caretakers' official account labelled all such accounts the babble of Umbra-
 
 There is no single doctrine. The cult is held together not by creed but by **iconography** and a small, consistent set of claims that recur, with eerie precision, across people who have never met:
 
-- There is a **goddess**, older than the [[The Beacon|Beacon]], whose name was either lost or deliberately forgotten.
+- There is a **goddess**, older than the [[The Beacon|Beacon]], whose name was either lost or deliberately forgotten. *(GM: the Elves call her **Danu**; **Anu** is the intimate form spoken directly to her. Speaking Anu aloud in one of her temples should not be done carelessly. The Aldari know her as [[_Aldari Pantheon|Elda]]; the Armisians compressed her into [[_Armisian Pantheon|Eanna]]. See [[_The Goddess — GM Truth]].)*
 - She is depicted **veiled or hooded**, eyes covered, holding a single long black-shafted feather between two raised hands.
 - She is a goddess of **passage** — the transition from life to death to whatever comes after — not of death itself.
 - Her temples exist throughout the Wastes. They are **waking** as the Beacon dims.

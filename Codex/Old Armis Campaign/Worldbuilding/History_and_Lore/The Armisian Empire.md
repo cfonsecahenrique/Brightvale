@@ -6,7 +6,7 @@ The **Armisian Empire** is a bright, vibrant, sea-faring civilisation at the hei
 
 > **Cultural inspiration (GM):** **Bronze Age Mediterranean.** The heartland reads as the **Phoenician** and **Hellenic** city-states; the moving city of **[[Pattis]]** leans **Carthaginian**.
 
-**The campaign present is `994 AF`** (994 years after the founding of [[Armis]]). See [[Timeline (Armis)]].
+**The campaign present is `4850 AF`** (4850 years after the Founding of the Armisian Kingdom). See [[Timeline (Armis)]].
 
 ## Character of the Empire
 - **A thalassocracy.** Power flows along sea lanes, not land borders. The Empire is a web of ports, trade routes, and colonies rather than a contiguous territory.
@@ -14,14 +14,18 @@ The **Armisian Empire** is a bright, vibrant, sea-faring civilisation at the hei
 - **Confederation, not monolith.** The imperial core rules directly, but many **free city-states** retain real independence, bound by trade, treaty, and prestige rather than conquest.
 
 ## The Source of the Golden Age
-The Empire's zenith rests on **[[Aetherweave Mastery]]**. In **744 AF** — 250 years ago — Armisian arcanists unlocked mastery of *strongly flowing* Aetherweave, the deep planar currents. Their seafaring supremacy is, in truth, command of the **Water** and **Air** planes: it powers their fleets, sustains the undersea half of **[[Pattis]]**, and underwrites every voyage to the new world.
+The Empire's zenith rests on **[[Aetherweave Mastery]]**. In **4600 AF** — 250 years ago — Armisian arcanists unlocked mastery of *strongly flowing* Aetherweave, the deep planar currents. Their seafaring supremacy is, in truth, command of the **Water** and **Air** planes: it powers their fleets, sustains the undersea half of **[[Pattis]]**, and underwrites every voyage to the new world.
 
 ## Geography
 The Empire rings the **[[The Central Sea]]** (see the [[The Known World|world map]]):
-- **Northern coasts — the heartland:** the twin capital **[[Armis]]–[[Caen]]** and the cities of **[[Lyx]]**, **[[Orierba]]**, **[[Venagillium]]**, **[[Ezaro]]**, and **[[Triverium]]**.
+- **Northern coasts — the heartland:** the twin capital **[[Armis]]–[[Caen]]** and the cities of **[[Lyx]]**, **[[Orierba]]**, **[[Venagillium]]**, **[[Ezaro]]**, **[[Triverium]]**, and **[[Himilkos]]**, with smaller towns such as **Orvelium** between them.
+- **Southeastern coast:** **[[Aelunos]]**, **[[Lissipos]]**, and *[[Thespis]]]** — younger, quieter patron cities than the heartland's great ports.
 - **The moving city of [[Pattis]]** — an island-metropolis that drifts across the Central Sea, favouring its western edges.
 - **Southern coasts:** the subjugated necromantic empire of **[[An'Hiseret]]**, conquered after the Awakening.
 - **The west:** beyond the great landmass of **[[The Titan's Sword]]** lies the open **[[The Azurian Ocean]]** and the road to the new world.
+
+## The Messenian League
+The Empire began as an alliance of the city-states of the **Messenios Peninsula**, the **Messenian League**. Its first four members were **[[Armis]]**, **[[Caen]]**, **[[Himilkos]]** and **[[Ezaro]]**, each with its own tradition: Armis-Caen's war and shipbuilding, Himilkos's art and history, Ezaro's Aetherweaving. Armis **conquered the other city-states of the League** and founded the **Armisian Kingdom** (the Founding, 0 AF). Around 500 AF the Kingdom became the **Armisian Republic**. Some 950 years later came [[The Great Eruption]]; fifty years after it, the power-lust it bred began to turn the Republic into an Empire as Armis-Caen's fleets and armies carried it outward. Himilkos and Ezaro still remember that it began as a partnership of equals.
 
 ## The Continental Dominion
 

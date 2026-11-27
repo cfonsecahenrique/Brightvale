@@ -13,7 +13,7 @@ The nine-throated serpent of **[[Enneara]]**, the island that sits on the short 
 ## It Hunts Aether
 This is the thing the Empire hasn't worked out yet. *(GM truth, discoverable in play.)*
 - **Aether draws it.** The Hydra is lesser brood of [[Tiamat]], and like its mother's dragons it feeds on the world's magic. Wooden hulls under plain sail sometimes slip past Enneara in a calm, unnoticed. **Aether-driven Armisian ships don't.** The heads come up from the green water toward the planar engines as surely as sharks toward blood.
-- **It has grown since the Awakening.** Before 744 AF Enneara was a bad-luck island that sailors gave a wide berth. In two and a half centuries of Aether-hulls passing on the western lane, the Hydra has fed and swelled and grown more heads. In the Empire's own records the island goes from *"avoid"* to *"impassable"* in that time. Nobody has put the two facts together.
+- **It has grown since the Awakening.** Before 4600 AF Enneara was a bad-luck island that sailors gave a wide berth. In two and a half centuries of Aether-hulls passing on the western lane, the Hydra has fed and swelled and grown more heads. In the Empire's own records the island goes from *"avoid"* to *"impassable"* in that time. Nobody has put the two facts together.
 - **It may smell Adamantis.** On still nights the heads turn west-southwest, toward the Isle and its bleeding residuum, all at once.
 
 ## How It Is Feared

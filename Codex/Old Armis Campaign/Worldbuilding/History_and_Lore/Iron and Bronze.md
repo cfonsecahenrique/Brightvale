@@ -8,7 +8,7 @@ Then the Empire met the Dwarves, and the Empire met **iron**.
 
 ## The Metal the North Brought
 
-The Armisians did not discover ironworking. The **[[Dwarven Clans|Dwarves of Athregal]]** did, long before contact — the smelting, the forging, the secrets of steel are a northern inheritance, jealously kept. When Armisian and Dwarven colonists first clashed at [[Zergas-by-Azure]] in the **900s AF**, the Empire's bronze met Dwarven iron, and the difference was not subtle. Iron and steel hold an edge bronze cannot, take an impact bronze will not, and turn a bronze blade aside almost contemptuously.
+The Armisians did not discover ironworking. The **[[Dwarven Clans|Dwarves of Athregal]]** did, long before contact — the smelting, the forging, the secrets of steel are a northern inheritance, jealously kept. When Armisian and Dwarven colonists first clashed at [[Zergas-by-Azure]] in the **12810–12909 AF**, the Empire's bronze met Dwarven iron, and the difference was not subtle. Iron and steel hold an edge bronze cannot, take an impact bronze will not, and turn a bronze blade aside almost contemptuously.
 
 In the roughly **hundred years since first contact**, iron weapons and armour have begun to flow into the Empire — through trade where the Dwarves permit it, through plunder where they do not, and through the slow, imperfect theft of technique. The Empire, which is nothing if not adaptive, has been **quick to adopt it**: iron is spreading through the legions, the fleets, and the great houses as fast as supply allows. A century from now there may be no bronze left in an Armisian armoury. For now, the Empire is a civilisation mid-transition — bronze in its bones, iron in its ambitions.
 
@@ -29,7 +29,7 @@ The metallurgical gap is now a strategic fault line in the three-way scramble:
 
 ## The Cost No One Counts
 
-Iron is a military and economic revolution — and, to the Elves, a spiritual catastrophe. **Cold iron is bane to the Fae:** it breaks glamour, repels the Good Neighbours, and seals the thresholds to the **[[_Elven Faith and the Fae|Faewilds]]**. The Elves work bronze, gold, and stone for exactly this reason. So the spread of Dwarven iron is, beneath the trade and the warfare, a quiet closing of the doors to the Otherworld — the veil thickening as the iron advances, the Fae withdrawing, an ancient part of the world being severed by a people who do not believe it exists. The Empire calls it progress. The druids of Eldion call it the end of something. See [[The Closing Doors]].
+Iron is a military and economic revolution — and, to the Elves, a spiritual catastrophe. **Cold iron**, one of the several metals the Dwarves introduced, is an iron-like ore that **absorbs aether**. It is **bane to the Fae:** it breaks glamour, repels the Fae, and seals the thresholds to the **[[_Elven Faith and the Fae|Faewilds]]**. The Elves work bronze, gold, and stone for exactly this reason. So the spread of Dwarven iron is, beneath the trade and the warfare, a quiet closing of the doors to the Otherworld — the veil thickening as the iron advances, the Fae withdrawing, an ancient part of the world being severed by a people who do not believe it exists. The Empire calls it progress. The druids of Eldion call it the end of something. See [[The Closing Doors]].
 
 ## What a Venturer Sees
 

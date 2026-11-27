@@ -1,27 +1,57 @@
 # Armisian Pantheon
 
-The gods of **[[The Armisian Empire]]** — a **Bronze Age Mediterranean** faith in the **Phoenician-Hellenic** mould. Twelve gods, each with a temple in **[[Armis-Caen]]**, each deeply, uncomfortably human: capable of great kindness and great savagery, driven by vanity, grief, obsession, and love. They are not on a pedestal of morality. They are reflections of the people who made them.
+The gods of **[[The Armisian Empire]]** — a **Bronze Age Mediterranean** faith in the **Phoenician-Hellenic** mould. Thirteen gods — **Three** great and **Ten** lesser — each deeply, uncomfortably human: capable of great kindness and great savagery, driven by vanity, grief, obsession, and love. They are not on a pedestal of morality. They are reflections of the people who made them.
 
 > **Flavour:** Olympian-style anthropomorphic gods; city-patron cults; oracles; sacrifice before a voyage. The sea-gods loom largest in a thalassocracy.
 
 ---
 
-## The Twelve
+## The Three
+> **GM truth.** The Three are **arrived gods**, who left with the Departure (Eanna only pretended to; see [[_The Goddess — GM Truth]]). The Ten are **here-born gods** (Divine Offspring), not demigods; the Armisians remember only ten, but there were many more, now forgotten. **Anaru** is also the Orcs' **Tenghar**, the Endless Sky, who shaped the Orcs. See Cosmology: [[The Gods]].
 
-| God | Domains | Patron city / cult centre |
+
+The cosmos, in Armisian theology, was divided at the beginning between three siblings — sky, sea, and the dark beneath the earth. Every other god serves, attends, or answers to one of these three domains. The Three are not merely the strongest gods; they are the shape of the world itself.
+
+| God | Domain | Patron city |
 |---|---|---|
-| **[[Anaru]]** | Sky, thunder, kings, oaths | [[Armis-Caen]] |
+| **[[Anaru]]** | Sky, thunder, kings, oaths | [[Armis-Caen\|Armis]] |
 | **[[Thalassos]]** | Sea, storms, sailors, voyaging | [[Pattis]] |
-| **[[Aetheon]]** | War, common soldiers, blood, battle's aftermath | Military garrisons, border towns |
-| **[[Hevrek]]** | Forge, craft, fire, [[Aetherweave Mastery\|Aetherweaving]] | Smithing districts |
-| **[[Aesaris]]** | Desire, love, beauty, the sea's abundance | [[Lyx]] |
-| **[[Kalvris]]** | Trade, luck, travel, thieves, messages, deception | The [[Armis-Caen#The Harbour Quarter\|Emporion]], merchant districts |
+| **[[Eanna]]** | Death, the dead, soul-judgment, oaths sworn on death | [[Armis-Caen\|Caen]] |
+
+Fittingly, the twin capital holds two of the Three between its two halves — Anaru enthroned in old Armis, Eanna in old Caen — while Pattis, alone among the free cities, hosts the third. No other city has ever seriously contested that these three sit above the rest, though which of the Three sits *highest* is an argument that has started more than one civic riot.
+
+---
+
+## The Ten
+
+The lesser gods — no less real, no less demanding of their due, but each subordinate to one of the Three and each seated in a single city of their own.
+
+| God | Domains | Patron city |
+|---|---|---|
+| **[[Aetheon]]** | War, common soldiers, blood, battle's aftermath | [[Orierba]] |
+| **[[Hevrek]]** | Forge, craft, fire, [[Aetherweave Mastery\|Aetherweaving]] | [[Venagillium]] |
+| **[[Elennē]]** | Desire, love, beauty, the sea's abundance | [[Lyx]] |
+| **[[Kalvris]]** | Trade, luck, travel, thieves, messages, deception | [[Triverium]] |
 | **[[Setharis]]** | Wisdom, strategy, ideas, writing, scribes | [[Himilkos]] |
-| **[[Morvath]]** | Death, the dead, soul-judgment, oaths sworn on death | Necropolis districts |
-| **[[Maeris]]** | Childbirth, mothers, children, vengeance | Widespread — small shrines in poor districts |
-| **[[Rethis]]** | Scavengers, ravens, battlefield aftermath, spies, secrets | No fixed city — battlefields, ruins, margins |
-| **[[Aelun]]** | Moon, night, tides, dreams, madness | [[Orierba]] |
-| **[[Terra]]** | Harvest, earth, seasons, grief, endurance | [[Ezaro]] and the agricultural heartland |
+| **[[Thespis]]** | Stories, theatre, myth, memory, the performed lie | [[Thespis]] |
+| **[[Kythera]]** | Childbirth, mothers, children, vengeance | [[Lissipos]] |
+| **[[Aelun]]** | Moon, night, tides, dreams, madness | [[Aelunos]] |
+| **[[Terra]]** | Harvest, earth, seasons, grief, endurance; the Aether as a natural energy | [[Ezaro]] |
+| **[[Rethis]]** | Scavengers, ravens, battlefield aftermath, spies, secrets | *None — see below* |
+
+**Rethis is the exception that proves the rule.** No city claims him, and he claims no city — fitting for a god of margins, battlefields, and ruins. He has a wayside shrine in every settlement of consequence and a temple in none. Some priests of the other Ten consider this beneath a god's dignity. Rethis's own cultists consider it the point.
+
+---
+
+## One City, One God
+
+Every city of consequence in the Empire keeps a **single temple**, raised to its own patron god alone — the great civic structure, the god's principal cult-seat, the place where the largest sacrifices are made and the god is, in a real sense, *at home*. All other gods are honoured too, but only in **shrines**: modest structures, wayside altars, a room in a merchant's house, a niche in a harbor wall. A shrine can be lavish. It is never a temple.
+
+This is not a rule so much as a fact everyone in the Empire understands without being told. A city that raised a second temple to a second god would be read, instantly, as a claim to rival its own patron's supremacy — an act of theological treason that would draw priesthoods, politics, and probably a fleet. **[[Armis-Caen]]** is the sole exception, and even there the two temples sit on opposite sides of the old city seam, a permanent reminder that the twin capital was two cities before it was one.
+
+**City-patron rivalry maps onto political rivalry.** [[Pattis]] honours [[Thalassos]] above all others, and considers the [[Armis-Caen|Armis]] cult of [[Anaru]] slightly provincial. [[Orierba]]'s Aetheon-cult — imposed on a conquered Aldari city that kept no god of war in this shape before the Empire arrived — is a standing irritant the Aldari have never stopped noticing.
+
+**Oracles** speak for the gods at their patron sanctuaries — most famously for [[Setharis]], whose oracle at [[Himilkos]] is considered the most reliable in the Empire. The oracle speaks truth; the truth is rarely what the petitioner hoped.
 
 ---
 
@@ -29,28 +59,54 @@ The gods of **[[The Armisian Empire]]** — a **Bronze Age Mediterranean** faith
 
 These gods are not distant arbiters of virtue. They lust, scheme, grieve, hold grudges, and occasionally descend to do something inexplicably kind. Armisian worship is shaped by this: prayer is negotiation, sacrifice is currency, and a vow is treated with absolute seriousness — because the gods remember, and their patience for broken oaths is famously short.
 
-Every major city has a **patron god** whose temple dominates the civic centre; the other gods' temples ring it. City-patron rivalry maps onto political rivalry: [[Pattis]] honours [[Thalassos]] above all others, and considers the Armis-Caen cult of [[Anaru]] slightly provincial.
-
-**Oracles** speak for the gods at dedicated sanctuaries — most famously for [[Setharis]], whose oracle at [[Himilkos]] is considered the most reliable in the Empire. The oracle speaks truth; the truth is rarely what the petitioner hoped.
-
 ---
 
 ## Voyage-Rites — the Heart of the Faith
 
 No Armisian crew sails without propitiation, and a captain who skimps is a captain no sailor will serve under.
 
-- **The Harbor-Libation.** Before casting off, wine (and a measure of fresh water, precious at sea) is poured into the harbor for [[Thalassos]], and a portion burned on the ship's shrine for [[Anaru]] and [[Maeris]]. The captain speaks the ship's name and her destination aloud, so the gods know which hull to guard.
+- **The Harbor-Libation.** Before casting off, wine (and a measure of fresh water, precious at sea) is poured into the harbor for [[Thalassos]], and a portion burned on the ship's shrine for [[Anaru]] and [[Kythera]]. The captain speaks the ship's name and her destination aloud, so the gods know which hull to guard.
 - **Augury and the Reading of Signs.** A voyage's fortune is read before departure — in the flight of harbor-birds, in the liver and entrails of a sacrificed beast (the **haruspex**, a temple-priest of real influence), in the behaviour of the sea at the harbor-mouth. A bad omen can delay a fleet for days; ignoring one is a story that ends badly.
-- **The Ship's Shrine.** Every vessel carries a small shrine at the stern — a figure of [[Maeris]] or the ship's own patron — tended daily. A ship that loses its shrine is considered cursed and is hard to crew.
+- **The Ship's Shrine.** Every vessel carries a small shrine at the stern — a figure of [[Kythera]] or the ship's own patron — tended daily. A ship that loses its shrine is considered cursed and is hard to crew.
 - **The Vow.** Crews promise the gods a share of what they bring home — a tithe of plunder, a monument, a sacrifice — *if* they return. The harbor-temples of [[Pattis]] are rich on vows fulfilled, and haunted by the debts of those who never came back to pay.
 
 ---
 
 ## Temples, Priests & Festivals
 
-- **Harbor-temples** stand over every great port, their fires visible from the sea — a returning sailor sees the temple before the dock. The High Terraces of [[Pattis]] hold the grandest; [[Armis-Caen]] has a full temple for each of the twelve gods, each unique in form.
+- **Harbor-temples** stand over every great port, their fires visible from the sea — a returning sailor sees the temple before the dock. The undersea Temple of [[Thalassos]] in [[Pattis]] is the grandest single structure the faith has ever raised; [[Armis-Caen]] holds the only two other temples that can claim comparable weight, one for each half of the old twin city.
 - **The priesthood** is a civic office as much as a sacred one: priests keep the calendars, take the omens, hold temple treasuries (and so act as banks and lenders), and bless the state's ventures. A haruspex's word can move a fleet.
 - **Festivals** mark the turning of the sailing season: the **Opening of the Sea** in spring, when the first fleets are blessed out of harbor amid feasting and sacrifice, and the **Closing** in autumn, when the year's dead-at-sea are mourned and the winter's vows are made. The Opening is the great holiday of the Armisian year.
+
+---
+
+## Thespis
+
+The youngest of the Ten — and the newest god the Empire has ever raised to full cult status. The other twelve are ancient; Thespis's temple at **[[Thespis]]** is perhaps two centuries old, a product of the Empire's golden age rather than its founding. He is the god of **stories**: theatre, myth, the performed lie, the tale that is false in its facts and true in its meaning.
+
+Armisians consider theatre a sacred act — the players wear the masks of gods and heroes, speak their words, suffer their fates. To perform is to do something holy. To tell a story badly is a minor blasphemy. Every city keeps a working theatre regardless of its patron — Armis-Caen's is famous for its acoustics — but only Thespia holds his temple.
+
+Thespis himself is depicted always in **two masks** — comedy and tragedy, one face laughing, one weeping, worn simultaneously so that no expression is complete without the other. His priests are indistinguishable from his players; both are called *thespians*, and the distinction between ritual and performance is considered beside the point.
+
+He is also, quietly, the god of **necessary untruths** — the story told to comfort a child, the myth that holds a people together, the lie that is kinder than the fact. Armisian culture does not consider all lies equal. A lie in service of a story is a gift. A lie that destroys a story — that unmasks a sacred fiction — is the gravest offence in his domain.
+
+*(GM: Thespis is the newest of the gods and may be the most reflective of what the Armisians wish to believe about themselves. He is the god of the stories a civilisation tells about its own greatness — which makes him both the most beloved and, at the Apostasy, the most devastated.)*
+
+---
+
+## Terra
+
+Most Armisians know **[[Terra]]** as a farmer's goddess: harvest, earth, the turning seasons, grief, and the endurance that carries a household through a bad year. In **[[Ezaro]]**, her one temple-city, she is also something larger: the **Aether itself as a natural energy**, the living current that runs through earth and season and that every Aetherweaver draws on. Where [[Hevrek]] is the *craft* of Aetherweaving — the commanding, shaping and forging of the Weave — Terra is the *current*. Ezaro's Aetherweavers are her celebrants, and her temple there is half sanctuary, half Weave-works.
+
+---
+
+## Eanna — A Deeper Note *(GM)*
+
+Eanna as the Armisians worship her — goddess of the dead, soul-judgment, oaths sworn on death, enthroned in old Caen as one of the Three — is a civic rationalisation of something far older and stranger. The Elves call her **Danu**; the Aldari call her **Elda**; the Brightvale cult does not name her at all. She is not a goddess of judgment. She is the power of *passage* — the threshold between living and dead, the thing that stands at every door.
+
+The Armisians needed judgment. They needed the dead to be managed. So they made her into Eanna: transactional, civic, useful, and — tellingly — elevated to stand among the Three, because a thalassocracy of merchants and oath-takers could not imagine a cosmos where death was *not* one of the three pillars holding up the sky. The reduction is not wrong, exactly — oaths are thresholds — but it collapsed a vast presence into an imperial functionary with a throne in the capital. Her temple persists at Caen; her cult is the last to be absorbed into the later Erde synthesis precisely because the Aldari know the dead go *into the earth*, not to a judgment hall.
+
+*See [[_The Goddess — GM Truth]] for the full account.*
 
 ---
 
@@ -64,14 +120,23 @@ No Armisian crew sails without propitiation, and a captain who skimps is a capta
 ---
 
 ## Older Than the Pantheon
+> **GM truth (see Cosmology: [[The Gods]]).** The original gods returned to their home world with the passing star 12,000 years before the Apostasy (the Departure), leaving their children to rule the divine cycles: souls, terraforming, the elemental planes and, imperfectly, the aether. The "withdrawn gods" who keep the edges of the World are their children: **Divine Offspring** (such as Tiamat's dragons) and **demigods** of the Age of Heroes.
+
 
 What the Armisians worship may be a **memory**, not the thing itself. In the **[[Age of Heroes and the Withdrawal of the Gods|Age of Heroes]]**, the gods *walked the earth* — present, active, sheltering humanity directly. The civic pantheon of the golden age is best understood as humanity's mythologised recollection of those real walking gods — who are not gone, only **withdrawn** into the world's edges — worn down by centuries of that absence into names and rites propitiated for wind and safe passage.
 
 ---
 
+## The Wanderer
+- Armisian astronomer-priests keep charts of **the Wanderer**, a slow star that has crossed the night sky in one direction for thousands of years. Their records, and the older temple traditions they inherited, say it **dimmed for six thousand years** and has been **growing brighter ever since**.
+- They call the turn **the Coming of the Wanderer** and date it to the **Founding** (0 AF): the age when cities finally grew into empires. Its brightness and position are read as **omens** at coronations, wars and Voyage-Rites, and its rising light is linked to the study of **aether**: the academies of the Awakening (4600 AF) grew from this.
+- The Wanderer belongs to no god in the faith. Some say it is Eanna's lamp, others the eye of the Dead Primordial.
+- *(GM: it is the gods' star. See [[The Soul Cycle]] and [[Celestial Events]].)*
+
 ## Hooks (GM)
 
-- **City-patron politics:** whichever god a city exalts, its rivals quietly demote. Religious disagreements are political ones in disguise.
+- **City-patron politics:** whichever god a city exalts, its rivals quietly demote. Religious disagreements are political ones in disguise. A merchant house that quietly funds a rival city's temple over its own patron's is playing a very long, very dangerous game.
+- **Orierba's imposed god.** Aetheon was never the Aldari's god. A conquered city forced to raise its one permitted temple to its conqueror's war-god, rather than any god of its own choosing, is a slow-burning grievance the Empire has never had to answer for — yet.
 - **The gods' silences:** when a god stops answering prayers in a region, something is wrong — with the god, with the worshippers, or with the world.
 - **A bright pantheon makes the [[Apostasy]] darker.** These gods were real, present, and worshipped. What happened to them when the cataclysm came? Did they fail? Were they complicit? Are they gone?
 

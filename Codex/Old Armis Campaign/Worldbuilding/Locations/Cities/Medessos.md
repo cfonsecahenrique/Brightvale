@@ -1,14 +1,45 @@
 # Medessos
 
-A small, unremarkable village in a nested mountain valley **west of [[Venagillium]]** — a terraced settlement of a few score households, spring-fed and easily overlooked, in the heartland's quiet upland country. In the golden age it is a pleasant nothing: good water, defensible ground, and a stubborn, self-sufficient people who never depended on the Weave the way the great cities do.
+A small mountain village in a **nested valley west of Venagillium**, in the
+high country between the Elven north-eastern reaches and the imperial heartland.
+Medessos is unremarkable by every imperial measure: a few score households, a
+terraced hillside of hardy crops, a spring-fed well, a shrine kept by no
+important priesthood. Travellers pass through it on the way to somewhere that
+matters. Almost no one stays.
 
 > **GM-only.** Medessos is the future **Brightvale**. *Medessos → Medsen*: the village becomes the great walled refuge-city of the post-Apostasy age, the last place the light holds. Everything that makes it forgettable now makes it survivable when the world ends. See **[[The Vale to Come]]**. Plant the geography, never the prophecy.
 
-## The Vale
-A ringed, spring-fed valley with clean water and defensible high ground — the kind of place the Empire's grand powers have no reason to notice. Its folk are mountain-farmers and herders, plain and hardy, with an old local faith and a habit of minding their own.
+## A Quiet Vale
+
+The valley that holds Medessos is enclosed and defensible without anyone having
+designed it to be — ringed by high ground, watered by clean springs, sheltered
+from the worst weather and from the notice of the wider world. It produces a
+little more than it consumes and trades the surplus down to Venagillium. Its
+people are mountain folk: stubborn, self-sufficient, unimpressed by the Empire's
+golden age, which has never had much reason to reach this high.
+
+There is nothing here the Admiralty wants, nothing the great houses covet, and
+nothing in any chronicle. It is exactly the kind of place history overlooks.
+
+## What a Venturer Finds Here
+
+- **A waystation** on the high road between Venagillium and the heartland —
+  shelter, plain food, and local guides who know the passes.
+- **Ordinary mountain life**, untouched by the appetites driving the age below.
+- **Nothing of obvious consequence** — which is, for the right kind of story,
+  the point.
 
 ## Hooks (GM)
-- A quiet human interlude on the way between [[Venagillium]] and the heartland — rest, resupply, a name learned. Let the players feel the calm. The weight is the GM's to carry, never theirs to be told.
+
+- Medessos is the perfect "nothing happens here" location — a restful, human
+  interlude between larger adventures, and a place the player will remember
+  precisely because it asked nothing of them.
+- This village is not nothing. It is everything, later (see [[The Vale to Come]]).
+  Do not tell the player that.
+
+## Connections
+- **East / downhill:** Venagillium, and beyond it Eldion and the Elven reaches.
+- **West / through the passes:** the imperial heartland.
 
 ---
 **Related:** [[The Vale to Come]] · [[Venagillium]] · [[The Armisian Empire]]

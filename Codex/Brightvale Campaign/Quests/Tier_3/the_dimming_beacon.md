@@ -1,6 +1,7 @@
 # The Dimming Beacon
 
-**Quest ID:** q_dimming_beacon
+> *Synced from The Endlessness (templates/brightvale_tier3/quests/the_dimming_beacon.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Political crisis / investigation / revelation (with combat)
 **Difficulty:** Very Hard (suggested levels 11–14; 6–8 sessions)
 **Destination:** Medsen, the Beacon, and the depths below the Pale
@@ -95,9 +96,8 @@ Escalating and political: a Slayer unit deployed by the Caretakers to suppress t
 - The player's standing with every major Brightvale faction shifts permanently. This is the arc that makes the Vale a different place than it was.
 
 ## Related
-
-- The Veiled Goddess (`Tier_1/the_veiled_goddess.md`) — the shrines as alternative fuel source
-- Beyond the Sealed Door (`Tier_2/beyond_the_sealed_door.md`) — the records inform the mechanism
-- The Undercity (`Tier_2/the_undercity.md`) — the deep chambers' account of why Ages end
-- The Crypts of King Zothu (`Tier_1/crypts_of_zothu.md`) — the original thread
+- The Veiled Goddess ([[the_veiled_goddess]]) — the shrines as alternative fuel source
+- Beyond the Sealed Door ([[beyond_the_sealed_door]]) — the records inform the mechanism
+- The Undercity ([[the_undercity]]) — the deep chambers' account of why Ages end
+- The Crypts of King Zothu ([[crypts_of_zothu]]) — the original thread
 - The Beacon (GM secret) · Caretakers of the Beacon · The Council of Seven · King Alfwyn · Ysa Vael

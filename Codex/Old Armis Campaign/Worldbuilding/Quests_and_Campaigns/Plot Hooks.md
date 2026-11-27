@@ -2,7 +2,7 @@
 
 The driving engines of the campaign. Most are expressions of the **[[The Armisian Empire|Armisian]]** agenda of **expansion and domination** at the height of its golden age — the Empire reaching outward in every direction, certain of its right to do so. Player venturers are the instruments (witting or not) of that reach.
 
-> The campaign present is **994 AF**. See [[Timeline (Armis)]] and [[The Known World]].
+> The campaign present is **4850 AF**. See [[Timeline (Armis)]] and [[The Known World]].
 
 ## The Frontiers of the Map
 **1. South of [[Ziramat]] — what lies there?**
@@ -23,7 +23,7 @@ The Dwarves are **bellicose and fractured**, their clans at each other's throats
 
 ## Cracks Within and Threats Without
 **6. The intrigue of [[Pattis]] and [[Armis]]–[[Caen]].**
-The halls of the capital and the moving city seethe with politics. Some hold that the **Pattisians are a separate people** who would **secede** from the greatest empire of any age. A fracture at the Empire's heart. *(GM: this is the fault line that breaks the Empire — but [[Armis]]–[[Caen]] does not last to see the Century of Blood. It is sacked a century and a half from now by the conquered **[[Aldari]]**, who rebuild their own realm at **[[Ezaro]]**. It is Pattis against *that* realm, not the old capital, who become the two poles of the **[[Apostasy|Century of Blood]]**. See **[[Timeline (Armis)]]**.)*
+The halls of the capital and the moving city seethe with politics. Some hold that the **Pattisians are a separate people** who would **secede** from the greatest empire of any age. A fracture at the Empire's heart. *(GM: this is the fault line that breaks the Empire — but [[Armis]]–[[Caen]] does not last to see the Apex Wars. It is sacked a century and a half from now by the conquered **[[Aldari]]**, who rebuild their own realm at **[[Ezaro]]**. It is Pattis against *that* realm, not the old capital, who become the two poles of the **[[Apostasy|Apex Wars]]**. See **[[Timeline (Armis)]]**.)*
 
 **7. The pirates of [[Borkum Reef]].**
 Two days west of the [[The Titan's Sword]]'s tip, deserters and outcasts are hardening into a real pirate faction — the **[[The Reef-Born]]** — astride the western sea-lanes. They **must be dealt with**: crushed, infiltrated, or turned against themselves.

@@ -1,6 +1,7 @@
 # The Crypts of King Zothu
 
-**Quest ID:** q_crypts_of_zothu
+> *Synced from The Endlessness (templates/brightvale_tier1/quests/crypts_of_zothu.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Dungeon delve (explore / map / clear)
 **Difficulty:** Hard (suggested level 3–5; a multi-session delve)
 **Destination:** The Crypts of King Zothu, deep in the Umbra-choked lowlands
@@ -24,7 +25,7 @@ The largest, most professional expedition of the three. The player is a junior m
 
 ## Structure
 
-A long, dangerous descent, then a keyed dungeon built on the **5-room dungeon** skeleton (see `srd_search('five-room dungeon')`). Hold to **Explore → Map → Complete Task → Return → Report** — accurate mapping is half the contract and feeds all future expeditions. The five rooms are a skeleton, not a script: scale the levels to how hard the table is pushing, reorder or expand the middle, and let player choice reshape the path. Never railroad.
+Hold to **Explore → Map → Complete Task → Return → Report** — accurate mapping is half the contract and feeds all future expeditions. The five rooms are a skeleton, not a script: scale the levels to how hard the table is pushing, reorder or expand the middle, and let player choice reshape the path. Never railroad.
 
 **Getting there — the long descent (frame, not a room):** days deeper than Ember 7, beyond any Checkpoint. Attrition: rations, ward-reagents, nerves. The crew establishes a forward camp at the crypt mouth, then finds the previous expedition's markers, a cached note or a name carved in haste, and their last mapped point. Past it, the map is blank.
 
@@ -43,6 +44,8 @@ The **entrance hall**: Armisian-era grandeur gone to ruin, defaced iconography, 
 ### Room 5 — Reward & Revelation
 **The sealed door** the previous expedition chose not to open — foreshadow it from Room 1 on. Beyond it (or won by surviving Room 4): the real payoff — relics and Guild-grade treasure, plus **information** that recolors the whole site (about Zothu, the Apostasy-era builders, or why the Umbra pools here), and a hook that points onward. Reveal something; leave the deepest truth dangling.
 
+**The Old World map (campaign thread — plant this here).** Among the deep finds is a **ruined ancient map of the Old World**: a vast Armisian-era survey, half-eaten by Umbra and age, marking cities that no living Venturer has names for — a dense heartland *east, west, and south* of the Vale, studded with great seats the legends only half-remember. Some labels survive (*Venagillium · Triverium · Himilkos · Ezaro · Armis-Caen*); most are scorched away. To the players who came up believing the Wastes were an empty graveyard, the map says otherwise: **the world out there was once full, and some of it may still be standing.** This is the seed of Tier 2 — do not explain it, just let it land. The Guild will want a copy; a Noble House (and the Academy) will want the original.
+
 **The call:** partial map and withdraw, or push for a full clear? Let the player and crew weigh it at any point. **Return & Report** either way.
 
 ## Combat
@@ -60,6 +63,7 @@ Hard. Ancient undead, crypt guardians, Umbra-touched horrors (DM pulls suitable 
 - **Partial success:** maps and relics back to the Guild — valuable even without a full clear. Strong reputation; the best pay and loot of the three.
 - **Full clear / viable site:** a candidate for the deepest Checkpoint yet — a genuine expansion of Brightvale's reach.
 - **A thread left dangling:** whatever was behind the sealed door, or wrong about the King's gallery, becomes a long-term campaign hook — consonant with the setting's promise that *something is waking up.* Do not resolve it here.
+- **The Old World map:** the find that ends Tier 1 and opens Tier 2. Whoever ends up holding it, the question it raises — *what is still out there?* — is the one the party carries into the Forsaken World.
 
 ## DM Notes
 
@@ -67,7 +71,6 @@ Hard. Ancient undead, crypt guardians, Umbra-touched horrors (DM pulls suitable 
 - The "King Zothu" naming is a deliberate soft thread: the previous expedition may have gotten it wrong, and the truth can pay off much later.
 
 ## Related
-
-- The Silence at Ember 7 (`quests/silence_ember7.md`) · Resupply Run to Ember 4 (`quests/resupply_ember4.md`)
+- The Silence at Ember 7 ([[silence_ember7]]) · Resupply Run to Ember 4 ([[resupply_ember4]])
 - The Apostasy · Umbra · Revenants · The Undercity (mystery)
 - Explorers' Guild · Aetherweaver Academy · The Council of Seven

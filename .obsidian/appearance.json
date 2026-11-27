@@ -2,7 +2,8 @@
   "cssTheme": "Primary",
   "theme": "obsidian",
   "enabledCssSnippets": [
-    "width"
+    "width",
+    "vault-home"
   ],
   "showRibbon": true
 }

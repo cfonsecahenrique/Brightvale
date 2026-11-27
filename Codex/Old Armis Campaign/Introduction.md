@@ -1,7 +1,7 @@
 ﻿# An Age of Azure and Gold
 ### An introduction to the Armisian Empire
 
-It is the **994th year of the Empire**, and the world has never been brighter.
+It is the **4850th year since the Founding**, and the world has never been brighter.
 
 From the white harbours of the **Central Sea**, the banners of **Armis** fly over the greatest civilisation the world has ever known — a culture of merchants, philosophers, explorers and shipwrights, golden and restless and sure of itself. Every year, fleets sail out past the horizon and return laden with the marvels of distant shores: strange beasts, stranger artefacts, and riches enough to make poets of accountants. The twin capital of **Armis–Caen** glitters. The wandering island-city of **Pattis**, half above the waves and half beneath them, drifts the western waters under a sky it commands. This is the age everyone will one day remember as the height of the world.
 

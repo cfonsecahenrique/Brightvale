@@ -1,10 +1,10 @@
 ﻿# Primordial Dragons
 
-The **five dragon offspring** of **[[Tiamat|Tiamat, the World-Mother]]** — and the deepest true power of the setting. Where mortal "dragons" are merely great beasts, the **primordials** are forces of creation: incredibly magical, world-shaping entities set by their mother to **dominate the world she made**. **[[Azhdashar|Azhdašar]]** is the only one the living world knows by name.
+The **five dragon offspring** of **[[Tiamat|Tiamat, the World-Mother]]** Where mortal "dragons" are merely great beasts, the **primordials** are **Divine Offspring**: the children of Tiamat, one of the original gods (see [[The Gods]]). They are incredibly magical, world-shaping beings, though not creators. Ziramati myth says their mother made the world and set them to **dominate** it; that part is myth. **[[Azhdashar|Azhdašar]]** is the only one the living world knows by name.
 
 ## Their Nature
 - **World-shapers.** A primordial dragon does not merely *live* in a land — it **remakes** it. Its magic bends the landscape, the climate, and the ecosystem around it into its own image over ages.
-- **Magic in the earth.** Their power **soaks into the ground** itself. The land near a primordial becomes saturated with raw Aether, its flora and fauna warped into something of the dragon's character.
+- **Magic in the earth.** The bodies of Divine Offspring **concentrate and carry aether**, and their power **soaks into the ground** itself. The land near a primordial becomes saturated with raw Aether, its flora and fauna warped into something of the dragon's character.
 - **It outlives them.** Crucially, this seepage **does not stop at death.** A dead primordial's magic keeps flowing into the earth, reshaping it long after the dragon itself is gone — a wound in the world that never closes.
 
 ## Seen in the World

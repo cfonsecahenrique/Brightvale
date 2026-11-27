@@ -1,4 +1,4 @@
-﻿# The Topaz Sea
+# The Topaz Sea
 
 The southern sea **below the [[The Azurian Ocean]]**, in whose waters the dragon-empire of **[[Ziramat]]** is set. Ziramat proper sits on a **great bay** of the Topaz Sea — the stretch of coast and water the dragon-goddess **[[Azhdashar|Azhdašar]]** claims as her own dominion. (See the [[The Known World|world map]].)
 

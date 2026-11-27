@@ -1,6 +1,7 @@
 # The Noble House's Claim
 
-**Quest ID:** q_noble_house_claim
+> *Synced from The Endlessness (templates/brightvale_tier1/quests/the_noble_house_claim.md) on 2026-10-14. Lore-only: the app's engine instructions are removed.*
+
 **Type:** Intrigue / retrieval (with combat)
 **Difficulty:** Moderate (suggested levels 4–5; 3–4 sessions)
 **Destination:** Medsen and the Wastes
@@ -83,7 +84,6 @@ Not primary: a confrontation with Drevorn's agent if they move to physically sec
 - **Drevorn exposed:** a political chip against House Drevorn; Senne's gratitude; Drevorn's enmity.
 
 ## Related
-
-- The Crypts of King Zothu (`Tier_1/crypts_of_zothu.md`) — the relic's source
-- Beyond the Sealed Door (`Tier_2/beyond_the_sealed_door.md`) — what the memory-fragment points toward
+- The Crypts of King Zothu ([[crypts_of_zothu]]) — the relic's source
+- Beyond the Sealed Door ([[beyond_the_sealed_door]]) — what the memory-fragment points toward
 - House Lugner · House Drevorn · Explorers' Guild · The Apostasy · Medsen

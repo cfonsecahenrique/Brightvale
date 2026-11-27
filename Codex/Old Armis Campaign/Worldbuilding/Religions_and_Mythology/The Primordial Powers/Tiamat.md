@@ -1,8 +1,10 @@
 ﻿# Tiamat, the World-Mother
 
-The primordial **creator dragon-goddess** at the root of **[[_Ziramati Pantheon|Ziramati]]** cosmology. In the dragon-folk's telling, **Tiamat made the world** — and then brought forth **five dragon offspring**, charging each to **dominate over it**. She is the oldest power the Ziramati name, mother of gods and of dragons alike.
+The ancient **dragon-goddess** at the root of **[[_Ziramati Pantheon|Ziramati]]** cosmology. In the dragon-folk's telling, **Tiamat made the world** — and then brought forth **five dragon offspring**, charging each to **dominate over it**. She is the oldest power the Ziramati name, mother of gods and of dragons alike.
 
-## The Creation Myth
+> **Ground truth (GM).** The creation myth is only that: a **Ziramati creation myth**. Tiamat did not make the world. She is **one of the real ancient gods** (see [[The Gods]]), and she bore **five divine offspring**, of whom **[[Azhdashar|Azhdašar]]** is one. She is one of the **original gods**; her children are **Divine Offspring**, not original gods and not creators.
+
+## The Creation Myth *(Ziramati belief)*
 - **Tiamat created the world.**
 - She bore **five dragon children** and set them to **rule and dominate** her creation, each over a portion of it.
 - One of the five is **[[Azhdashar|Azhdašar, the Unwaning Flame]]**, who holds the **[[The Topaz Sea]]** and the bay of **[[Ziramat]]**. The Ziramati worship her as a **Dragon-Goddess**, daughter of the World-Mother.

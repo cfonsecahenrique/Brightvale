@@ -27,8 +27,8 @@ New Armis Campaign/
 │   │   │                            Ziramati: Elikrys, Hiraks, Arakses, Yaviks
 │   │   ├── Geography/             ← The Known World (map hub), The Central Sea, The Titan's
 │   │   │                            Sword, The Azurian Ocean, The Topaz Sea, The Western
-│   │   │                            Reaches, The Seretis, Borkum Reef, The Hesperine Isles
-│   │   ├── Regions/               ← An'Hiseret, Athregal, Ziramat
+│   │   │                            Reaches, The Seretis, Borkum Reef, The Hesperine Isles, The Eight Forts
+│   │   ├── Regions/               ← An'Hiseret, Athregal, Ziramat, The Aldari Peninsula
 │   │   └── Adamantis/     ← ★ campaign frontier (base-towns TBD)
 │   ├── Characters/
 │   │   ├── Ancestries/            ← Dwarven Clans, Ziramati Dragonkin, Elves
@@ -46,6 +46,6 @@ New Armis Campaign/
 
 ## Conventions
 - **Hub note:** [[The Armisian Empire]] — link every faction, location, NPC, and lore note back to it.
-- **Dating:** **AF (After Founding)**, counting up from the founding of Armis. The campaign present is **994 AF**. See [[Timeline (Armis)]].
+- **Dating:** **AF (After Founding)**, counting up from the founding of Armis. The campaign present is **4850 AF**. See [[Timeline (Armis)]].
 - Follow the linking heuristics in the repo-root `CLAUDE.md` (cap ~3–4 links per note, specific → general).
 - Index stubs are prefixed `_` so they sort to the top of each folder; replace/expand them as content grows.

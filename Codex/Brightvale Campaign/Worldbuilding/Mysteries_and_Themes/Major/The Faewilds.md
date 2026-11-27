@@ -14,3 +14,5 @@ The connection between the mortal world and the Faewilds was severed at the [[Ap
 [[House Aerincorvus]] maintains the **Concordance** — a systematic archive of anomalous reports collected from druidic communities and Elven settlements describing possible Faewilds contact since the [[Apostasy]]. These incidents are rare, often ambiguous, and dismissed by most institutions. The Aerincorvus investigators treat them as data points in a pattern. Three generations of case files now support the working hypothesis that the connection was *closed deliberately* — and may therefore be re-opened.
 
 The question of how is currently unanswered.
+
+> **GM truth.** The hypothesis is right. As the Umbra spread and aether collapsed at the Apostasy, the **Archfae sealed Nywannwn from their side**. It was a deliberate closing, so in principle it can be reopened. See Cosmology: [[The Faewild]].

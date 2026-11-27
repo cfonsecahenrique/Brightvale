@@ -5,13 +5,13 @@
 **Naming Traditions (Celtic):** *Cillian, Ciara, Eira, Maeve, Aodhán, Faolan, Fíadh, Elowen, Enriel, Cirdan, Hwynfer, *Taliesin*.*
 
 ![[Pasted image 20260420134820.png]]
-## Elven Magic — The Formulaic Tradition
+## Elven Magic — Deep Intuition
 
-Elven magic is built on **reason**. Where human mages historically reached for raw instinct or faith, Elven practitioners study the underlying logic of a phenomenon until the spell becomes an inevitable conclusion rather than an act of will. To make water boil, an Elven mage understands heat transfer. To move air, they understand pressure and void. The magic follows from the understanding.
+Elven magic is built on **attunement**. Elves evolved under the strongest aether the world has known and sense it the way some animals sense a magnetic field. An Elven mage does not reason a spell into being; they feel the flow of the Weave and move with it, as naturally as breathing. It is the oldest arcane tradition still practiced in the Vale.
 
-This yields precision and surprising reach — a mage who grasps the principle behind one effect can extrapolate to related effects that would take other traditions decades of practice. The cost is equally distinctive: the logical architecture that enables such precision can become a prison. A mage who has built a perfectly consistent internal framework may find themselves unable to advance past a certain point — not for lack of power, but because their own reasoning has ruled something out. Elven scholars call these **Arcane Locks**, and they are considered the tradition's defining hazard. Breaking one typically requires recognizing it as a self-imposed constraint rather than a genuine limit, then finding the crack in the logic — or abandoning logic entirely, at least momentarily.
+This gives Elven magic a depth and ease no learned tradition matches, and a weakness no learned tradition shares: it follows the aether. When the aether wanes, Elven magic and Elven lives wane with it. After the Apostasy's crash, many Elven mages found their gift thinned to a trickle, and the slow recovery of the aether is something every Elf in Brightvale feels in their body.
 
-Elven scholars have long described the old human approach to magic — pure instinct and belief, no framework at all — with the somewhat ambivalent phrase *the wisdom of humans*. The respect in it is genuine. What humans could accomplish in their most desperate, unthinking moments has rarely been replicated by any formulaic practitioner.
+Elven mages have long described the old human approach to magic — pure instinct and belief, no framework at all — with the somewhat ambivalent phrase *the wisdom of humans*. The respect in it is genuine: humans reach by belief what Elves reach by attunement. The formulaic **Arcanum** that Brightvale's Academy teaches is neither; it is revived Armisian Wizardry.
 
 See [[Magic Schools]] for a full comparison of the three traditions.
 

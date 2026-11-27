@@ -13,5 +13,8 @@ The curses, servants and spawn the gods left behind when they withdrew. See **[[
 - **[[Beasts of the Wildlands]]**: trolls, bog-hags, winter wolves and the Wild Hunt of the northern bog and tundra.
 - **[[Glacier Giants]]**: the ice-borne enemy of [[Athregal]].
 - **[[Marvels and Beasts]]**: the Pliny-style catalogue of the age's wonders.
+- **[[The Azurian Serpent]]**: the great sea-drakes of the open western ocean.
+- **[[The Isle-Touched]]**: the natives and the husks of [[Adamantis]].
+- **[[Here Be Monsters]]**: the monsters of the margins, retreated to the blank map's edges.
 
 *Stub — add adversary notes here. Use the `generate-daggerheart-adversary` skill for stat blocks.*

@@ -6,7 +6,7 @@ The short of it: **Armis did not defeat the dead. It survived the dead for centu
 
 ---
 
-## The Long Stalemate (before 744 AF)
+## The Long Stalemate (before 4600 AF)
 
 For centuries Armis and [[An'Hiseret]] were natural enemies, separated by a stretch of the southern Central Sea and by an abhorrence that made peace unthinkable. The enmity is older even than that: it was **Amun-Atir's seizure of the Seretis** — turning humanity's southern cradle to the death-cult — that drove the other gods to withdraw northward and nurture the peoples who founded Armis, Caen, and Himilkos. The two empires were enemies from the moment the second one existed.
 
@@ -18,7 +18,7 @@ But the wall worked both ways. Whenever Armis tried to *land* and carry the war 
 
 ---
 
-## The Awakening Changes Everything (744 AF)
+## The Awakening Changes Everything (4600 AF)
 
 The [[Aetherweave Mastery|Aetherweave Awakening]] turned the passive moat into an active weapon. Once the Empire could **command Water**, the dead's one weakness became a blade in Armisian hands:
 
@@ -48,7 +48,7 @@ The war did to the An'Hisereti command-network what no Armisian army ever could.
 
 ---
 
-## The Conquest (~900 AF)
+## The Conquest (~4755 AF)
 
 Armis struck into that chaos with everything the Awakening had given it. A naval invasion drove up the great river and the delta; Aetherwrights washed the disordered dead from the Empire's path and severed the surviving controllers; marine columns seized the holy sites one by one. Critically, they reached the high sanctum **mid-rite** — interrupting Xol-amun's own soul-binding, the ritual meant to seat the victor in a restored, eternal body. The rite was never completed.
 

@@ -3,6 +3,12 @@
 
 Welcome to the **Brightvale** lore repository, an expansive chronicling of a world choked by the [[Umbra]] and the remnants of the once-great Armisian Empire. This repository serves as the foundational knowledge graph for the Emberdawn setting, meticulously organized for use with [Obsidian](https://obsidian.md).
 
+## Campaign Settings
+
+- **[[Codex/Brightvale Campaign/Worldbuilding/Overview|Brightvale]]** — the post-apocalyptic valley after the Apostasy.
+- **[[Codex/Old Armis Campaign/Worldbuilding/Overview|Old Armis]]** — the Armisian Empire during its golden age.
+- **[[Codex/The Shattered Crown Campaign/Worldbuilding/Overview|The Shattered Crown]]** — the Aldari Realm in the Century of Blood, after the Empire's fall.
+
 ---
 
 ## 🌑 The Setting: A World in Eclipse

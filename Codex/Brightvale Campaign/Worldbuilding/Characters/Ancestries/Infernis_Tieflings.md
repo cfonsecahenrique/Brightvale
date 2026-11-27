@@ -2,7 +2,7 @@
 
 ### Origins of the Shard-Kin
 
-The **[[Infernis_Tieflings|Infernis]]**, commonly known as **[[Infernis_Tieflings|Tieflings]]**, are a race that did not exist before the **[[Apostasy]]**. Their emergence was the direct result of desperate bargains struck during the cataclysm's earliest, darkest years. To survive the encroaching [[Umbra]] or to maintain their status, various noble lineages and desperate individuals formed pacts with extra-planar entities. The unforeseen consequence for these "Pact-Holders" was a permanent alteration of their bloodlines, passing down devilish or demonic traits to all their descendants.
+The **[[Infernis_Tieflings|Infernis]]**, commonly known as **[[Infernis_Tieflings|Tieflings]]**, are not an ancient people: like the Aasimar, they are always the fruit of **divine meddling** with human bloodlines, and Infernis lines existed before the **[[Apostasy]]**. Brightvale's unusually large Infernis population is the result of the desperate bargains struck during the cataclysm's earliest, darkest years, when far more pacts were made than in any age before. To survive the encroaching [[Umbra]] or to maintain their status, various noble lineages and desperate individuals formed pacts with extra-planar entities. The unforeseen consequence for these "Pact-Holders" was a permanent alteration of their bloodlines, passing down devilish or demonic traits to all their descendants.
 
 ### The Two Hues of the Cursebairn
 
@@ -27,7 +27,7 @@ At most, those who devote their life to The Beacon may take on Latinate names to
 
 The extraplanar entities the original Pact-Holders bargained with — Devils and Demons, now long vanished from the world — practiced magic through **obsessive specialization**. They chose one domain and studied it until understanding became instinct, and instinct became something harder to name: a certainty so total that reality simply cooperated.
 
-This tradition, called **Warlock magic**, lives on in the Infernis bloodline. It does not function like Elven formulaic magic, which builds universal frameworks. A Warlock picks a single subject — transmutation, binding, force, shadow — and devotes everything to it. They begin with theory. They go further. Eventually, the distinction between knowing something and *being able to do* it collapses entirely.
+This tradition, called **Warlock magic**, lives on in the Infernis bloodline. It does not function like the formulaic Arcanum, which builds universal frameworks. A Warlock picks a single subject — transmutation, binding, force, shadow — and devotes everything to it. They begin with theory. They go further. Eventually, the distinction between knowing something and *being able to do* it collapses entirely.
 
 The most disorienting expression of Warlock magic is in questions of physical law. A Warlock who has spent decades mastering movement — who has interrogated, at every level, how bodies interact with the world — will eventually stop asking *how* to move through air, and begin asking instead why they *couldn't*. You walk without consciously directing each muscle. You do not reason through gravity with each step. Flight, to a Warlock who has understood movement deeply enough, is not a feat. It is simply an absence of the assumption that it isn't possible.
 

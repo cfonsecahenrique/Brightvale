@@ -2,7 +2,7 @@
 
 The **true arctic** beyond **[[Athregal]]** — a waste of advancing ice, freezing ocean, and black fjords, ruled by giants and, past even them, by a **withdrawn god of winter** on his lonely seat at the top of the world.
 
-> **GM-only.** The Ice Giants are the god's court or his wardens; the **God of Winter** is one of the withdrawn powers who keep the **[[The Edges of the World|edges of the world]]**. Reachable; not conquerable.
+> **GM-only.** The Ice Giants are the god's court or his wardens; the **God of Winter** (in truth a Divine Offspring or demigod; see [[The Gods]]) is one of the withdrawn powers who keep the **[[The Edges of the World|edges of the world]]**. Reachable; not conquerable.
 
 ## Giants Upon the Ice
 Past Athregal and the **[[Glacier Giants]]** of the known war lies the high arctic, where the Athregali speak of **giants who rule over the ice** — lords of the high glacier, seen only by the most daring Armisian explorers to sail those waters and return. Whether they are greater kin of the Glacier Giants, something older, or the same tale grown in the telling, no Armisian can say.

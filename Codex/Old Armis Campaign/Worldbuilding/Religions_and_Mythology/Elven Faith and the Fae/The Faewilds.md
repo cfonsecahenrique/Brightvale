@@ -1,6 +1,6 @@
 # The Faewilds — the Otherworld
 
-The Otherworld of the Elves: a realm of spirits and seasons that lies alongside our own and touches it at **thresholds**. The Elves call it by names an outsider is wiser not to repeat — *Annwn*, the Hidden Country, the world under the hill — and they do not worship its powers. They **bargain** with them, host them, fear them, and very occasionally walk in among them and come back changed, if they come back at all.
+The Otherworld of the Elves: a realm of spirits and seasons that lies alongside our own and touches it at **thresholds**. The Elves call it by names an outsider is wiser not to repeat — *Nywannwn* ("New Annwn"), the Hidden Country, the world under the hill — and they do not worship its powers. They **bargain** with them, host them, fear them, and very occasionally walk in among them and come back changed, if they come back at all.
 
 This is a magic of **bargain and glamour**, wholly unlike the Empire's planar [[Aetherweave Mastery|Aetherweave]] or [[An'Hiseret|An'Hiseret's]] necromancy — older than both, and answerable to neither.
 
@@ -24,7 +24,15 @@ The year turns between them at the cross-quarter nights, when the veil is thinne
 Not gods — **things you fear and bargain with**:
 - The **Summer Lord and May Queen**; the **Hag of Winter**.
 - **The Lord of the Hunt** — who rides the **Wild Hunt** across the night sky on the storm, his hounds baying, gathering up the souls of those caught out under it. To hear the Hunt is terror; to be ridden down by it is to be taken into the hill forever.
-- Countless lesser folk: the river-mothers and spring-maidens, the lord of the green wood, the **Good Neighbours** of mound and hollow, the small folk of hearth and field.
+- Countless lesser folk: the river-mothers and spring-maidens, the lord of the green wood, the small folk of hearth and field.
+
+## The Truth Beneath the Folklore (GM)
+
+- **Nywannwn.** The Faewild's true name is **Nywannwn**, "New Annwn": the Aelder Elves who sculpted it from aether during the Dimming named it after **Annwn**, the lost homeland of their pre-Dimming civilisation. See Cosmology: [[The Faewild]].
+- **The Fae are the Archfae**, the surviving High Elves, not nature spirits. "Powers of nature" is how outsiders understand them.
+- **The Two Courts** are two Archfae factions. The **Summer Lord**, **May Queen**, **Hag of Winter** and **Lord of the Hunt** are titles held by ancient Archfae.
+- **The lesser folk** (river-mothers, spring-maidens, small folk of hearth and field) are fae-blooded beings, aether-born creatures of the Deep Weave, or Archfae wandering in animal and spirit shapes.
+- **The Pact and the Good Neighbours.** At some point a **Pact** was formed between the Fae and the **Lesser Elves** of the ancient grove-enclaves such as **Eldion**, who are called the **Good Neighbours** under that pact. They became the **Protectors of the Thresholds**. In return, the two peoples exchange frequent diplomatic visits, and the Fae bestow significant **aether power** on the enclaves' **Druidic leaders**.
 
 ## The Rules — Folklore Is Law Here
 
@@ -49,9 +57,9 @@ The thresholds open widest on the festival nights — and a venturer who shelter
 
 ## Cold Iron — the Bane, and the Slow Closing
 
-The one sure defence, and the seed of catastrophe: **cold iron breaks glamour, repels the Fae, and seals the thresholds.** A nail of iron over the door, a blade of iron in the hand, and the Good Neighbours cannot come — which is why the Elves who live alongside the Otherworld have always kept iron out, working bronze and gold and stone instead.
+The one sure defence, and the seed of catastrophe: **cold iron breaks glamour, repels the Fae, and seals the thresholds.** Cold iron is not common iron but one of the several metals the **Dwarves** brought with them: an iron-like ore that **absorbs aether**. A nail of it over the door, a blade of it in the hand, and the Fae cannot come — which is why the Elves who live alongside the Otherworld have always kept iron out, working bronze and gold and stone instead.
 
-Which makes the Empire's **Iron Tide** a quiet apocalypse. As Dwarven iron spreads through the land — every blade forged, every nail in every new building — the veil thickens and the Fae withdraw. **The Faewilds are receding as iron advances**, the thresholds closing one by one, and the Empire is severing the world from the Otherworld without the faintest idea it is doing so. The druids of Eldion know. They cannot stop it, and no one with power will believe them. See [[The Closing Doors]].
+Which makes the Empire's **Iron Tide** a quiet apocalypse. Across the wider world the aether is **rising** in this age, and the doors to Nywannwn are multiplying. But wherever Dwarven cold iron spreads (every blade forged, every nail in every new building) it drinks the aether around it, and the thresholds nearby go dead. **The Faewilds are receding wherever cold iron advances**, the old country's thresholds closing one by one even as doors open elsewhere, and the Empire is severing the world from the Otherworld without the faintest idea it is doing so. The druids of Eldion know. They cannot stop it, and no one with power will believe them. See [[The Closing Doors]].
 
 ## Hooks (GM)
 

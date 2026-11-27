@@ -4,25 +4,28 @@ Magic in Brightvale — commonly called **Aetherweaving** — does not operate f
 
 ---
 
-## I. The Formulaic Tradition — *Elven Magic*
+## I. The Formulaic Tradition — *The Arcanum*
 
-Elven magic is the oldest continuously practiced arcane tradition in Brightvale. Its defining feature is **reason**. An Elven mage does not simply reach for a flame and demand it move — they understand *why* a flame moves, what causes heat to propagate, how one body transfers energy to another. From that understanding, the magic follows.
+The **Arcanum** is revived **Armisian Wizardry**: the logical, scientific aetherweaving born at the Armisian **Awakening**, which manipulates aether artificially by **depleting its sources**. It is the youngest kind of aetherweaving in the world, lost in the Apostasy and rebuilt by the Vale's scholars from what the Empire left behind. Its defining feature is **reason**. An Arcanist does not simply reach for a flame and demand it move — they understand *why* a flame moves, what causes heat to propagate, how one body transfers energy to another. From that understanding, the magic follows.
 
-This approach yields remarkable precision and reach. A student who grasps the underlying principle can extrapolate to spells that would otherwise require decades of rote practice. Understanding why water boils — the transfer of thermal energy, the physics of phase change — allows an Elven mage to produce the effect from first principles rather than repetition. They can reason *into* power that pure intuition could never reach.
+This approach yields remarkable precision and reach. A student who grasps the underlying principle can extrapolate to spells that would otherwise require decades of rote practice. Understanding why water boils — the transfer of thermal energy, the physics of phase change — allows an Arcanist to produce the effect from first principles rather than repetition. They can reason *into* power that pure intuition could never reach.
 
-The trade-off is equally distinctive. Formulaic magic sacrifices the raw, unchained force of instinct. An Elven mage will rarely match the sheer emotional output of an unstructured practitioner in their most desperate moment. More dangerously, the logical framework can become a prison. A mage who has reasoned herself into a complete and internally consistent theory of fire may find herself unable to work cold magic — not because she lacks the ability, but because she has constructed frameworks that make it logically impossible *to herself*. These are called **Arcane Locks**: self-imposed cages of perfectly correct reasoning that prevent further growth until the mage recognizes them and dismantles them, either by reasoning her way out or by temporarily abandoning reason entirely.
+The trade-off is equally distinctive. Formulaic magic sacrifices the raw, unchained force of instinct. An Arcanist will rarely match the sheer emotional output of an unstructured practitioner in their most desperate moment. More dangerously, the logical framework can become a prison. A mage who has reasoned herself into a complete and internally consistent theory of fire may find herself unable to work cold magic — not because she lacks the ability, but because she has constructed frameworks that make it logically impossible *to herself*. These are called **Arcane Locks**: self-imposed cages of perfectly correct reasoning that prevent further growth until the mage recognizes them and dismantles them, either by reasoning her way out or by temporarily abandoning reason entirely.
 
 The [[Aetherweaver Academy]]'s **Progressive Aetherweaving** faction draws heavily from this tradition.
 
 ---
 
-## II. Unstructured Magic — *The Wisdom of Humans*
+## II. The Intuitive Traditions — *Elven Attunement and the Wisdom of Humans*
 
-Before the Elves brought their formulaic tradition to Brightvale's mages, Humankind did not practice magic the way it is taught today. Pre-Apostasy human magic operated on an entirely different principle: **belief**.
+**Elven magic** is the oldest continuously practiced arcane tradition in Brightvale, and it is **deep intuition**, not formula. Elves sense the aether as some animals sense a magnetic field, and weave it by attunement rather than calculation. Sorcerers and druids work in the same intuitive way, if less deeply. See Cosmology: [[Aether]].
+
+
+Before the Arcanum was revived, Humankind did not practice magic the way it is taught today. Pre-Apostasy human magic outside the Armisian academies operated on an entirely different principle: **belief**.
 
 There was no logic. No framework. No theory of underlying forces. A human who needed to survive pulled on the raw certainty that they *would* survive, and reality bent to accommodate it. Faith moved flame. Grief split stone. The desperate, delirious conviction that you could do something made it real.
 
-Elven scholars — whose tradition prizes precision above all — have long referred to this as *the wisdom of humans*: a phrase that carries genuine respect despite its condescending edge. The formulaic tradition produces precision; unstructured magic at its heights produces **miracles** — effects that no structured framework could anticipate or replicate. The Dawnfather himself is believed to have worked in this mode, and his sacrifice that created the Beacon may have only been possible because he never stopped to consider whether it could be done.
+Elven mages, whose own magic is intuitive, have long referred to this as *the wisdom of humans*: a phrase that carries genuine respect, because humans reach by belief what elves reach by attunement. The formulaic tradition produces precision; unstructured magic at its heights produces **miracles** — effects that no structured framework could anticipate or replicate. The Dawnfather himself is believed to have worked in this mode, and his sacrifice that created the Beacon may have only been possible because he never stopped to consider whether it could be done.
 
 This tradition survives today in fragments: in the ecstatic faith of the [[Caretakers of the Beacon]], in the instinct-driven combat magic of veteran [[Slayers]] who have stopped thinking and started *knowing*, and in the **Old Magic** faction at the Academy, which studies pre-Apostasy arcane artifacts in the hope of recovering what was lost. 
 

@@ -1,4 +1,4 @@
-﻿# The Hesperine Isles
+# The Hesperine Isles
 
 The **westernmost place currently known** to the **[[The Armisian Empire|Armisian Empire]]** — a **temperate archipelago** far out past **[[Adamantis]]**, on the dim western edge of the charts. *(Armisian name, "the western isles," from* Hesperos*, the west; sailors also call them the **Drifting Isles**, for reasons that become clear below.)*
 

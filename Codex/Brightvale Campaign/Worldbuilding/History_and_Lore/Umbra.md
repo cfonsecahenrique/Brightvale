@@ -21,7 +21,9 @@ All places outside the walls of [[Medsen|Emberdawn]] are commonly referred to as
 
 - **The Woods & Beasts:** Trees turn to brittle black glass or become weeping nexuses that broadcast the Shadow’s song. Animals lose their original shapes, mutating into nightmarish beasts of numerous tentacle limbs that grasp and spear, their flesh dissolved into sensory filaments and "Void-Flux."
 - **The Rotlords:** The [[Slayers]] speak in hushed tones of these Great Horrors. They are massive nexuses of forest will and dark magic — towering cathedrals of rotting flesh and fungal might that are constantly increasing their mass, amplifying the Malignant Echo to warp all life in their path.
-- **The Fallen Host:** Perhaps most disturbing is the talk of blasphemous angelic beings — remnants of old, forgotten pantheons that were left behind and corrupted by the shadow, now serving as cruel heralds of the void.
+- **The Fallen Host:** Perhaps most disturbing is the talk of blasphemous angelic beings — remnants of old, forgotten pantheons that were left behind and corrupted by the shadow, now serving as cruel heralds of the void. *(GM: these are **Divine Offspring** who stayed at the Apostasy and were corrupted by the Umbra.)*
+
+> **GM truth (worldbuilder secret):** the Umbra is **unchecked soul-aether**. At the Apostasy the gods' soul-cycle machinery broke apart and released the soul-aether stored for collection at that starby, with no god left to contain it. Demons, interstellar soul-eaters that landed in the last cycle, grow fat on it. See [[The Soul Cycle]].
 ### IV. The Hollowing of the Soul
 
 The subversion of a mind to the Dark, known as **Hollowing**, is the total erasure of the self:

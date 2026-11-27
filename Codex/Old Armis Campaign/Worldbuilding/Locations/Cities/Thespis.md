@@ -1,4 +1,4 @@
-# Thespia
+# Thespis
 
 A city of the **[[The Armisian Empire|Armisian Empire]]**, on the **southeastern coast** of the **[[The Central Sea]]** near **[[Aelunos]]** and **[[Lissipos]]** — the youngest patron city in the Empire, and proud of exactly that.
 

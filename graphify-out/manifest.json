@@ -1,0 +1,2647 @@
+{
+  ".chronicler.vault.json": {
+    "mtime": 1782057210.1350932,
+    "ast_hash": "02208e16cf07903c3898b4952f24b829",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1785608813.7584338,
+    "ast_hash": "6c8a7a167967721cc4f5948da889c3aa",
+    "semantic_hash": ""
+  },
+  ".claude/settings.local.json": {
+    "mtime": 1793127925.1122613,
+    "ast_hash": "08d1d87f064c4c1cbbb7f6df11ba1261",
+    "semantic_hash": ""
+  },
+  ".obsidian/app.json": {
+    "mtime": 1794412698.9111683,
+    "ast_hash": "87b5d70041a76e5f2671ebcaacbd3f4a",
+    "semantic_hash": ""
+  },
+  ".obsidian/appearance.json": {
+    "mtime": 1795176562.0766258,
+    "ast_hash": "a0c8bc9481a42feb02dec789b4db9976",
+    "semantic_hash": ""
+  },
+  ".obsidian/community-plugins.json": {
+    "mtime": 1794412700.6557178,
+    "ast_hash": "f53db476d9ee74a8ee7b6c20b19ef424",
+    "semantic_hash": ""
+  },
+  ".obsidian/core-plugins.json": {
+    "mtime": 1794412698.363337,
+    "ast_hash": "7c877bea49eaeabb100563bd157b9051",
+    "semantic_hash": ""
+  },
+  ".obsidian/graph.json": {
+    "mtime": 1793128063.0554185,
+    "ast_hash": "98777b1f45c7fd189563740835d0bc9b",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/daggerforge/main.js": {
+    "mtime": 1775659789.7766042,
+    "ast_hash": "7f76c4a095fe3f89ad1f52a4ef13ea40",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/daggerforge/manifest.json": {
+    "mtime": 1775659789.4181273,
+    "ast_hash": "ceed2949978c66f7935dcad0ebac5a72",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/dataview/data.json": {
+    "mtime": 1795176562.0776262,
+    "ast_hash": "643ad16d25ad1000f2f25ddfde33e54d",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/dataview/main.js": {
+    "mtime": 1775659735.4510527,
+    "ast_hash": "8ddd18d36bfef5c241e7d147f8b31d27",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/dataview/manifest.json": {
+    "mtime": 1775659735.0593684,
+    "ast_hash": "d32e8819a2a4841067c0a4e8055cc22f",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/infranodus-graph-view/main.js": {
+    "mtime": 1775659768.7410312,
+    "ast_hash": "ad1edef95c82a97dc637bc3bcad03d41",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/infranodus-graph-view/manifest.json": {
+    "mtime": 1775659768.26638,
+    "ast_hash": "ed8429525545273132ddf44c6f40a272",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-5e-statblocks/data.json": {
+    "mtime": 1794412698.448,
+    "ast_hash": "67f49d9170a9a7aa406ead40e475e090",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-5e-statblocks/main.js": {
+    "mtime": 1775659897.9960842,
+    "ast_hash": "090f3429c2f0ec06d22056ed2e1d1f3d",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-5e-statblocks/manifest.json": {
+    "mtime": 1775659897.4058082,
+    "ast_hash": "d0daf8d353a110b7ba48cbd825f3e691",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-excalidraw-plugin/data.json": {
+    "mtime": 1775659776.393,
+    "ast_hash": "fd2ea18f80cbd503908d7c9d33f4f3ca",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-excalidraw-plugin/main.js": {
+    "mtime": 1775659732.6930573,
+    "ast_hash": "b15506a1877dab1002a6a1450163b7c0",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/obsidian-excalidraw-plugin/manifest.json": {
+    "mtime": 1775659732.355542,
+    "ast_hash": "0313ec329d0d6b7bb23f67b92eb728aa",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/statblock-sidekick/main.js": {
+    "mtime": 1775659805.156375,
+    "ast_hash": "0d5fa02de6e9815ad7754a7e0034b8da",
+    "semantic_hash": ""
+  },
+  ".obsidian/plugins/statblock-sidekick/manifest.json": {
+    "mtime": 1775659804.7742887,
+    "ast_hash": "6f1e5a87497371e16ff9d84fe147c9a0",
+    "semantic_hash": ""
+  },
+  ".obsidian/themes/AnuPpuccin/manifest.json": {
+    "mtime": 1775659021.3366559,
+    "ast_hash": "457d4f6b1464b187e3e0cc3b7d55677c",
+    "semantic_hash": ""
+  },
+  ".obsidian/themes/Primary/manifest.json": {
+    "mtime": 1778852923.9678912,
+    "ast_hash": "1867f42ced3bcbebea6d1b14be1663ab",
+    "semantic_hash": ""
+  },
+  ".obsidian/themes/Wasp/manifest.json": {
+    "mtime": 1775658992.8557541,
+    "ast_hash": "c679de74031abdb2515543b5f7e33184",
+    "semantic_hash": ""
+  },
+  "Atlas/old-armisian-empire.json": {
+    "mtime": 1781532390.2286382,
+    "ast_hash": "fe5e9c224eee0105b7fdfc39ee715362",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/build.py": {
+    "mtime": 1781438787.4509144,
+    "ast_hash": "e4066ba8ee462b4eec25667f06412f70",
+    "semantic_hash": ""
+  },
+  "_system/views/vault-home/view.js": {
+    "mtime": 1795176917.3902593,
+    "ast_hash": "09e3be4df30309598a6dd8e9e9ad02b0",
+    "semantic_hash": ""
+  },
+  "read_readmes.py": {
+    "mtime": 1775659276.9841666,
+    "ast_hash": "f3415d231d4ce291ca2393b2acc50855",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1785608813.7378054,
+    "ast_hash": "c232166e6492ba1ed955030b16979b05",
+    "semantic_hash": ""
+  },
+  ".claude/skills/generate-daggerheart-adversary/SKILL.md": {
+    "mtime": 1778595053.032741,
+    "ast_hash": "e3deb5af1bbc37ea2b6320d77d42efad",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/SKILL.md": {
+    "mtime": 1785608813.7357986,
+    "ast_hash": "62aa0f6529a7784d9542c575a87d7077",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/add-watch.md": {
+    "mtime": 1785608752.6158109,
+    "ast_hash": "d59d027fe449f06aa03905a01184e779",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/exports.md": {
+    "mtime": 1785608752.6168149,
+    "ast_hash": "9da2a2152e60a22f07f05fed5158f287",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/extraction-spec.md": {
+    "mtime": 1785608752.6168149,
+    "ast_hash": "42fef56a01698118f7fd722acdadea34",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/github-and-merge.md": {
+    "mtime": 1785608752.6188333,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/hooks.md": {
+    "mtime": 1785608752.6188333,
+    "ast_hash": "3f545db6ce646650bb9de588f5512a27",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/query.md": {
+    "mtime": 1785608752.6198385,
+    "ast_hash": "3c46f8ad006874260614ed8657d02307",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/transcribe.md": {
+    "mtime": 1785608752.620839,
+    "ast_hash": "67b6a5fa6c0974e18f60db9f8932fbd8",
+    "semantic_hash": ""
+  },
+  ".claude/skills/graphify/references/update.md": {
+    "mtime": 1785608752.6218386,
+    "ast_hash": "9378bd03d56baaf78bd738ab3848f142",
+    "semantic_hash": ""
+  },
+  ".gemini/skills/generate_daggerheart_adversary.md": {
+    "mtime": 1778090327.0627978,
+    "ast_hash": "beaea0f2e6fb3194ec44db8dfdfe836a",
+    "semantic_hash": ""
+  },
+  "Assets/Daggerheart SRD.md": {
+    "mtime": 1781438787.5444763,
+    "ast_hash": "50961b126933c46e0bb221c0f5b83c1d",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1793127925.1122613,
+    "ast_hash": "c61fb3c081221fa55a71e8f6bcdf3551",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Brightvale Home.md": {
+    "mtime": 1795176561.6780322,
+    "ast_hash": "74bca0fab89006486ebd2bd0ed346921",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/One Shot session notes.md": {
+    "mtime": 1781438787.4249165,
+    "ast_hash": "85175520a1c2bfde08246e1e7136f950",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/The Veiled God's Lantern \u2014 GM Notes.md": {
+    "mtime": 1781438787.4259148,
+    "ast_hash": "5521cc2af062a45b7d6415e1a2017eeb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/call_of_the_wilds.md": {
+    "mtime": 1792143495.8659165,
+    "ast_hash": "449cd69af1b868d2c5100cfa933db8cb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/crypts_of_zothu.md": {
+    "mtime": 1793127925.1143641,
+    "ast_hash": "687826f3349486baa524011d2d085f24",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/resupply_ember4.md": {
+    "mtime": 1793127925.1143641,
+    "ast_hash": "035b0ccaa0db3aad2c56d82c55eb50ee",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/silence_ember7.md": {
+    "mtime": 1793127925.1165395,
+    "ast_hash": "0670ca6885aa8ac74750d8d636bd7c91",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/the_beast_of_the_high_pastures.md": {
+    "mtime": 1792143495.868454,
+    "ast_hash": "e6da46fb1c84c0036f182421b2c60399",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/the_dwarven_deep.md": {
+    "mtime": 1792143495.8689735,
+    "ast_hash": "2d995e65354be9a8ca0697579e7a465d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/the_gate_of_souls.md": {
+    "mtime": 1792143495.8689735,
+    "ast_hash": "7f82b12dd57b9065a2dc15d3dbac95a6",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/the_noble_house_claim.md": {
+    "mtime": 1793127925.1175714,
+    "ast_hash": "2c168ecfce68ed5df74fbd5105a40722",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_1/the_veiled_goddess.md": {
+    "mtime": 1793127925.1180856,
+    "ast_hash": "5b63112a5356e3e3ee954440c38d0443",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/beyond_the_sealed_door.md": {
+    "mtime": 1781449649.69364,
+    "ast_hash": "172cd15af2bdaf19f5fec9320b1f9361",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_drowned_colonnades.md": {
+    "mtime": 1792143495.8709843,
+    "ast_hash": "d312cd88c7dbed89a2b63fa0bbdb30b1",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_fire_in_the_cooperage.md": {
+    "mtime": 1792143495.8709843,
+    "ast_hash": "94a7548b3ad91881d46b7260eac5ca0b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_hollow_peaks.md": {
+    "mtime": 1792143495.8719838,
+    "ast_hash": "ba5b7581ad64c9bd1b0dd58260caee8c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_river_road.md": {
+    "mtime": 1792143495.8719838,
+    "ast_hash": "b2520e33109de5b64a2a9f4b06c334f5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_undercity.md": {
+    "mtime": 1781449700.786316,
+    "ast_hash": "36c737bf10ed86279389f3e95bd4aaec",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_2/the_widening_schism.md": {
+    "mtime": 1792143495.8729837,
+    "ast_hash": "aa4f4ba45624ef48bdf871d1f821ee10",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_3/riders_on_the_imperial_road.md": {
+    "mtime": 1792143495.8729837,
+    "ast_hash": "744bae134d30ca8cb43066e629a85978",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_3/the_athenaeum.md": {
+    "mtime": 1792143495.8739843,
+    "ast_hash": "a5b63d81d4ad1e24b88d6f28bdfe61ed",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_3/the_century_of_blood.md": {
+    "mtime": 1792143495.8739843,
+    "ast_hash": "53ac6af310924f95febc1688f90be0c4",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_3/the_dimming_beacon.md": {
+    "mtime": 1793127925.1180856,
+    "ast_hash": "e3af94e95add7a71b8ae984212cf9edb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/Tier_3/the_weaving_city.md": {
+    "mtime": 1792143495.8749843,
+    "ast_hash": "e185c789eefef293f3e0bd6b677d5288",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Quests/_quest_template.md": {
+    "mtime": 1781447360.817683,
+    "ast_hash": "cd847a35c1c16a40a9f37cdaeeb4f490",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Short_Stories/Aurrag's Expedition Report.md": {
+    "mtime": 1781438787.426919,
+    "ast_hash": "b6b51f05bb7e4a4450bec099a216a282",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Short_Stories/Official Expedition Report \u2014 The Aldred Commission.md": {
+    "mtime": 1793127923.6656349,
+    "ast_hash": "a1a4d7aec796d8c551c0a3dabc2f1c0d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/Welcome_to_Brightvale.html": {
+    "mtime": 1781438787.449915,
+    "ast_hash": "96b63a17d4b5356cd99e5b5a4539887c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/test.txt": {
+    "mtime": 1781438787.483923,
+    "ast_hash": "098f6bcd4621d373cade4e832627b4f6",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/ancestries.md": {
+    "mtime": 1781438787.4879222,
+    "ast_hash": "9c55fccf84d1e8957a73d3e35a1dfbfb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/character-creation.md": {
+    "mtime": 1781438787.4889228,
+    "ast_hash": "25f04249a167f548e2684a148662a2e5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/guilds.md": {
+    "mtime": 1781438787.4889228,
+    "ast_hash": "d5ef37b97ee0fab79a9f4d237fc5b63d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/history-and-legendarium.md": {
+    "mtime": 1781438787.489923,
+    "ast_hash": "dd533ac6c1f7d3b1b5a853eea30d1df4",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/introduction.md": {
+    "mtime": 1781438787.4904277,
+    "ast_hash": "1ab52dfb4f9c40d5c604cc895ebc98cf",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/noble-houses.md": {
+    "mtime": 1781438787.4904277,
+    "ast_hash": "1b1e0917aa18d571c1916e4ef218d24f",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/order-of-brightvale.md": {
+    "mtime": 1781438787.4914343,
+    "ast_hash": "487a3afd70bfc1d31757dca9faea64dd",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/rumours.md": {
+    "mtime": 1781438787.4924343,
+    "ast_hash": "70052ce02918bfc771e7a8017d07eafe",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/the-umbra.md": {
+    "mtime": 1781438787.4924343,
+    "ast_hash": "386b96d16a51abccc981e8510f2f0d42",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Pale Dirge.md": {
+    "mtime": 1781438787.4934351,
+    "ast_hash": "e33755e6f430ee21d4a1cd2e87b602b7",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Revenant Shamble.md": {
+    "mtime": 1781438787.494438,
+    "ast_hash": "8c32d0736cda03be82c7c5dc2bb8e86f",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Revenant Warden.md": {
+    "mtime": 1781438787.494438,
+    "ast_hash": "d0089ea8bd454fdf29893acf7b65721c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Rotblood.md": {
+    "mtime": 1781438787.495438,
+    "ast_hash": "d5294cde8fd54bd97d39055642949b0d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Umbra-Horde.md": {
+    "mtime": 1781438787.495438,
+    "ast_hash": "dfca81556272ba7168313cf6c8cb9dd6",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Daggerheart_Statblocks/Umbra-Touched Angel.md": {
+    "mtime": 1781438787.4964378,
+    "ast_hash": "9af08a308b0a29a517d84ffb0354374c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Dragons.md": {
+    "mtime": 1781438787.4964378,
+    "ast_hash": "63c7c6127aacb3ebc3bc5ccc8dce4294",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Fae.md": {
+    "mtime": 1781438787.4964378,
+    "ast_hash": "e31f758437bb2c485333636b0cb0af40",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Griffin.md": {
+    "mtime": 1781438787.4974337,
+    "ast_hash": "20e5e1a037a41e35b8e07686c58c5a83",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Revenant.md": {
+    "mtime": 1781438787.4974337,
+    "ast_hash": "ac3088e108dde0cdc2f5ac33c0a41282",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Rotblood.md": {
+    "mtime": 1781438787.498434,
+    "ast_hash": "c38559a683a1097ebeb06977806095ba",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Rotlord.md": {
+    "mtime": 1781438787.498434,
+    "ast_hash": "9783df1182eea11c136f643a6c7ae742",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Shatter-Wing Angel.md": {
+    "mtime": 1781438787.498434,
+    "ast_hash": "b81f88197d7df0061afd22a02add5997",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Stilt Stabbers.md": {
+    "mtime": 1781438787.4994333,
+    "ast_hash": "7510879db86054ffa53e0a8470e49abd",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Umbra-Touched Fiends.md": {
+    "mtime": 1781438787.4994333,
+    "ast_hash": "69f8ec77a4f988fa28a4d18bcf8ca8dd",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Bestiary/Various unnamed Umbra-touched monsters.md": {
+    "mtime": 1781438787.5004342,
+    "ast_hash": "b5f7bb5bbd948df11037e6e264cfa906",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Dwarvenkind.md": {
+    "mtime": 1781438787.5004342,
+    "ast_hash": "aa4533e9025ce28271b795236647d316",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Elves (Faefolk).md": {
+    "mtime": 1794569701.1607187,
+    "ast_hash": "f1e391a3a1c298421bcacbf2d0833cdf",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Halflings.md": {
+    "mtime": 1794737292.5118155,
+    "ast_hash": "c025412278f85467ead523b632293ea3",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Humankind.md": {
+    "mtime": 1794569701.2074564,
+    "ast_hash": "5a0bdba836b8676d1fac991287351724",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Infernis_Tieflings.md": {
+    "mtime": 1794569701.270585,
+    "ast_hash": "76367c8167d1f9a04d5902494b28b9da",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/Ancestries/Orcenfolk.md": {
+    "mtime": 1781438787.5024333,
+    "ast_hash": "c1999e606574a2997f97e2e834762245",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Aldred Gwyn.md": {
+    "mtime": 1781438787.503438,
+    "ast_hash": "0cc3e7dd4647d6259e055e204d32dad5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Azi Lugner.md": {
+    "mtime": 1784829293.4802356,
+    "ast_hash": "02321dfd8e625879566c539f1b6b869a",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Cillian the Old.md": {
+    "mtime": 1781438787.503438,
+    "ast_hash": "ae85e7d7d4f8718d32004f40ee22a9e9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/First Steward Elowen the Wise.md": {
+    "mtime": 1781438787.504447,
+    "ast_hash": "b54e9fa9d607f14087b052f2764a7d31",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Florian Maximus Aerincorvus.md": {
+    "mtime": 1780915169.0414305,
+    "ast_hash": "e394f83f95a8abbbd8d9849e2caa9dea",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Grand Explorer Mira Ravenna.md": {
+    "mtime": 1781438787.504447,
+    "ast_hash": "0aea9720313bdea94a5ec39547d1dedb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/King Alfwyn.md": {
+    "mtime": 1781438787.5054455,
+    "ast_hash": "1a6bb852074de9273cb95d5d46ca1d54",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Lord Commander Varis Lugner.md": {
+    "mtime": 1793127923.6682703,
+    "ast_hash": "2f536cb14d4afb38157628013ea2c35d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Makjar One-Eyed, First Slayer.md": {
+    "mtime": 1781438787.5054455,
+    "ast_hash": "c00a1e0134b6f5cb22ed2005fe69e1b8",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Theodor Stjormund.md": {
+    "mtime": 1781438787.5064435,
+    "ast_hash": "b3dc65ed641c4ec9cf5e1a041d8420f9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Yuriko Ruinweaver.md": {
+    "mtime": 1781438787.5064435,
+    "ast_hash": "256fe4d0c2cac14c874266129420cc7b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Characters/NPCs/Zorael Lugner.md": {
+    "mtime": 1793127923.6682703,
+    "ast_hash": "cf077c18a8248679e02985201f7ebc35",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Guilds/Aetherweaver Academy.md": {
+    "mtime": 1781438787.5074422,
+    "ast_hash": "ade03da30b9efe3b8a7de1a99c7c790c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Guilds/Caretakers of the Beacon.md": {
+    "mtime": 1781438787.5084455,
+    "ast_hash": "76319c74f78f0f8c40425fc26d9bf0bf",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Guilds/Emberguard.md": {
+    "mtime": 1793127923.6682703,
+    "ast_hash": "0512bdf3b88c63b65898936dac5b2e02",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Guilds/Explorers' Guild.md": {
+    "mtime": 1781438787.5094469,
+    "ast_hash": "25ee8109b7051fae279e1dc4aeb673f5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Guilds/Slayers.md": {
+    "mtime": 1781438787.5094469,
+    "ast_hash": "2bee1b867e7f8df646194ea2205fcd1c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Kings of Brightvale.md": {
+    "mtime": 1794527225.7668548,
+    "ast_hash": "ab99d2485e9f8f0f6e56ba57f00acb63",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Dwarven Families/Clan Hjalrim.md": {
+    "mtime": 1781438787.511447,
+    "ast_hash": "0fea8e963de37523a1bc3d83496aba5e",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Dwarven Families/Clan Sigr.md": {
+    "mtime": 1781438787.511447,
+    "ast_hash": "0cc890983fa9e492973ecc6880667d76",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Dwarven Families/Clan Sti\u00f3rmund.md": {
+    "mtime": 1781438787.5124474,
+    "ast_hash": "15b8b9ce7a4045d3d7430306cd445ec5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Extinct/House Rjioha.md": {
+    "mtime": 1781438787.5134437,
+    "ast_hash": "4ddc9b943e50c72bed9b254c2388fb2d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Extinct/House Volex.md": {
+    "mtime": 1781438787.5134437,
+    "ast_hash": "d1a5b0e34e897bf7a5b379e94009dcb5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Aerincorvus.md": {
+    "mtime": 1781606250.1205704,
+    "ast_hash": "7a31b9001920df04021d58e70925290d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Aurelian.md": {
+    "mtime": 1781606208.7396543,
+    "ast_hash": "4ded16d3d1cfccbcdcd0709a33915fd9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Iyengar.md": {
+    "mtime": 1781606190.948417,
+    "ast_hash": "3a479749e1b26b94eefdee02161057db",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Kaewdyn.md": {
+    "mtime": 1781606194.607856,
+    "ast_hash": "d326d3bb9b1973ed0cb86f2d85c62719",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Lugner.md": {
+    "mtime": 1793127923.6682703,
+    "ast_hash": "7e5706e76a8d17b4c29e80f7ae0e0be3",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Old/House Von Zoltraak.md": {
+    "mtime": 1781606187.6568696,
+    "ast_hash": "3e8835b5ebc935159b15ee6656fb04c6",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Recent/House Ashwood.md": {
+    "mtime": 1781438787.5174477,
+    "ast_hash": "96d6d897ccce90807e914bebf7ed75ef",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Recent/House Drevorn.md": {
+    "mtime": 1781438787.5174477,
+    "ast_hash": "77a4c08e59779be57ce3bb90ec9c6ac7",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Recent/House Kaze.md": {
+    "mtime": 1781438787.5184479,
+    "ast_hash": "119d3bf4897ee4fdbafacdacb02ef8b2",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Recent/House Ravenna.md": {
+    "mtime": 1781438787.5189602,
+    "ast_hash": "aa2d5816807422ede820ffa5e57786b5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Noble Houses/Recent/House Thalum.md": {
+    "mtime": 1781438787.5189602,
+    "ast_hash": "fd0da1143fb0a8a31fb5597ba3d2f11d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/Order in the Vale.md": {
+    "mtime": 1781438787.5189602,
+    "ast_hash": "5dd24e12d44d99ecebdbefc765300a3a",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/The Council of Seven.md": {
+    "mtime": 1781438787.5199654,
+    "ast_hash": "31bac9bcf88841a0da371ae04c90b9a9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Factions_and_Organizations/The Monarchy.md": {
+    "mtime": 1781438787.5199654,
+    "ast_hash": "1158f06ae48db7831b02b1c1e6fb6f59",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Apostasy.md": {
+    "mtime": 1781438787.5209613,
+    "ast_hash": "4e2572293edb6b2aed6108e7e238be2d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Current Religious and Political Landscape.md": {
+    "mtime": 1781438787.5209613,
+    "ast_hash": "2667f9e2849c4c3743677f37bb5b6dfb",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Economy.md": {
+    "mtime": 1781438787.5209613,
+    "ast_hash": "7c43ec4c0b902ed2f4485307b825c625",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Heimsfar.md": {
+    "mtime": 1781438787.5224662,
+    "ast_hash": "deefbcf2f32e54438b81facfca300877",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Magic Schools.md": {
+    "mtime": 1794569701.0853038,
+    "ast_hash": "4a41818629b1e4da1ccf89d92dd2bc96",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Religions.md": {
+    "mtime": 1781438787.5234756,
+    "ast_hash": "710c0c4d59658f0e075176e445ae9aad",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/The Blinded Ones.md": {
+    "mtime": 1781438787.5234756,
+    "ast_hash": "95fac7d9179131527289b9ad8f2ba395",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/The Brightblood War.md": {
+    "mtime": 1781438787.5244722,
+    "ast_hash": "804cd0388ffed8dc670a543c45f06eac",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/The Concordance.md": {
+    "mtime": 1794737292.5258133,
+    "ast_hash": "f7f9883049b1533d85f68f1c703befec",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Timeline.md": {
+    "mtime": 1781438787.5254738,
+    "ast_hash": "46b6fab709fa63eb3f88dd961ea88cb5",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/History_and_Lore/Umbra.md": {
+    "mtime": 1794700830.458139,
+    "ast_hash": "e74ea4c04100858990a44cffcab23a22",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Items/Lunarciel.md": {
+    "mtime": 1781438787.5264738,
+    "ast_hash": "9facf089798e0c15c4653285ec5d1179",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Nanobanana Map Prompts.md": {
+    "mtime": 1793127924.8259306,
+    "ast_hash": "d11398aebca59e20bab8022f36ab901b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Network.md": {
+    "mtime": 1790090645.838899,
+    "ast_hash": "a8a1f77158243158591ad16ac4bcc35c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Towns & Cities/Aeldenbarrow.md": {
+    "mtime": 1790091465.3148866,
+    "ast_hash": "7ce0ec4e4818056b2c26fc1a51c41a91",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Towns & Cities/Aurore.md": {
+    "mtime": 1793127923.671402,
+    "ast_hash": "9463f08bafd2759859e1cb5f61bd10e7",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Towns & Cities/Emberfort.md": {
+    "mtime": 1781438790.166543,
+    "ast_hash": "c7aa6b534272fbdff03a13ba69fff269",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Towns & Cities/Hvergi.md": {
+    "mtime": 1781438787.5294726,
+    "ast_hash": "08b79b305af8ea7249f3e575fef73449",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Towns & Cities/Medsen.md": {
+    "mtime": 1793127923.671402,
+    "ast_hash": "afa6ec534729cddf2c130e3c14892e03",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Villages/Halfling Hearthlands.md": {
+    "mtime": 1790090645.838899,
+    "ast_hash": "fcc45ee2a5054cfa7b64a2135e72095b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Villages/Orska.md": {
+    "mtime": 1790091465.3216755,
+    "ast_hash": "d6e25fbb6505e69b50eeed08ffdad59c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Villages/Thistle Falls.md": {
+    "mtime": 1790091465.3216755,
+    "ast_hash": "3a94ee80b6f49f8618d39b939d97b644",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Villages/Three Bridges.md": {
+    "mtime": 1790091465.3232033,
+    "ast_hash": "f0647ff7669bb408c7812388818ca38b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/Brightvale/Villages/Veikryss.md": {
+    "mtime": 1793127923.672939,
+    "ast_hash": "f239ea03336f034255ec142778fff2d9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Ezaro.md": {
+    "mtime": 1792007483.630468,
+    "ast_hash": "0fff56f764e9aae3ba02d0a46d8525bd",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Himilk.md": {
+    "mtime": 1791999825.0990398,
+    "ast_hash": "04b4b0b2f1ad265b54f58048ac12b818",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Ideas of Places in the Wastes.md": {
+    "mtime": 1781438790.1675432,
+    "ast_hash": "9f5ceeb892f7ec3f9b7957b9ef3bd227",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Orierba.md": {
+    "mtime": 1791999825.0853827,
+    "ast_hash": "8a00bae0ffe85c32e4aa05ecad5e241d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Ruins of the Imperial City of Armis-Caen.md": {
+    "mtime": 1781438787.5324764,
+    "ast_hash": "deffaf33afbc5178f2f769d44b25fa78",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/The Somber Gorge.md": {
+    "mtime": 1793127923.673512,
+    "ast_hash": "514f367075884ab402afc7ad064881a4",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Trivers.md": {
+    "mtime": 1791999825.0943382,
+    "ast_hash": "4616f12f13485d0413a52eb63d3ee44b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/Venaglios.md": {
+    "mtime": 1791999825.080835,
+    "ast_hash": "c01d88dc4f96a55130e5d21dee492629",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The Apostasy.md": {
+    "mtime": 1794737292.54288,
+    "ast_hash": "5739a3846b4cdd89aa0a0fc83dcb5266",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The Beacon.md": {
+    "mtime": 1781438787.5364769,
+    "ast_hash": "f3acce3f5237e9de8e1338c36a0f19d0",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The Dead Umbra Empire.md": {
+    "mtime": 1794587550.8891335,
+    "ast_hash": "5d17e4aa83d4b47f7d8e2857c8c98765",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The Faewilds.md": {
+    "mtime": 1794523216.5387459,
+    "ast_hash": "5c7502a75da88415500a478e849fb8ba",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The False Sun-Born Theory.md": {
+    "mtime": 1781438787.5384724,
+    "ast_hash": "8462ff02ad636a482c8669bcc0ffa1f7",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Major/The Undercity.md": {
+    "mtime": 1781438787.5384724,
+    "ast_hash": "189b41804433b50a44262d9ee6db04ae",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Minor/Cult of the Goddess.md": {
+    "mtime": 1793127925.1180856,
+    "ast_hash": "3b9969dc46aa73ccaa0e7e2c54fcf551",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Minor/Dragon Eggs.md": {
+    "mtime": 1781438787.540476,
+    "ast_hash": "79e1465bf55ed0cd6a1055df8ebb7605",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Minor/Modern Vampires of the Vale.md": {
+    "mtime": 1781438787.540476,
+    "ast_hash": "60f982f169e96e7fd772e4487118a013",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Minor/The Lost Legion.md": {
+    "mtime": 1781438787.5414724,
+    "ast_hash": "51177a6ce711d17242b5f740b444bbf3",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Mysteries_and_Themes/Minor/Tournaments.md": {
+    "mtime": 1781438787.5414724,
+    "ast_hash": "38be7693f32d8180d25b0f9d81e9dcb9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Overview.md": {
+    "mtime": 1781438787.5414724,
+    "ast_hash": "e9bfd983854adc9c33d9a4468a8c1fae",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Quests_and_Campaigns/The Call of the Wilds.md": {
+    "mtime": 1781438787.5424743,
+    "ast_hash": "53f6de4eb258e80f465e47d8cfbaf72b",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Rules_and_Mechanics/Making Adversaries.md": {
+    "mtime": 1781438787.5444763,
+    "ast_hash": "c255abc3583930dc446f736f4442c60c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Rules_and_Mechanics/Umbra-Touched Monsters.md": {
+    "mtime": 1781438787.5454764,
+    "ast_hash": "b362de2ffc7b59fb5babd36bc22ed4bc",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Rules_and_Mechanics/Umbra_Augmentation_and_Humanity.md": {
+    "mtime": 1781438787.5464754,
+    "ast_hash": "186d43f70b2971fa57fd1fd12f309d14",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Aether.md": {
+    "mtime": 1794736752.9494483,
+    "ast_hash": "c1f98508a4089a63003e55bc4920db44",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Deep History Timeline.md": {
+    "mtime": 1794737254.97477,
+    "ast_hash": "e8d07b90a979d49b59858a0d757594c1",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Divinity/The Gods.md": {
+    "mtime": 1794749435.917812,
+    "ast_hash": "66133a6a723b7c5dcf0d17d59ba43702",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Divinity/The Soul Cycle.md": {
+    "mtime": 1794749435.889299,
+    "ast_hash": "4da0d8f43c45224ffddf02a3e53dca52",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Ground Rules.md": {
+    "mtime": 1794700721.3522997,
+    "ast_hash": "c3f7bddbedebdb547d31871802818053",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Open Questions.md": {
+    "mtime": 1794750058.8793995,
+    "ast_hash": "da031619a6313eb2df64a0013285a820",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Peoples/Elves.md": {
+    "mtime": 1794523216.661454,
+    "ast_hash": "1e093a8266df2398f3b406c373752f87",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Peoples/Halflings.md": {
+    "mtime": 1794737277.9113216,
+    "ast_hash": "8fdfc403bd626526d27a8f01371fe1db",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Peoples/Origins of the Peoples.md": {
+    "mtime": 1794623939.2512527,
+    "ast_hash": "9c489eb56bf7af66e75c1c1ab5a82188",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/Peoples/The Aelder Elves and the Archfae.md": {
+    "mtime": 1794521406.2495306,
+    "ast_hash": "cd39d69312df78dbc5253f6c242d6bc4",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/The Ancients and Their Ruins.md": {
+    "mtime": 1794737277.8366826,
+    "ast_hash": "1397f0f17dbdc51d0222ac3528cb2f3a",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/The Faewild/The Faewild.md": {
+    "mtime": 1794737277.9263742,
+    "ast_hash": "80b6d896a7599488c4b76ac729a8fbce",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/The Faewild/Thresholds, Groves and Druids.md": {
+    "mtime": 1794522457.491377,
+    "ast_hash": "4c3b90e17714e9d4af52a4ec3946b2bc",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/The Sky/Celestial Events.md": {
+    "mtime": 1794737277.8883195,
+    "ast_hash": "73f4ad1d9a95736f1a7243fae352faa2",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/The Sky/The Rings and Moons.md": {
+    "mtime": 1794737277.898324,
+    "ast_hash": "29b0c476cc77250409326136a05bea8b",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/World Geography.md": {
+    "mtime": 1794594834.588275,
+    "ast_hash": "37b3df18fefc0109f6084df76737a5d0",
+    "semantic_hash": ""
+  },
+  "Codex/Cosmology/_Cosmology Index.md": {
+    "mtime": 1794737292.4837742,
+    "ast_hash": "179d520ed1905f0a6b6c5abc0f20a0bd",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Introduction.md": {
+    "mtime": 1794587497.8359346,
+    "ast_hash": "33feb54cdae88394505566d55b773918",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Old Armis Home.md": {
+    "mtime": 1795176561.2276063,
+    "ast_hash": "c5c5204848685827937d38cecef514a1",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_barrows_of_eldion.md": {
+    "mtime": 1792143495.8805096,
+    "ast_hash": "b7d23de41bebdb7b8a1e22b926bdb430",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_dwarven_debt.md": {
+    "mtime": 1781778114.5947788,
+    "ast_hash": "8f4d0c752497f1a5b7ca3eeb50ad81e0",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_island_not_on_the_chart.md": {
+    "mtime": 1792143498.9286015,
+    "ast_hash": "db4a95e87d31c16d5e738cf7b7dc94cd",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_reef_problem.md": {
+    "mtime": 1781449257.2911353,
+    "ast_hash": "c55de9ba782cbe201af5d04b5a893ddc",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_reef_question.md": {
+    "mtime": 1792143495.8805096,
+    "ast_hash": "1c9855ea385b82d2f15da5fa5be14eb2",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_senators_charge.md": {
+    "mtime": 1792143495.8815105,
+    "ast_hash": "6d6bf6ad2bdac96307cd1971287b5678",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_thing_in_the_iron.md": {
+    "mtime": 1792143499.2966945,
+    "ast_hash": "1c2cdaac530a9e26169cae909edf451d",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_1/the_zergas_run.md": {
+    "mtime": 1781449210.4179485,
+    "ast_hash": "9581bdea21ad275ef8c249c4163f5696",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_blessing_of_the_fleets.md": {
+    "mtime": 1792143499.4812453,
+    "ast_hash": "1a182fb1bbcb3e8336cbb1edd61c0a74",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_deserters_cache.md": {
+    "mtime": 1781778114.5987778,
+    "ast_hash": "9ca9f6796b285e41fb4851054fbac77f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_eye_in_the_desert.md": {
+    "mtime": 1792143495.8830152,
+    "ast_hash": "0b7fdb43bd21e461f6712d0ddc4093d0",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_god_of_winter.md": {
+    "mtime": 1792143495.8830152,
+    "ast_hash": "556948761c9adb4f3f6e38a9bf89cc0e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_grass_sea_road.md": {
+    "mtime": 1792143495.8840213,
+    "ast_hash": "87b4da9319a689cb4d853cc5a07175ec",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_hesperine_silence.md": {
+    "mtime": 1792143499.927912,
+    "ast_hash": "85d9b9f65bb9fb5e301a0e4343076b04",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_residuum_run.md": {
+    "mtime": 1781778114.5997787,
+    "ast_hash": "84ea473bb3a0eb231c8720c8bb5b4754",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_secession.md": {
+    "mtime": 1781778114.6017768,
+    "ast_hash": "133269941f31f5ef192b757540ed034e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_source_of_the_seretis.md": {
+    "mtime": 1792143495.8845265,
+    "ast_hash": "3d1a3917a468d67fb19139f24f669dea",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_2/the_untamed_isle.md": {
+    "mtime": 1792143495.8845265,
+    "ast_hash": "7d298e3eb843da450d8306ec16e8ede3",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_3/adamantis.md": {
+    "mtime": 1781778114.6042876,
+    "ast_hash": "da162147ec0c430c863f83c9d37b8c7f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_3/knives_at_the_reception.md": {
+    "mtime": 1792143495.8855329,
+    "ast_hash": "f911dcc64c238802aaca7aec79bb48f6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_3/the_heart_of_adamantis.md": {
+    "mtime": 1792143495.8855329,
+    "ast_hash": "9734d30c4b565af19dcb2b031620ddd8",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_3/the_red_empire.md": {
+    "mtime": 1792143495.8855329,
+    "ast_hash": "8cde7d838158703aab50ff27186f155c",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_3/the_wandering_necropolis.md": {
+    "mtime": 1794587498.026153,
+    "ast_hash": "1b3c1e5bcfdccad78a8356909f3faf8d",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_4/the_amun_orb.md": {
+    "mtime": 1794587498.041292,
+    "ast_hash": "b7f6dd512c02432a1614f720dae5ccde",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_4/the_heart_of_the_red.md": {
+    "mtime": 1794587498.0544226,
+    "ast_hash": "64b39283657f0e9ea00bf74224088eed",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_4/the_quickening.md": {
+    "mtime": 1792143495.888563,
+    "ast_hash": "717780e260dc635c3d8d908c0e12d07a",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/Tier_4/the_war_in_heaven.md": {
+    "mtime": 1794587498.07561,
+    "ast_hash": "f1dffa4ee63050776869f62aca0044d6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Quests/_quest_template.md": {
+    "mtime": 1781447360.817683,
+    "ast_hash": "cd847a35c1c16a40a9f37cdaeeb4f490",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/README.md": {
+    "mtime": 1794587497.8446865,
+    "ast_hash": "d3689e637edff2d1f20f31fee9742819",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Short_Stories/The Chronicle of Hannor the Far-Sailed.md": {
+    "mtime": 1794587498.089564,
+    "ast_hash": "4f38c4d40ebd77dd64cf29bb675c1cf5",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Short_Stories/_Short Stories Index.md": {
+    "mtime": 1781438787.549477,
+    "ast_hash": "7340a04e0fb294006d266c62902ba560",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/Glacier Giants.md": {
+    "mtime": 1793127925.1180856,
+    "ast_hash": "3494311621513faf231562f5e58849b6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/Here Be Monsters.md": {
+    "mtime": 1791999729.0610473,
+    "ast_hash": "967d690204999ffd7538c57930981a68",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/Marvels and Beasts.md": {
+    "mtime": 1794522457.3063319,
+    "ast_hash": "9546ecc5e8e8985cf53202590d599876",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Azurian Serpent.md": {
+    "mtime": 1791999729.0563736,
+    "ast_hash": "8684a6d147f7715447917878ff2b6e8c",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Bull-King of the Horned Court.md": {
+    "mtime": 1790955833.492387,
+    "ast_hash": "c5b18887725f5e0ffbd9dc8813b424b7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Cyclopes of the Pyrrhai.md": {
+    "mtime": 1790955847.13896,
+    "ast_hash": "263caca3928846c5f4098b6d7a56cb9a",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Gorgon Ysmene.md": {
+    "mtime": 1790955857.0036995,
+    "ast_hash": "102bcf1375e0a09ea9bb510238036332",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Hydra of Enneara.md": {
+    "mtime": 1794587498.1682887,
+    "ast_hash": "e30cf70343aef5fd8f902d609f8419ed",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/The Isle-Touched.md": {
+    "mtime": 1791999740.8457494,
+    "ast_hash": "8c02b041e53c2c1dcb2ffe173dabe405",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Bestiary/_Bestiary Index.md": {
+    "mtime": 1793127925.1180856,
+    "ast_hash": "0c830374a88fddbb2bb02c748b1f2620",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/Ancestries/Aldari.md": {
+    "mtime": 1794590576.8907542,
+    "ast_hash": "b5d7a9ad39812c4be2bc791f04314bfa",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/Ancestries/Dwarven Clans.md": {
+    "mtime": 1781438787.5514767,
+    "ast_hash": "7eb3389ca3d0a9ad60634776ce4057fe",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/Ancestries/Elves.md": {
+    "mtime": 1794523216.369938,
+    "ast_hash": "640428f3ad922db54f18e10b77ac3063",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/Ancestries/Ziramati Dragonkin.md": {
+    "mtime": 1794521392.6501007,
+    "ast_hash": "6bdd5b4b400bc609db7824cf3fd3b9ef",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Arcys.md": {
+    "mtime": 1793127924.8269684,
+    "ast_hash": "5fc08adeae885baf3a9d0a76f34b8999",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Azhdashar.md": {
+    "mtime": 1794587498.2492187,
+    "ast_hash": "6db4748e6b8f126279ab4c30ab9f8a58",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Edwyn.md": {
+    "mtime": 1793127924.8274891,
+    "ast_hash": "373969f172dd4d7f9d42f2b89dad7755",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Hazi Winter Falcon.md": {
+    "mtime": 1793127924.8280127,
+    "ast_hash": "09dabc1e2ba0d8a1c6c72c13728e1ded",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Keredigion.md": {
+    "mtime": 1793127924.8285341,
+    "ast_hash": "a02edbe66d3982f7feaa59797892f885",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Selyf, the Serpent King.md": {
+    "mtime": 1793127924.829056,
+    "ast_hash": "bfb392abacded4622ae4214ac7990b27",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/The Archon Priests.md": {
+    "mtime": 1781539722.5840693,
+    "ast_hash": "edc8a63f7056cf4712225256e7565452",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/Xyris.md": {
+    "mtime": 1793127924.8295705,
+    "ast_hash": "d20f609605c9584b6c94f52b7df0ca8e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Characters/NPCs/_NPCs Index.md": {
+    "mtime": 1781539730.3091888,
+    "ast_hash": "d92efce1afc5acadefcbdd7878ea22db",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Factions_and_Organizations/The Reef-Born.md": {
+    "mtime": 1781438787.5534768,
+    "ast_hash": "2243809619bb300bc16cb98408b909b6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Factions_and_Organizations/_Factions Index.md": {
+    "mtime": 1781438787.5544736,
+    "ast_hash": "94721557af9b1c0f59aca57ec0447fb3",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Aetherweave Mastery.md": {
+    "mtime": 1794587498.3382423,
+    "ast_hash": "e40757b5c0aef59efedec853f198b79a",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Age of Heroes and the Withdrawal of the Gods.md": {
+    "mtime": 1794737292.58186,
+    "ast_hash": "a213b243e838b16cb935f0d8b76aa9b4",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Imperial Governance.md": {
+    "mtime": 1781562618.4716184,
+    "ast_hash": "1af1f05a442bee14f8fcadee271cfeba",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Iron and Bronze.md": {
+    "mtime": 1794569594.4743686,
+    "ast_hash": "da754e50272bdb641cb37dadc8e23297",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Origins of the Peoples.md": {
+    "mtime": 1794737292.5563073,
+    "ast_hash": "c3d1020fbc8b27ec20d91e763c8103cf",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Peoples and Faith.md": {
+    "mtime": 1782325287.8321638,
+    "ast_hash": "fd9597cde326c18e733d82bd5ac29d1a",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Aldari Kingdoms.md": {
+    "mtime": 1794590576.5629983,
+    "ast_hash": "2f12b11b823dddf74765f048aee8355d",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Armisian Empire.md": {
+    "mtime": 1794591348.6821651,
+    "ast_hash": "094d8aa1a7cd7e9b651c4f98c6aa28ad",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Battle of Wulfsgard.md": {
+    "mtime": 1793127924.831679,
+    "ast_hash": "1ef4853bc3c16bb2c5c372696b2e36c7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Conquest of An'Hiseret.md": {
+    "mtime": 1794587498.4327228,
+    "ast_hash": "5173c707c3336e8cb1bccae6c52cd329",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Great Eruption.md": {
+    "mtime": 1794591348.6350222,
+    "ast_hash": "4404c6db6b1859d2a10181718858c4e4",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/The Pattisian Wars.md": {
+    "mtime": 1793127924.832234,
+    "ast_hash": "0faa1ea3ef7c033f5b5ba182ef6d1de2",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Timeline (Armis).md": {
+    "mtime": 1794737292.5698752,
+    "ast_hash": "8edc79e618768653a70f570afc41d949",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/History_and_Lore/Trade and Daily Life.md": {
+    "mtime": 1793127925.1257257,
+    "ast_hash": "146daf7f6deb0e47aa23858a654dd780",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Items/The Amun-Orb.md": {
+    "mtime": 1781778114.6382935,
+    "ast_hash": "5c8dedd321965236dd55f4729b874724",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Items/The Death-Crystal.md": {
+    "mtime": 1781539485.5333903,
+    "ast_hash": "63450bfbb75c693a1d062b863abfcee7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Items/The Eye of the Desert.md": {
+    "mtime": 1781606017.7756217,
+    "ast_hash": "99c241904b31f5f9854239e537a21e76",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Items/_Items Index.md": {
+    "mtime": 1781606322.676069,
+    "ast_hash": "b27121e7e8ac594d63d2a238cece8f7f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Adamantis/Adamantis.md": {
+    "mtime": 1790956150.6127746,
+    "ast_hash": "e08bbefa51f8d01fb584c36c9138600f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Aelunos.md": {
+    "mtime": 1792157533.9415665,
+    "ast_hash": "651265716b641a24be28fbc852a14a55",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Arakses.md": {
+    "mtime": 1781438787.5574732,
+    "ast_hash": "a59a21835e1c6b9f5524c3c7fc9d31da",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Armis-Caen.md": {
+    "mtime": 1794591076.4102707,
+    "ast_hash": "b9e32734bfcaac81475d0d9667e096c8",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Armis.md": {
+    "mtime": 1781557504.300502,
+    "ast_hash": "4d93266f34744fcaec4301391678cd6e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Asimo.md": {
+    "mtime": 1792157556.1998074,
+    "ast_hash": "bed01a849e4e212c2572fe5338e6c405",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Atir.md": {
+    "mtime": 1794587498.5882425,
+    "ast_hash": "531619bcbc4393669cd21019e222a49c",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Atnas.md": {
+    "mtime": 1781438787.5584726,
+    "ast_hash": "a47b3300bb710eab63c4f41f379d49f7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Caen.md": {
+    "mtime": 1781557504.7408495,
+    "ast_hash": "4d93266f34744fcaec4301391678cd6e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Eldion.md": {
+    "mtime": 1791999729.0530672,
+    "ast_hash": "4dc4ea681cc9632dbf4012f90fae6ada",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Elikrys.md": {
+    "mtime": 1781438787.559472,
+    "ast_hash": "60f03b326688ca8841134cc03711c86f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Ezaro.md": {
+    "mtime": 1794587498.6382594,
+    "ast_hash": "fcf43e734a605133986a95f3ce640cce",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Himilkos.md": {
+    "mtime": 1793127925.12774,
+    "ast_hash": "00fa7fcb5766d4574b606390c14e0ca0",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Hiraks.md": {
+    "mtime": 1781438787.5604734,
+    "ast_hash": "1070fd7cc02e699a952deab029a03fc0",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Lissipos.md": {
+    "mtime": 1794590586.8379045,
+    "ast_hash": "1e460fac562deb16b6474f9e3b6a7eab",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Lyx.md": {
+    "mtime": 1794590576.7481565,
+    "ast_hash": "f342f6c6d50c894552e19a76ec2e4031",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Medessos.md": {
+    "mtime": 1793127925.1308181,
+    "ast_hash": "639a00ee9239a281ab2a2225fc245e04",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Orierba.md": {
+    "mtime": 1794587498.69833,
+    "ast_hash": "c2178a9ea8a9a131052d7b7923174c02",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Pattis.md": {
+    "mtime": 1794587498.7211685,
+    "ast_hash": "91077277088a591a18900fc1e5278643",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Saidz.md": {
+    "mtime": 1781438787.5624769,
+    "ast_hash": "1b21f55d37c86bfd7f21472afb729740",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Thespis.md": {
+    "mtime": 1792157535.7022643,
+    "ast_hash": "54b6f34682d81af0d9586c9b02fdd09d",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Triverium.md": {
+    "mtime": 1793127925.1323435,
+    "ast_hash": "6c092108bcb100e83f84a22c522b0332",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Venagillium.md": {
+    "mtime": 1793127925.1323435,
+    "ast_hash": "39a66e1e0b734ae3f3214171bea51210",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Xol.md": {
+    "mtime": 1794587498.771066,
+    "ast_hash": "5ebdcdbe49dcfdabe2019ad09fad7296",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Yaviks.md": {
+    "mtime": 1781438787.5644767,
+    "ast_hash": "d8d2b5bb6ef7a05caf82d432e373a4c4",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Cities/Zergas-by-Azure.md": {
+    "mtime": 1793127925.1323435,
+    "ast_hash": "430c40217eb38d2a2846a2363faf17a9",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/Borkum Reef.md": {
+    "mtime": 1793127925.1357615,
+    "ast_hash": "7c3616c4570246c86214e07a23e8e9e5",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/Mount Alster.md": {
+    "mtime": 1793127924.833801,
+    "ast_hash": "e55b14e601024f60ec34ff34692f87a7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/Mount Zidjka.md": {
+    "mtime": 1793127924.8343215,
+    "ast_hash": "ede77a99003abb657cc0519c50ad6917",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Azurian Ocean.md": {
+    "mtime": 1790956150.6087615,
+    "ast_hash": "7af04311c69369284bb9af5e925883ae",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Central Sea.md": {
+    "mtime": 1790956150.6107683,
+    "ast_hash": "739ec7a22bca05530eff8493c09335b5",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Eastern Steppes.md": {
+    "mtime": 1793127925.1357615,
+    "ast_hash": "5e0620b1f6596bf86713cba9561eace6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Edges of the World.md": {
+    "mtime": 1794737292.597941,
+    "ast_hash": "84c376ceac8e2ebc933e38ea69d890f3",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Eight Forts.md": {
+    "mtime": 1794587498.8738928,
+    "ast_hash": "5a1e1e0597e58dfe02e40fd7e346eedd",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Eye of the Richat.md": {
+    "mtime": 1794525747.8959253,
+    "ast_hash": "6de10f34f1047ab15f55dd272109f6c7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Frozen North.md": {
+    "mtime": 1794525747.9423058,
+    "ast_hash": "76b2793392434a601d9415d004f939e7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Hesperine Isles.md": {
+    "mtime": 1793127925.1357615,
+    "ast_hash": "f0430b53c6eae560c8ddd489b544f16a",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Known World.md": {
+    "mtime": 1790956150.6087615,
+    "ast_hash": "6f3b5bb6a85468159d10524a832464c6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Seretis.md": {
+    "mtime": 1781441923.2223725,
+    "ast_hash": "2138bf9da96963e6a26e041324048480",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Titan's Sword.md": {
+    "mtime": 1793127923.6913245,
+    "ast_hash": "aeca0ce9a7a32b7f0172f71628a931bb",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Topaz Sea.md": {
+    "mtime": 1793127925.1357615,
+    "ast_hash": "6cee4751629072a33ce98695bbc1ff07",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/The Western Reaches.md": {
+    "mtime": 1793127925.1357615,
+    "ast_hash": "05a2a518953db6c1cee221c6bc2a510d",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Geography/Wallia.md": {
+    "mtime": 1793127924.834844,
+    "ast_hash": "34556fb7c6b92e1b31c52a12ce5c6030",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Legendary Sites/Ambrakis and the Horned Court.md": {
+    "mtime": 1790955952.5927339,
+    "ast_hash": "086c58b01f06fe13dff3fc5583362ccb",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Legendary Sites/Enneara.md": {
+    "mtime": 1790955960.004928,
+    "ast_hash": "2ae05641f1dea64cd91a92e20fb459be",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Legendary Sites/Hoplonesos.md": {
+    "mtime": 1794587499.0781333,
+    "ast_hash": "11d3c3a0228b99351b35552715d80865",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Legendary Sites/The Garden of Stone.md": {
+    "mtime": 1790955973.9054027,
+    "ast_hash": "23d198f53420f833aab54f40785dc62e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Legendary Sites/The Pyrrhai.md": {
+    "mtime": 1790955970.3673072,
+    "ast_hash": "982c1456545c8ffb299dfa68c1918184",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Nanobanana Map Prompts.md": {
+    "mtime": 1793127924.8353572,
+    "ast_hash": "0267bc2d8a6751c2e1ac1fe73027d255",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Regions/An'Hiseret.md": {
+    "mtime": 1794587499.1724975,
+    "ast_hash": "6603702dfb66eb152daa2c475e96ac07",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Regions/Athregal.md": {
+    "mtime": 1793127925.1390262,
+    "ast_hash": "c83abd06c9c4b7441cb6c15d2000ff9e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Regions/The Aldari Peninsula.md": {
+    "mtime": 1794590576.8142037,
+    "ast_hash": "590c0c19b66db56dcc4fb4be0fc7c3fc",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Regions/The Blood Empire.md": {
+    "mtime": 1781778114.67245,
+    "ast_hash": "003052cd7e1ad4b67b2d22bd925352ac",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Locations/Regions/Ziramat.md": {
+    "mtime": 1794587499.3046045,
+    "ast_hash": "f769f41024fb7ceb517d4c0d2aa865f4",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/Apostasy.md": {
+    "mtime": 1794587535.8084989,
+    "ast_hash": "30e05bf34cd571ce54790140a691fd88",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/The Closing Doors.md": {
+    "mtime": 1794737292.6116045,
+    "ast_hash": "c1363a882c5a245e51b0938c0d991738",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/The Dead Primordial.md": {
+    "mtime": 1791999740.7825356,
+    "ast_hash": "747a8038377dff02f8f505b118be8817",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/The Return of Xol-amun.md": {
+    "mtime": 1794587499.425473,
+    "ast_hash": "86ec553cda6fe86dc2e8e713fcc7a613",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/The Vale to Come.md": {
+    "mtime": 1794587499.4604545,
+    "ast_hash": "43e5b3793d5bef562d15d900b90b7d3e",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/The Wandering Necropolis.md": {
+    "mtime": 1781539408.6180165,
+    "ast_hash": "9209bd251749cd6fc01f5e721182cd91",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Mysteries_and_Themes/_Mysteries Index.md": {
+    "mtime": 1794587499.515538,
+    "ast_hash": "a6da6993115257f38514f90a11fc52a7",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Overview.md": {
+    "mtime": 1794587498.1082458,
+    "ast_hash": "3c93667cf24aef8b3c7ae0d2e194e871",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Quests_and_Campaigns/Plot Hooks.md": {
+    "mtime": 1794587499.5594854,
+    "ast_hash": "dea55202c2f4ec5058e96f5774494b42",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Quests_and_Campaigns/The Periplus - GM Notes.md": {
+    "mtime": 1781778525.1317427,
+    "ast_hash": "9f47536ef2141ed084207b73733dffa2",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Quests_and_Campaigns/_Quests Index.md": {
+    "mtime": 1781778114.6934588,
+    "ast_hash": "e85ff4300b6e4e46f0ebee00dcdb51be",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Aldari Pantheon/_Aldari Pantheon.md": {
+    "mtime": 1794587550.8575423,
+    "ast_hash": "2c0fb90466a655ccc9b84736523a4f8c",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/An'Hiseretian Pantheon/_An'Hiseretian Pantheon.md": {
+    "mtime": 1794587499.7597387,
+    "ast_hash": "d6c4d23e42a07c0e4233ba57944f10b5",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Armisian Pantheon/_Armisian Pantheon.md": {
+    "mtime": 1794736762.2161562,
+    "ast_hash": "4951ea2eb7744a36d442ac1c3855a6b0",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Athregali Pantheon/_Athregali Pantheon.md": {
+    "mtime": 1781438787.5764766,
+    "ast_hash": "c7c86df4a59d9b72139aec7b4adceebd",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Elven Faith and the Fae/The Faewilds.md": {
+    "mtime": 1794523216.252083,
+    "ast_hash": "143113809af739ba2b1b19272d60b6be",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Elven Faith and the Fae/_Elven Faith and the Fae.md": {
+    "mtime": 1794522457.270742,
+    "ast_hash": "d00d31ba187e37ae958a39630daaf52f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Heroes and Legends/_Heroes and Legends.md": {
+    "mtime": 1794587499.9104702,
+    "ast_hash": "7c5e800b7b678e7f3c01e24adf39687f",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/The Primordial Powers/Primordial Dragons.md": {
+    "mtime": 1794589419.04628,
+    "ast_hash": "538ee31ee05a84353110c2e73f4eb0d5",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/The Primordial Powers/Tiamat.md": {
+    "mtime": 1794525747.3882782,
+    "ast_hash": "27cf591de7e0d3efa997d80da86837b6",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/The Primordial Powers/_The Primordial Powers.md": {
+    "mtime": 1794589419.0283287,
+    "ast_hash": "fa2dea086d7907249e5558ddff089210",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/Ziramati Pantheon/_Ziramati Pantheon.md": {
+    "mtime": 1794519881.743817,
+    "ast_hash": "c3f70c3682f0a8df673d5d1710105131",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/_Mythology Index.md": {
+    "mtime": 1794587499.632457,
+    "ast_hash": "f8d5e4045b6227bc64f8d44ae605b202",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Worldbuilding/Religions_and_Mythology/_The Goddess \u2014 GM Truth.md": {
+    "mtime": 1794566424.221266,
+    "ast_hash": "2ef5cc683ef41e0f3d032bc81d9a27ee",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Introduction.md": {
+    "mtime": 1792448953.296204,
+    "ast_hash": "5f00e2e711f991b5036585ae5d571bfd",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/bounty_the_ancient_mine.md": {
+    "mtime": 1792143495.8759842,
+    "ast_hash": "7ab454e43ccaf27b59f60b4922b93948",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/bounty_the_old_barrow.md": {
+    "mtime": 1792143497.933952,
+    "ast_hash": "70d5e33f2d5062392001e5487f1f255e",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/bounty_the_road_bandits.md": {
+    "mtime": 1792143498.0669124,
+    "ast_hash": "c8ae1f97d01053ee2b6d34426a2835e5",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/bounty_the_wizards_cache.md": {
+    "mtime": 1792143495.8769841,
+    "ast_hash": "4dd329564351bca3ca0af5cdce99a7eb",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/the_bandit_chart.md": {
+    "mtime": 1792143495.8774946,
+    "ast_hash": "b3dced9209cea8753f484699187a795a",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/the_bramble_hollow.md": {
+    "mtime": 1792143495.8774946,
+    "ast_hash": "6f95f89ec47b95518168443b86dd5f87",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/the_raid_on_thornfield.md": {
+    "mtime": 1792143495.8785033,
+    "ast_hash": "e2d365c9cdaca2b5b53a22cd9515ac1e",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/the_road_to_the_keep.md": {
+    "mtime": 1792143495.87951,
+    "ast_hash": "956ef85cc460a2198820c000b69e30bc",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Quests/The Shattered Crown/the_shattered_keep.md": {
+    "mtime": 1792143498.6514935,
+    "ast_hash": "1bec328a9553bea98d26f52067845ec7",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/README.md": {
+    "mtime": 1794587500.018229,
+    "ast_hash": "c584fe0f4d9b71870e5e288d0b586712",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Shattered Crown Home.md": {
+    "mtime": 1795176561.4451523,
+    "ast_hash": "8a095d6b77adbf07d7ede2a7173e13a0",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Worldbuilding/Locations/Cities/Ezaro.md": {
+    "mtime": 1794587500.240573,
+    "ast_hash": "5f047b0b0d882ad222d8ed138587b7f0",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Worldbuilding/Locations/Cities/Himilkos.md": {
+    "mtime": 1794587500.267084,
+    "ast_hash": "e86825a4a0dc1c43b588f0960c728ae1",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Worldbuilding/Locations/Cities/Lissipos.md": {
+    "mtime": 1794590586.9244244,
+    "ast_hash": "88f85da2e4c59300007a30b44402cd93",
+    "semantic_hash": ""
+  },
+  "Codex/The Shattered Crown Campaign/Worldbuilding/Overview.md": {
+    "mtime": 1794587500.194043,
+    "ast_hash": "81d0d655906989696cbcb1e5f1cee024",
+    "semantic_hash": ""
+  },
+  "Home.md": {
+    "mtime": 1795176561.1410358,
+    "ast_hash": "17d2bf56919401d8af30f0299eb776f1",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793127925.1475644,
+    "ast_hash": "243cf84cf86f4cc645f1e92ee09a296b",
+    "semantic_hash": ""
+  },
+  "Random Notes.md": {
+    "mtime": 1793127925.149089,
+    "ast_hash": "e36fb146f28cb0203f09fe14fd94705c",
+    "semantic_hash": ""
+  },
+  "Sessions/Players/Player_Characters/Ithmelo.md": {
+    "mtime": 1781438787.4239185,
+    "ast_hash": "4f337d800843bee8e0c5d69c00857c1f",
+    "semantic_hash": ""
+  },
+  "Sessions/Players/Player_Characters/Ruhmy.md": {
+    "mtime": 1781438787.4239185,
+    "ast_hash": "e126c78690d2e9b35153254e21c2283a",
+    "semantic_hash": ""
+  },
+  "Venturer's Trail.md": {
+    "mtime": 1793127924.8358765,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": ""
+  },
+  "_templates/event.md": {
+    "mtime": 1781531205.4539452,
+    "ast_hash": "2028d9bbaacadc10ae217bc45289d6e4",
+    "semantic_hash": ""
+  },
+  "_templates/faction.md": {
+    "mtime": 1781531205.4529467,
+    "ast_hash": "17148d3753dd642c2b557df45c7fe455",
+    "semantic_hash": ""
+  },
+  "_templates/item.md": {
+    "mtime": 1781531205.4539452,
+    "ast_hash": "7e3ca611c3f33a59206cb2cdd969a359",
+    "semantic_hash": ""
+  },
+  "_templates/lore.md": {
+    "mtime": 1781531305.8175943,
+    "ast_hash": "47d51e76ca02e0e079cae428d6ad813a",
+    "semantic_hash": ""
+  },
+  "_templates/npc.md": {
+    "mtime": 1781531205.4529467,
+    "ast_hash": "8a6a126f6604ce21df0565c51fcbb41e",
+    "semantic_hash": ""
+  },
+  "_templates/pc.md": {
+    "mtime": 1781531205.451957,
+    "ast_hash": "a799984a7bf23843c572e6d2834f31be",
+    "semantic_hash": ""
+  },
+  "_templates/place.md": {
+    "mtime": 1781531205.4529467,
+    "ast_hash": "18b3479d8059a38464fc2a8cda9b3388",
+    "semantic_hash": ""
+  },
+  "graphify-out/converted/The Chronicle of Hannor the Far-Sailed_09c97d82.md": {
+    "mtime": 1795176927.483312,
+    "ast_hash": "e19b1bc413447361832d19a1b6a2c25d",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1778851587.481175,
+    "ast_hash": "f6667dfad43a97c5f13e1c4d17b24e9f",
+    "semantic_hash": ""
+  },
+  "timeline.html": {
+    "mtime": 1793132617.2121928,
+    "ast_hash": "95601154ee3b3acde9076ed659e773f2",
+    "semantic_hash": ""
+  },
+  "Assets/images/Aurore.png": {
+    "mtime": 1777114300.4677758,
+    "ast_hash": "c74f7676fa5d0d0f6cc7528cde08fac0",
+    "semantic_hash": ""
+  },
+  "Assets/images/Century of Blood (3).png": {
+    "mtime": 1776872646.873452,
+    "ast_hash": "abc57819e7cc22c97c71a0644633180d",
+    "semantic_hash": ""
+  },
+  "Assets/images/Hvergi.jpg": {
+    "mtime": 1777200846.397381,
+    "ast_hash": "f934650bd45ae6d35765332fa7bda81a",
+    "semantic_hash": ""
+  },
+  "Assets/images/Old Armis.webp": {
+    "mtime": 1790091699.3013995,
+    "ast_hash": "c047ce8b8d885cf6895406998dc91e53",
+    "semantic_hash": ""
+  },
+  "Assets/images/Pasted image 20260420133113.png": {
+    "mtime": 1776688273.6258824,
+    "ast_hash": "4027eaf32a85d04471c2291c49a25ea5",
+    "semantic_hash": ""
+  },
+  "Assets/images/Pasted image 20260420133126.png": {
+    "mtime": 1776688286.6816554,
+    "ast_hash": "78f1672a81ec3a8a3e07aff8bf6c2f57",
+    "semantic_hash": ""
+  },
+  "Assets/images/Pasted image 20260420134331.png": {
+    "mtime": 1776689011.938648,
+    "ast_hash": "5f06a44612f32ea495577861989d3449",
+    "semantic_hash": ""
+  },
+  "Assets/images/Pasted image 20260420134820.png": {
+    "mtime": 1776689300.6782744,
+    "ast_hash": "ab9e477862dca3d8f0d7f9d762a16d32",
+    "semantic_hash": ""
+  },
+  "Assets/images/aeldenbarrow.png": {
+    "mtime": 1776689649.7441096,
+    "ast_hash": "cb5e3b25d39a07224999d8329efc4005",
+    "semantic_hash": ""
+  },
+  "Assets/images/aetherweaver academy.png": {
+    "mtime": 1777118440.0544631,
+    "ast_hash": "5bef9e400a58c6a5728de6430a35371f",
+    "semantic_hash": ""
+  },
+  "Assets/images/beacon caretakers.png": {
+    "mtime": 1776689572.62899,
+    "ast_hash": "d428e86b4594936963f1c69b39e45166",
+    "semantic_hash": ""
+  },
+  "Assets/images/brigthvale - medsen.png": {
+    "mtime": 1776688958.8134384,
+    "ast_hash": "f507bb7485b8b4b1f037ed3849265696",
+    "semantic_hash": ""
+  },
+  "Assets/images/century of blood (2).png": {
+    "mtime": 1776872876.6946745,
+    "ast_hash": "62e757d5235fdfd9d31f44ed6f754451",
+    "semantic_hash": ""
+  },
+  "Assets/images/century of blood.png": {
+    "mtime": 1776875250.9301214,
+    "ast_hash": "32f225e75ee7c319ca79be0dce538198",
+    "semantic_hash": ""
+  },
+  "Assets/images/emberfort.jpg": {
+    "mtime": 1777201385.1332476,
+    "ast_hash": "c8139bcaec3bf62238fbd36c61ce2e90",
+    "semantic_hash": ""
+  },
+  "Assets/images/emberguard.png": {
+    "mtime": 1777115663.4892771,
+    "ast_hash": "7ce400468710d9cdaaae7e832a885432",
+    "semantic_hash": ""
+  },
+  "Assets/images/explorers.png": {
+    "mtime": 1777115816.2852507,
+    "ast_hash": "8b97e95bee924102d0e90db0ef33e300",
+    "semantic_hash": ""
+  },
+  "Assets/images/hearthlands 2.jpg": {
+    "mtime": 1777201023.0867238,
+    "ast_hash": "d532f1128eb4b4dd33d86909c622db6f",
+    "semantic_hash": ""
+  },
+  "Assets/images/hollowed dragon.jpg": {
+    "mtime": 1777198703.546141,
+    "ast_hash": "d7b945f24d91c20a2e21cbddfbdf8092",
+    "semantic_hash": ""
+  },
+  "Assets/images/maps/BRIGHTVALE_MAP.jpg": {
+    "mtime": 1777111989.6544504,
+    "ast_hash": "2ab7e19707140ae46ab453b0884fbcf9",
+    "semantic_hash": ""
+  },
+  "Assets/images/maps/aeldenbarrow map.webp": {
+    "mtime": 1790091334.1411955,
+    "ast_hash": "626d37f9ad765c1defad48903e3bfdee",
+    "semantic_hash": ""
+  },
+  "Assets/images/maps/orska map.webp": {
+    "mtime": 1790091338.8627698,
+    "ast_hash": "c2e0a885f8b2e858daf8691a1d71fa44",
+    "semantic_hash": ""
+  },
+  "Assets/images/maps/thistle falls map.webp": {
+    "mtime": 1790091343.5217772,
+    "ast_hash": "ff84595c719a7b65b55e2ef9421d4b78",
+    "semantic_hash": ""
+  },
+  "Assets/images/maps/three bridges map.webp": {
+    "mtime": 1790091329.5377705,
+    "ast_hash": "c0507938434dba79a6516849eff5404a",
+    "semantic_hash": ""
+  },
+  "Assets/images/medsen 2.png": {
+    "mtime": 1776688983.359501,
+    "ast_hash": "3b25c29b38b8d5ee5af3c10027eb2f6c",
+    "semantic_hash": ""
+  },
+  "Assets/images/medsen.png": {
+    "mtime": 1777114371.54162,
+    "ast_hash": "86ca0c0534914809b7ab560bc35fdd83",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 1.png": {
+    "mtime": 1776689087.6092227,
+    "ast_hash": "1cf265b4f8a491d254029703ebf4c6d9",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 10.png": {
+    "mtime": 1777114554.3049436,
+    "ast_hash": "853a229c13d7cc4013dc1a6dfc5d72a0",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 2.png": {
+    "mtime": 1776689104.2459846,
+    "ast_hash": "cda29ed1cf396e48058d3d1f0b4ed0f8",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 3.png": {
+    "mtime": 1776689116.711447,
+    "ast_hash": "657f1e4863da4b111671d1e8608b7acb",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 4.png": {
+    "mtime": 1776689145.1795218,
+    "ast_hash": "1553a4c5d90441174439842615ec134b",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 5.png": {
+    "mtime": 1776689224.1154294,
+    "ast_hash": "008570d7dbb8eceafde8d8189a04ea72",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 6.png": {
+    "mtime": 1776689260.197002,
+    "ast_hash": "04d35f5650c0a1846e22f66b2c37e9e6",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 7.png": {
+    "mtime": 1776689281.2760353,
+    "ast_hash": "451a59aabdf382fa9158dc0e38622325",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 8.png": {
+    "mtime": 1776689466.2378743,
+    "ast_hash": "6e71af91c6ff350b2274aa2810f2aa8f",
+    "semantic_hash": ""
+  },
+  "Assets/images/monster 9.png": {
+    "mtime": 1777114531.002009,
+    "ast_hash": "cd8f8bd0a048439dcc7608a0c19e1da9",
+    "semantic_hash": ""
+  },
+  "Assets/images/other villages.jpg": {
+    "mtime": 1777201447.1259432,
+    "ast_hash": "e4657eb782837f8557dc769bba294c49",
+    "semantic_hash": ""
+  },
+  "Assets/images/slayers.png": {
+    "mtime": 1777118391.8210273,
+    "ast_hash": "49260dd63df499efd766ce0bbb53bb59",
+    "semantic_hash": ""
+  },
+  "Assets/images/thumbnails/Ruined_house_in_the_forest.jpg": {
+    "mtime": 1776527173.8513253,
+    "ast_hash": "bf7ef33ccedfcd62dcc154540e38b29a",
+    "semantic_hash": ""
+  },
+  "Assets/images/vale.png": {
+    "mtime": 1776689046.5525534,
+    "ast_hash": "2628a584b4ff069acf5e3f7e5adcc477",
+    "semantic_hash": ""
+  },
+  "Assets/images/venturers trail.png": {
+    "mtime": 1776689023.0404344,
+    "ast_hash": "803c4e72283a67e52d693c2888091652",
+    "semantic_hash": ""
+  },
+  "Assets/images/wastes 1.png": {
+    "mtime": 1777114475.3223393,
+    "ast_hash": "66455aa3e1caf593e972210ca09bd762",
+    "semantic_hash": ""
+  },
+  "Assets/images/wastes 2.jpg": {
+    "mtime": 1776527173.4663494,
+    "ast_hash": "4c32d8aa28a9053669fb99744e016eac",
+    "semantic_hash": ""
+  },
+  "Assets/images/wastes 3.png": {
+    "mtime": 1777114496.4186363,
+    "ast_hash": "b6369e613edd0d42db2519c409868310",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/bestiary.jpg": {
+    "mtime": 1795176276.774467,
+    "ast_hash": "63d6764982248e7720b63c8db1985422",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/campaigns.jpg": {
+    "mtime": 1795176277.3786945,
+    "ast_hash": "e899bcfb2f83c6e0186c293f575d2cc5",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/card.jpg": {
+    "mtime": 1795176276.7521746,
+    "ast_hash": "abf42eaeb20b5f813e513965e7c2867b",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/characters.jpg": {
+    "mtime": 1795176276.8736613,
+    "ast_hash": "836f132891e1088ddbdd7f25f1b77552",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/factions.jpg": {
+    "mtime": 1795176277.0121653,
+    "ast_hash": "104fe527377f432c3b72fdcf0a95176d",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/hero.jpg": {
+    "mtime": 1795176276.5626972,
+    "ast_hash": "a1507e96490697d2d1722c26aae2adee",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/history.jpg": {
+    "mtime": 1795176277.0296216,
+    "ast_hash": "77c3f252f83ceda4df55a68a2d9347d3",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/items.jpg": {
+    "mtime": 1795176277.1834702,
+    "ast_hash": "03756f7d1b22facf9609b3f4f7f866d2",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/locations.jpg": {
+    "mtime": 1795176277.2110863,
+    "ast_hash": "9cfcc96c250a242ec853a61e9fd5423d",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/medallion.jpg": {
+    "mtime": 1795176276.5954247,
+    "ast_hash": "6c701929ea42c003f82308b7cd01d3fa",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/mysteries.jpg": {
+    "mtime": 1795176277.2398553,
+    "ast_hash": "913cf9200881bf24a00688d2061c64d9",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/quests.jpg": {
+    "mtime": 1795176277.459512,
+    "ast_hash": "381a13bf8ff44b615baee8c8e47f4906",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/rules.jpg": {
+    "mtime": 1795176277.4377263,
+    "ast_hash": "175a5ccc06fe1c50172d31ffc8732bf7",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/stories.jpg": {
+    "mtime": 1795176277.6045692,
+    "ast_hash": "41580c1345f20b5a0cdaba5d0dc5fa28",
+    "semantic_hash": ""
+  },
+  "Assets/ui/brightvale/wastes.jpg": {
+    "mtime": 1795176277.6172543,
+    "ast_hash": "d8abac194c4e8003d9c8d124cafaa1f0",
+    "semantic_hash": ""
+  },
+  "Assets/ui/home/beacon.jpg": {
+    "mtime": 1795176276.4110565,
+    "ast_hash": "bc1c21c792bdeeb8ba538c31915a0b76",
+    "semantic_hash": ""
+  },
+  "Assets/ui/home/hero-eclipse.jpg": {
+    "mtime": 1795176272.1395676,
+    "ast_hash": "65194a116d8cc4e7134be25641b6c86b",
+    "semantic_hash": ""
+  },
+  "Assets/ui/home/world-map.jpg": {
+    "mtime": 1795176276.3576455,
+    "ast_hash": "075e9dd7c43c750b55b60ede8520f9c6",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/bestiary.jpg": {
+    "mtime": 1795176277.9188912,
+    "ast_hash": "955c2ae324556a6965f44a1edff23eb6",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/campaigns.jpg": {
+    "mtime": 1795176278.1833723,
+    "ast_hash": "e844c2e239695016cd8474391847c2be",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/card.jpg": {
+    "mtime": 1795176277.892984,
+    "ast_hash": "fcaf0bebde0647195f0fd48da42590cd",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/characters.jpg": {
+    "mtime": 1795176277.9361286,
+    "ast_hash": "da260415744d11b88a957a00f7a7087b",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/factions.jpg": {
+    "mtime": 1795176277.9471846,
+    "ast_hash": "c8559b722557c86f2979135aa11e1978",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/hero.jpg": {
+    "mtime": 1795176277.8432403,
+    "ast_hash": "a20fa2a435382d3dd04d170bbbb73899",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/history.jpg": {
+    "mtime": 1795176277.9694943,
+    "ast_hash": "ac514c9c5a7a39a689150f85ca445696",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/items.jpg": {
+    "mtime": 1795176277.9792974,
+    "ast_hash": "dd4bc58cdaf303d556b43ce83697130a",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/locations.jpg": {
+    "mtime": 1795176277.9925735,
+    "ast_hash": "66b7603bd9929a337eeed565d7bbda6b",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/medallion.jpg": {
+    "mtime": 1795176277.878536,
+    "ast_hash": "d92a71980e17eac70a0c70e3bc56c0cc",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/mysteries.jpg": {
+    "mtime": 1795176278.160045,
+    "ast_hash": "41edffceb5c980bed9fa07373785ec94",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/quests.jpg": {
+    "mtime": 1795176278.2323513,
+    "ast_hash": "d293bd422e2b971bc1139dc57f6b67f1",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/religions.jpg": {
+    "mtime": 1795176278.2015896,
+    "ast_hash": "dac7517284715844fba5cddd1ec7fdb7",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/seretis.jpg": {
+    "mtime": 1795176278.3092558,
+    "ast_hash": "7a4264a412824dc5d390f4252f77968d",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/stories.jpg": {
+    "mtime": 1795176278.2455442,
+    "ast_hash": "7e0227de4e20b111b8004f1b2d4d69f7",
+    "semantic_hash": ""
+  },
+  "Assets/ui/old-armis/ziramat.jpg": {
+    "mtime": 1795176278.2580228,
+    "ast_hash": "7d35cca926985a5f023c3e3f76e43d8f",
+    "semantic_hash": ""
+  },
+  "Assets/ui/ornaments/vine-horizontal.png": {
+    "mtime": 1795176278.6651342,
+    "ast_hash": "2e296f04c0fb491d6fcc91eb818bded9",
+    "semantic_hash": ""
+  },
+  "Assets/ui/ornaments/vine-sword-transparent.png": {
+    "mtime": 1795176278.7835763,
+    "ast_hash": "ed91ecb93ba24e649b64df931d9340c9",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/card.jpg": {
+    "mtime": 1795176278.3948622,
+    "ast_hash": "0f2c39882b6a94a9b7f267f5f480d0d4",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/castles.jpg": {
+    "mtime": 1795176278.5299373,
+    "ast_hash": "81f71d737f05c41d958ae770e957ceb7",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/hero.jpg": {
+    "mtime": 1795176278.3688228,
+    "ast_hash": "d4d2a16f69bb686ebf73976452967035",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/intro.jpg": {
+    "mtime": 1795176278.501,
+    "ast_hash": "226072752e0cfcee60cb09f884512ffc",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/locations.jpg": {
+    "mtime": 1795176278.4137683,
+    "ast_hash": "19598cb34761f66b36819337f9d089fd",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/medallion.jpg": {
+    "mtime": 1795176278.3758261,
+    "ast_hash": "b59739ddaf61ec136d3d4015b9309968",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/overview.jpg": {
+    "mtime": 1795176278.4299119,
+    "ast_hash": "25d865a1e67a08150a87268824d2e7af",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/quests.jpg": {
+    "mtime": 1795176724.3811173,
+    "ast_hash": "2fccd7c25b9d87ac635c52766b27b51a",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/shared.jpg": {
+    "mtime": 1795176278.5487952,
+    "ast_hash": "c9555d64ed7ec5f8518f6fb327734770",
+    "semantic_hash": ""
+  },
+  "Assets/ui/shattered-crown/towns.jpg": {
+    "mtime": 1795176278.5157936,
+    "ast_hash": "ef8433bb13420ac5846d3ec1973c274a",
+    "semantic_hash": ""
+  },
+  "Atlas/_claude_preview/overview.jpg": {
+    "mtime": 1794591740.9533327,
+    "ast_hash": "b7aba711f23ebc4e63c160fc1e9a473d",
+    "semantic_hash": ""
+  },
+  "Atlas/_claude_preview/q00.jpg": {
+    "mtime": 1794591742.2138922,
+    "ast_hash": "02bf65f0610856e7440b4374a7a3c692",
+    "semantic_hash": ""
+  },
+  "Atlas/_claude_preview/q01.jpg": {
+    "mtime": 1794591743.4604502,
+    "ast_hash": "ea319883d0ab2066b5ebcfb10011c5c0",
+    "semantic_hash": ""
+  },
+  "Atlas/_claude_preview/q10.jpg": {
+    "mtime": 1794591744.515812,
+    "ast_hash": "b5f67b1b50a7e9732e6626f17ee59b7c",
+    "semantic_hash": ""
+  },
+  "Atlas/_claude_preview/q11.jpg": {
+    "mtime": 1794591745.3800275,
+    "ast_hash": "b6b435f38e698934a7d5415f808f654c",
+    "semantic_hash": ""
+  },
+  "Atlas/aros-imported-12288x10528.png": {
+    "mtime": 1794591576.9371324,
+    "ast_hash": "e7adf4ac13a6d4ed63c3e1037f69f7bc",
+    "semantic_hash": ""
+  },
+  "Atlas/old-armisian-empire.jpg": {
+    "mtime": 1781529380.1655242,
+    "ast_hash": "d8a5f8cf9e6c73bce39c6a48c30b1fc9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Medsen.png": {
+    "mtime": 1779652796.1385455,
+    "ast_hash": "717ea139436e1f8036e2f021e0de0871",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/aetherweavers.jpg": {
+    "mtime": 1781438787.4529169,
+    "ast_hash": "c5f5468e4e39a80622dde2ded08a4dc9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/antler_scythe.jpg": {
+    "mtime": 1781438787.4539154,
+    "ast_hash": "ee6c8372e54630d5300c65b6c6861cce",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/archrevenant.jpg": {
+    "mtime": 1781438787.454916,
+    "ast_hash": "455310d0541e23b273aeb91169fba53f",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/beastly_horror.jpg": {
+    "mtime": 1781438787.4559186,
+    "ast_hash": "73f5da62088ba146c0918d39f6901ea0",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/caretakers.jpg": {
+    "mtime": 1781438787.4569187,
+    "ast_hash": "4890d8440b438bc9e1c22185dc41e13e",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/dragon.jpg": {
+    "mtime": 1781438787.457918,
+    "ast_hash": "d7b945f24d91c20a2e21cbddfbdf8092",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/effigies.jpg": {
+    "mtime": 1781438787.4589179,
+    "ast_hash": "178a3db3cd91e4317f35b62fc3c3a25c",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/emberfort.jpg": {
+    "mtime": 1781438787.4599183,
+    "ast_hash": "c8139bcaec3bf62238fbd36c61ce2e90",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/emberguard.jpg": {
+    "mtime": 1781438787.460919,
+    "ast_hash": "9518da3b2855f90555cf1c71d6c38cef",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/explorers.jpg": {
+    "mtime": 1781438787.461918,
+    "ast_hash": "4fbebd65f03bb37ee128e5d68b8d769d",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/greenknight.jpg": {
+    "mtime": 1781438787.4629178,
+    "ast_hash": "76b8faccae545577500de8fba739baf2",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/hearthlands.jpg": {
+    "mtime": 1781438787.4639182,
+    "ast_hash": "d532f1128eb4b4dd33d86909c622db6f",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/hero.jpg": {
+    "mtime": 1781438787.4649172,
+    "ast_hash": "9e50b7a63e018544dd9e7779931e1bbc",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/hvergi.jpg": {
+    "mtime": 1781438787.4659176,
+    "ast_hash": "f934650bd45ae6d35765332fa7bda81a",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/map.jpg": {
+    "mtime": 1781438787.4669178,
+    "ast_hash": "69ff57a4a2c7367ba8664c9e93238ce4",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/market.jpg": {
+    "mtime": 1781438787.4679143,
+    "ast_hash": "43529da28ec9fff063609680e47193bc",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/medsen.jpg": {
+    "mtime": 1781438787.4689157,
+    "ast_hash": "bc37776329ed35d57528aef38ce9494e",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_1.jpg": {
+    "mtime": 1781438787.469916,
+    "ast_hash": "38b500e4d507e74b6b0e89476c14b1ef",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_10.jpg": {
+    "mtime": 1781438787.4709153,
+    "ast_hash": "9d3829cc2a0fe6c879b348545ad63429",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_2.jpg": {
+    "mtime": 1781438787.4709153,
+    "ast_hash": "5644973d702d117d08e02d94e9af7554",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_3.jpg": {
+    "mtime": 1781438787.471918,
+    "ast_hash": "73f5da62088ba146c0918d39f6901ea0",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_4.jpg": {
+    "mtime": 1781438787.4739182,
+    "ast_hash": "135fe7e58959bdbe1ce0f1f939d13098",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_5.jpg": {
+    "mtime": 1781438787.4739182,
+    "ast_hash": "95f7d93c3aaff103f55a1afa4b443566",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_6.jpg": {
+    "mtime": 1781438787.4749274,
+    "ast_hash": "c023b92a417940cf92f876360ee229c9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_7.jpg": {
+    "mtime": 1781438787.475926,
+    "ast_hash": "12fb83c44ce88d7cbd1355b3b570aabe",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_8.jpg": {
+    "mtime": 1781438787.4769273,
+    "ast_hash": "65c3b096f5cb8c97d2e3ff7f5d7c3578",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/monster_9.jpg": {
+    "mtime": 1781438787.4769273,
+    "ast_hash": "b0f2cb8441f928559a74faae52b742a2",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/moss_creature.jpg": {
+    "mtime": 1781438787.4779272,
+    "ast_hash": "5644973d702d117d08e02d94e9af7554",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/other_villages.jpg": {
+    "mtime": 1781438787.4789276,
+    "ast_hash": "e4657eb782837f8557dc769bba294c49",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/rotlord.jpg": {
+    "mtime": 1781438787.4799242,
+    "ast_hash": "484147863660e4ce0157c1383ac662db",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/ruin.jpg": {
+    "mtime": 1781438787.4809268,
+    "ast_hash": "53bb5f85fa5e4a36c539d281631663bc",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/shatterwing.jpg": {
+    "mtime": 1781438787.4819238,
+    "ast_hash": "dded8032fb2c3ab38e5aa46eda97f429",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/slayers.jpg": {
+    "mtime": 1781438787.4829233,
+    "ast_hash": "6b56aa9655bd726ccc9afe24904d1bc9",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/staircase.jpg": {
+    "mtime": 1781438787.483923,
+    "ast_hash": "e8a7334c977bab7a831b7fcb18f00620",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/valley.jpg": {
+    "mtime": 1781438787.4859233,
+    "ast_hash": "812131e66c597fb832ea3b9f4002e8d8",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/venturers_trail.jpg": {
+    "mtime": 1781438787.4869225,
+    "ast_hash": "572011f96c6417e1b39aeec7873f265a",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/WestmarchesWebsite/_build/images/village.jpg": {
+    "mtime": 1781438787.4869225,
+    "ast_hash": "d0036786753f14926ecc83205d2be59a",
+    "semantic_hash": ""
+  },
+  "Codex/Brightvale Campaign/Worldbuilding/Locations/The Wastes/image.png": {
+    "mtime": 1781438787.5354729,
+    "ast_hash": "906d2a421451bdea9b61ffcfaec999c4",
+    "semantic_hash": ""
+  },
+  "Codex/Old Armis Campaign/Old Armisian Empire.jpg": {
+    "mtime": 1781529380.1655242,
+    "ast_hash": "d8a5f8cf9e6c73bce39c6a48c30b1fc9",
+    "semantic_hash": ""
+  }
+}

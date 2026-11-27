@@ -1,7 +1,7 @@
 # The Periplus of Hannor the Far-Sailed
 ### An Account of the Whole World, Its Peoples, Its History, and Its Edges
 
-> **In-world document.** This is the chronicle in Hannor's own voice — an Armisian-Pattisian merchant who has seen much, believes much, and is wrong with great confidence about precisely the things that matter. His errors are deliberate; the truths behind them live in the GM's secrets. Hand it to players freely. **Written in 982 AF**, twelve years before the campaign present (994 AF) — treat anything time-sensitive in it ("recent," "within my own lifetime," current rumours) as already a little out of date when the players read it.
+> **In-world document.** This is the chronicle in Hannor's own voice — an Armisian-Pattisian merchant who has seen much, believes much, and is wrong with great confidence about precisely the things that matter. His errors are deliberate; the truths behind them live in the GM's secrets. Hand it to players freely. **Written in 4838 AF**, twelve years before the campaign present (4850 AF) — treat anything time-sensitive in it ("recent," "within my own lifetime," current rumours) as already a little out of date when the players read it.
 
 ---
 
@@ -17,9 +17,9 @@ Every people tells the making of the world, and every people tells it wrongly bu
 
 The dragon-folk of distant Ziramat hold that a great World-Mother, whom they name **Tiamat**, made the world and bore upon it five dragon-children to rule it, of whom their own queen is one. A scaled and savage superstition — and yet I confess the Ziramati have an unsettling habit of being right about matters their betters dismiss, so I set their tale down and pass on.
 
-The Elves, who are a godless people, name no maker at all. They speak only of "primal forces" and of a spirit-country they call **Annwn**, with which their blue-painted priests claim to bargain. The horse-folk of the eastern grass worship the open sky and nothing else, as is fitting for men who own no roof.
+The Elves, who are a godless people, name no maker at all. They speak only of "primal forces" and of a spirit-country they call **Nywannwn**, with which their blue-painted priests claim to bargain. The horse-folk of the eastern grass worship the open sky and nothing else, as is fitting for men who own no roof.
 
-We of the civilised lands keep the true gods: **Thalassos** of the deep and the killing storm — who gives and takes the sea in the same hand, and whom no sailor dares put to sea without appeasing — **Anaru** of the high air, father of kings, whose thunderbolt has struck both the guilty and the inexplicably innocent; **Hevrek** the maker, god of the forge and the loom; **Aetheon** of the bronze hand, god of war and of those who come home from it; and **Maeris** of the hearth and the mothers' grief, keeper of the household and the beloved dead. The priests teach that in the elder days these gods walked openly among men, and got upon mortal women the demigod kings who ruled in the Age of Heroes. This last I hold for temple-poetry, pretty and improbable — though the priests swear it on the fire, and the long-lived Elves, who remember more than is decent, speak of it as though it were yesterday's news. The same Elves, oddly, call us humankind "**Her sons and daughters**," meaning some mother-goddess they suppose we have forgotten. We have forgotten no such thing. There is no such goddess. The Elves are sentimental in their decline.
+We of the civilised lands keep the true gods: **Thalassos** of the deep and the killing storm — who gives and takes the sea in the same hand, and whom no sailor dares put to sea without appeasing — **Anaru** of the high air, father of kings, whose thunderbolt has struck both the guilty and the inexplicably innocent; **Hevrek** the maker, god of the forge and the loom; **Aetheon** of the bronze hand, god of war and of those who come home from it; and **Kythera** of the hearth and the mothers' grief, keeper of the household and the beloved dead. The priests teach that in the elder days these gods walked openly among men, and got upon mortal women the demigod kings who ruled in the Age of Heroes. This last I hold for temple-poetry, pretty and improbable — though the priests swear it on the fire, and the long-lived Elves, who remember more than is decent, speak of it as though it were yesterday's news. The same Elves, oddly, call us humankind "**Her sons and daughters**," meaning some mother-goddess they suppose we have forgotten. We have forgotten no such thing. There is no such goddess. The Elves are sentimental in their decline.
 
 ## Book the Second — Of the Elder Times and the First Cities
 
@@ -39,7 +39,7 @@ Then the harbor, which is the true business of any city worth visiting. The **Co
 
 The **Palace** spreads across the city's high centre in the old manner — not a fortress, for the walls make fortresses unnecessary, but a **labyrinth** of courts and corridors and storerooms growing in all directions, wings added by successive Anaxes until the whole has the quality of something grown rather than designed. Light falls down through narrow wells into deep interior rooms. Frescoes of the sea, of tribute processions, of the gods run from floor to ceiling. The great storage rooms hold pithoi — sealed clay jars of oil and grain and wine taller than a man — the insurance of empire laid in by the thousands. I found the throne chamber on my third morning of searching, in the western wing where a child pointed me. I suspect the Anax has it moved occasionally, to keep his guests humble.
 
-To Thalassos and the twelve gods of the Pantheon there is a **temple for each**, arrayed across the sacred quarter — and each unique, as if the architects could not agree on anything, which they could not, for each god's cult runs its temple by its own rites and will not be told otherwise by the next street over. No two share a plan. The result looks less like a sacred district and more like a collection of philosophical arguments in stone.
+Of the thirteen gods of the Pantheon, Armis-Caen alone may boast **two temples** — great Anaru's on the Armis side, grim Eanna's on the Caen side, the old rivalry between the twin cities kept alive in stone long after it died everywhere else. Thalassos keeps his own temple across the water in Pattis, and every god thereafter must be content with a shrine, however richly a devoted house may gild one. Even so, the sacred quarter is no less an argument for having only two temples to house it: each shrine follows its own god's rites and will be told nothing by the next street over. The result looks less like a sacred district and more like a collection of philosophical arguments in stone.
 
 Near the city's civic centre stands the **Temple-Tomb of the Anaxos** — white stone and black obsidian, massive beyond proportion, dedicated to the greatest of the Empire's conquerors: those who took Venagillium and those who ended An'Hiseret. The entombed lie below in sarcophagi; their marble effigies stand above, painted in the colours they wore in life. It is simultaneously a place of worship, of state ceremony, and of warning. The Empire does not forget its greatest. The greatest are expected to be extraordinary.
 
@@ -65,13 +65,13 @@ And yet they are no longer strangers among us. What began as a single trading-po
 
 **The Ziramati**, the dragon-folk across the ocean, dwell in cities carved into red cliffs and are ruled by a queen they hold to be the living daughter of a god. They still work bronze like children who have never been shown better, and in this they are behind us. And yet — I will say it once and not again — their grave-priests have a way of looking at a man as though they already know how he dies, and I was glad to leave their shore.
 
-**The Lyxites** of the western city of Lyx are a free and clever people who bend whichever way the wind of empire blows, and survive by being useful to everyone and loyal to no one. I find them very reasonable.
+**The Lyxites** of Lyx, upon the Aldari coast, are a clever people who bend whichever way the wind of empire blows, and have survived by being useful to everyone and loyal to no one — so usefully, indeed, that they are now counted Armisians, and count themselves so. I find them very reasonable.
 
 And even within the Empire the folk are not all of a kind. The people of **Orierba**, in the northern hills and high pastures, are a stout, plain, pastoral sort — herders and hillmen of the old country who keep, alone among Armisians, an easy peace with the painted Elves whose uplands march beside their own.
 
 ## Book the Fifth — Of the Reaches, and What We Now Discover
 
-The great work of our age is the reach westward, past the **Titan's Sword**, that blade of land which walls the inner sea. We sail for glory and the unknown, truly — and for the pride of the Empire, which is no small engine. But let no romancer deceive you about the colonies of the **Sword**: they are dug above all for **iron**, the ore our forges crave, and planted as outposts from which to sail still further west. We have planted **Zergas** at its northern point and raw young **Asimo** upon its western flank, and we squabble with Athregal and with free Lyx over every harbor between.
+The great work of our age is the reach westward, past the **Titan's Sword**, that blade of land which walls the inner sea. We sail for glory and the unknown, truly — and for the pride of the Empire, which is no small engine. But let no romancer deceive you about the colonies of the **Sword**: they are dug above all for **iron**, the ore our forges crave, and planted as outposts from which to sail still further west. We have planted **Zergas** at its northern point and raw young **Asimo** upon its western flank, and we squabble with Athregal over every harbor between.
 
 Beyond the Sword we have met the dragon-empire of Ziramat, a discovery that shook every council in the Empire, and we have found the great prize of the age: a **dormant island** to the southwest that bleeds a strange Aether-rich residuum, a precious stuff found nowhere else, which three empires now scramble to dig and carry home. I have seen a vial of it glow. I do not know what it is. I know only that men are already dying for it, which is how you may always tell a thing is valuable.
 
@@ -99,7 +99,7 @@ So stands the world as one merchant has seen it: the inner sea ours and golden, 
 
 Go, then, venturer, and add to this account. Pattis will be here when you return — or she will have sailed somewhere better, and left word.
 
-*— Hannor the Far-Sailed, in the harbor of Pattis, in the 982nd year After the Founding.*
+*— Hannor the Far-Sailed, in the harbor of Pattis, in the 4838th year After the Founding.*
 
 ---
 

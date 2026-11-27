@@ -6,6 +6,8 @@ The age when **the gods walked the earth** — and the long step back that follo
 
 ---
 
+> **GM truth (see Cosmology: [[The Gods]]).** The original gods are exiles of a dying galactic civilization who arrived eons ago with a passing star, terraformed the world and steered hominid evolution. About 24,000 years ago, at the Falling Sky, the gods' war against the first demons nearly ended civilization; for twelve thousand years they sheltered the last enclaves, then, at the next pass of the star, most **returned to their home world** (the Departure), leaving their children to rule the divine cycles in their stead. Eanna alone only pretended to leave. They left their children behind: **Divine Offspring** (such as Tiamat's five dragons) and the **demigods**, children of gods and hominids. The demigod **Heroes** give the Age of Heroes its name: they walked with the first post-Departure civilizations, helped build them, and had children of their own. Most Divine Offspring stayed and eventually retreated to the **edges of the World**; that is who keeps the lonely seats described below. Human memory has blurred the gods, their offspring and the demigods into one 'walking gods'.
+
 ## When the Gods Walked
 
 In the Age of Heroes the gods were not distant powers prayed to from harbor-temples. They were **present** — walking the world, shaping it, intervening in it directly. Chief among their works was their care for **humanity**: the youngest, weakest, least magical of the peoples, whom the gods took deliberately under their protection and guidance.
@@ -31,13 +33,15 @@ To find one is the stuff of legend — and not always survivable. A venturer who
 
 ## The One Who Did Not Withdraw
 
-There is an exception, and it is the wound of the south. **Amun-Atir, the Death God,** did not step back. When the other gods withdrew, she had already *seized* the human cradle by the [[The Seretis|Seretis]], turning it to the death-cult that became [[An'Hiseret]] — and it was her seizure that drove the other gods to withdraw northward and nurture the peoples who founded Armis, Caen, and Himilkos. Through her demi-god sons, the **Undead God-Kings**, she rules openly still, the only god who never let her people go.
+There is an exception, and it is the wound of the south. **Amun-Atir, the Death God,** did not step back. *(GM: in truth a **rebellious demigod**, worshipped as a god; her sons are deathless demigods.)* When the other gods withdrew, she had already *seized* the human cradle by the [[The Seretis|Seretis]], turning it to the death-cult that became [[An'Hiseret]] — and it was her seizure that drove the other gods to withdraw northward and nurture the peoples who founded Armis, Caen, and Himilkos. Through her demi-god sons, the **Undead God-Kings**, she rules openly still, the only god who never let her people go.
 
 ## Her — the Nurturer of Humanity
 
 Among the gods who withdrew, one is remembered above all by the Elves: a **Goddess who nurtured and protected humanity** — Her, the mother-power who sheltered the young people most tenderly. The Elves call humans, to this day, **"Her sons and daughters,"** a phrase worn so smooth by time that few even among the Elves recall what it means.
 
-The humans themselves have **forgotten Her.** Her name does not stand among the [[_Armisian Pantheon|Armisian Pantheon]]; at most She survives there diminished, an echo in a lesser hearth-goddess. She is not dead and not gone — only withdrawn, like the rest, and *erased from memory* in a way the others are not. Why a goddess who was once humanity's own protector should be so thoroughly scrubbed from human memory is a question with a dangerous answer.
+The humans themselves have **forgotten Her** — not her name, but what she was. She survives in the [[_Armisian Pantheon|Armisian Pantheon]] as **Eanna**, reduced to a civic judge of the dead; the mother-power who helped humanity build its first cities, Armis among them, is gone from human memory. She is not dead and not gone, and *erased from memory* in a way the others are not. Why a goddess who was once humanity's own protector should be so thoroughly scrubbed from human memory is a question with a dangerous answer.
+
+> **GM truth.** She is Eanna, an original god who pretended to leave at the Departure and stayed. She kept helping humanity through her Divine Offspring **Elaia**, **Merene** and **Alexios**, most famously at [[The Great Eruption]]. But the Empire that grew from that rescue was both her pride and her shame: in her shame she withdrew from the humanoid world entirely and let her name be almost forgotten. Her children went into hiding to await the next pass of the star. She still loves humanity, and through small cults of worshippers she occasionally extends her love and power from afar.
 
 ## The Pantheon as Faded Memory
 

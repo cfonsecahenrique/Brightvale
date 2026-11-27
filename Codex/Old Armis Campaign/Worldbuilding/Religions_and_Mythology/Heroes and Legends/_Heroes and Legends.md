@@ -10,7 +10,7 @@ They are not exaggerated enough.
 
 ## How the Empire Tells Them
 
-- **On the stage.** [[Thespia]] performs the great cycles every year at the Festival of Twin Faces. *The Bull-King* is the most-staged tragedy in the Empire; *The Smiling Thief* is the most-staged comedy. The masks in the Mask-Vaults are the faces most Armisians picture when they think of a hero, which is why most of those faces are wrong.
+- **On the stage.** [[Thespis]] performs the great cycles every year at the Festival of Twin Faces. *The Bull-King* is the most-staged tragedy in the Empire; *The Smiling Thief* is the most-staged comedy. The masks in the Mask-Vaults are the faces most Armisians picture when they think of a hero, which is why most of those faces are wrong.
 - **In oaths.** Soldiers swear *"by Alkaon's spear"*, merchants *"by the empty peg"*, sailors *"by Nerissa's horn"*. Nobody swears by the Gorgon.
 - **In every city's own version.** Each patron city tells the tale of its own god's child as the central story and pushes the others into the margins. [[Venagillium]] says Daedrion was the greatest hero who ever lived. [[Triverium]] says it was Ereskes, and that Daedrion owed him money.
 - **With educated contempt.** The Concord's scholars and the Aetherwrights of [[Pattis]] regard the monster-tales as provincial superstition, or at best as ordinary beasts grown large in the telling. This is why no imperial fleet has ever been sent against any of them. A civilisation that commands wind and sea does not trouble itself with a bull in a cellar. *(GM: this is hubris in miniature. Let it be wrong.)*
@@ -124,7 +124,7 @@ The monsters of the Elder Days come in **three kinds**, and the in-world telling
 3. **The Spawn of the Deep.** After bearing her five dragons, [[Tiamat]] brought forth **lesser brood**, monsters of sea and serpent without the dragons' world-shaping minds. The Hydra and the Serpent-Mother are among them. The Ziramati know this and call them *"the second birth."* To the Armisians they are simply the things the sea makes. These are not people. They are pieces of a primordial, and they feed on **Aether**.
 
 **Why it matters now:**
-- **The Awakening fed the deep spawn.** Since 744 AF, Aether-driven hulls have been crossing waters the spawn have hunted since before the gods walked. The Hydra has grown. The serpents have grown bolder. The Empire blames the sea.
+- **The Awakening fed the deep spawn.** Since 4600 AF, Aether-driven hulls have been crossing waters the spawn have hunted, sailors say, since before the gods walked (myth; the gods are far older). The Hydra has grown. The serpents have grown bolder. The Empire blames the sea.
 - **The god-blood still runs.** The demi-gods "scattered into the bloodlines." Some relics answer only to a descendant, and some curses can be broken only by one. A player character may well be the thinned great-grandchild of Alkaon or Ereskes, and the Anax of [[Armis-Caen]] is *certainly* a descendant of someone.
 - **The oath at Hoplonesos is a hinge.** The demi-gods swore never to take up arms again. Whoever takes those weapons down breaks the first promise humanity's champions made to the withdrawn gods, and so takes the first step on a road that ends with mortals making war on their makers. *(See [[Apostasy]].)*
 
