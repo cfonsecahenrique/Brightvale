@@ -25,3 +25,6 @@ graphify-out/cache/
 
 # Too large for GitHub (>100 MB)
 Atlas/aros-imported-12288x10528.png
+
+# Website builder cache
+__pycache__/

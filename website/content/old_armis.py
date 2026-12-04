@@ -57,7 +57,7 @@ PEOPLES = [
      "A conquered people who were ancient when Armis was a fishing town. They bow to the Empire's governors and keep their own rites of the dead, and they remember the centuries when their god-princes did not die."),
     ("oa_aldari", "The Aldari", "People of the grove",
      "Hill and forest clans of the northwestern peninsula, who kept the faith of Elda under their clan-mothers long before Armis existed. Armisians call them barbarians. Every Aldari alive can name the year their family stopped being free."),
-    (None, "The Elves", "The elder people",
+    ("oa_elves", "The Elves", "The elder people",
      "A conquered people, assimilated into a younger empire, who live two or three thousand years. Humans call them deathless. They tend monuments older than their own memory and remember first-hand ages that Armisians know only as myth."),
     ("oa_dwarf", "Dwarves of Athregal", "The newest neighbours",
      "Iron-masters from across the ocean. First contact at Zergas began as a war and became an uneasy trade; small Dwarven quarters are only now appearing in Pattis and Armis. Their craft is a new luxury, and a new dependency."),

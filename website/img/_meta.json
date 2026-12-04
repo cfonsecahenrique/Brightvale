@@ -21,24 +21,34 @@
   "h": 1104
  },
  "card_oa": {
-  "src": "Assets/ui/library/old-armis/pattis.jpg",
-  "mtime": 1795774503.83843,
+  "src": "Assets/images/Old Armis.webp",
+  "mtime": 1790091699.3013995,
   "ws": [
    480,
    960
   ],
   "w": 960,
-  "h": 540
+  "h": 689
  },
  "card_sc": {
-  "src": "Assets/ui/library/shattered-crown/Shattered Keep.jpg",
-  "mtime": 1795774503.8696015,
+  "src": "Assets/ui/library/shattered-crown/shattered crown2.jpg",
+  "mtime": 1795774503.8808963,
   "ws": [
    480,
-   614
+   960
   ],
-  "w": 614,
-  "h": 376
+  "w": 960,
+  "h": 536
+ },
+ "home_medal": {
+  "src": "Assets/ui/home/world-map.jpg",
+  "mtime": 1795774503.762264,
+  "ws": [
+   480,
+   960
+  ],
+  "w": 960,
+  "h": 822
  },
  "oa_hero": {
   "src": "Assets/ui/library/old-armis/old armis illustration.jpg",
@@ -662,6 +672,37 @@
   ],
   "w": 960,
   "h": 685
+ },
+ "bv_w1": {
+  "src": "Assets/images/wastes 2.jpg",
+  "mtime": 1776527173.4663494,
+  "ws": [
+   800,
+   1400,
+   1920
+  ],
+  "w": 1920,
+  "h": 1357
+ },
+ "bv_w2": {
+  "src": "Assets/ui/library/brightvale/33d8c9539ffe717953df09345d90620f.jpg",
+  "mtime": 1795774503.762264,
+  "ws": [
+   480,
+   736
+  ],
+  "w": 736,
+  "h": 920
+ },
+ "bv_w3": {
+  "src": "Assets/ui/library/brightvale/Gemini_Generated_Image_mogmtxmogmtxmogm.jpg",
+  "mtime": 1795774503.7741804,
+  "ws": [
+   480,
+   960
+  ],
+  "w": 960,
+  "h": 1431
  },
  "bv_chron2": {
   "src": "Assets/ui/library/brightvale/Gemini_Generated_Image_nluaconluaconlua.jpg",
