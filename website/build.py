@@ -1,0 +1,1154 @@
+#!/usr/bin/env python3
+"""
+Emberdawn player website builder
+================================
+
+Builds the GitHub Pages site at the repo root:
+
+    index.html            the front door: choose a world
+    brightvale.html       Brightvale (400 AA, West Marches)
+    old-armis.html        Old Armis (4850 AF)
+    shattered-crown.html  The Shattered Crown (the Aldari Realm)
+
+plus website/site.css and resized images in website/img/.
+
+Everything on these pages is PLAYER-FACING. Each world page only says what a character
+living in that world would know. Content lives in website/content/*.py and in the
+Brightvale markdown under Codex/Brightvale Campaign/WestmarchesWebsite/.
+
+Run from anywhere:   python website/build.py
+Needs: Pillow, Markdown  (pip install pillow markdown)
+
+To add or swap art: edit IMAGES below (key -> path in the vault). Resized copies are
+regenerated only when the source is newer than the copy.
+"""
+import html
+import json
+import pathlib
+import re
+import sys
+
+import markdown
+from PIL import Image, ImageOps
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = HERE.parent
+IMG_DIR = HERE / "img"
+WWW_MD = ROOT / "Codex" / "Brightvale Campaign" / "WestmarchesWebsite"
+SITE_URL = "https://cfonsecahenrique.github.io/Brightvale/"
+
+sys.path.insert(0, str(HERE / "content"))
+import brightvale_data as BV  # noqa: E402
+import old_armis as OA  # noqa: E402
+import shattered_crown as SC  # noqa: E402
+
+# ─── Art ──────────────────────────────────────────────────────────────────────
+OAL = "Assets/ui/library/old-armis/"
+SCL = "Assets/ui/library/shattered-crown/"
+BVL = "Assets/ui/library/brightvale/"
+AI = "Assets/images/"
+
+IMAGES = {
+    # front door
+    "world_map": "Assets/ui/maps/World Map.jpg",
+    "card_bv": BVL + "Brightvale.jpg",
+    "card_oa": OAL + "pattis.jpg",
+    "card_sc": SCL + "Shattered Keep.jpg",
+    # Old Armis
+    "oa_hero": OAL + "old armis illustration.jpg",
+    "oa_medal": OAL + "Old Armis 2.jpg",
+    "oa_armis_caen": OAL + "Armisian Empire cities.jpg",
+    "oa_pattis": OAL + "pattis.jpg",
+    "oa_himilkos": OAL + "Himilkos.jpg",
+    "oa_lissipos": OAL + "Lissipo.jpg",
+    "oa_lyx": OAL + "Armisian Cities.jpg",
+    "oa_anhiseret": OAL + "seretian cities.jpg",
+    "oa_zergas": OAL + "Armisian Cities 3.jpg",
+    "oa_athregal": OAL + "athregalian town.jpg",
+    "oa_ziramat": OAL + "Ziramatian city.jpg",
+    "oa_adamantis": OAL + "adamantis.jpg",
+    "oa_rhetor": OAL + "armisian rhetor.jpg",
+    "oa_anhiseret_people": OAL + "an'hiseret 2.jpg",
+    "oa_aldari": OAL + "northern aldari town.jpg",
+    "oa_dwarf": OAL + "athregalian warchief.jpg",
+    "oa_dragonkin": OAL + "Ziramati adventurer.jpg",
+    "oa_admiral": OAL + "armisian admiral.jpg",
+    "oa_weave": OAL + "Aetherweavers.jpg",
+    "oa_temples": OAL + "Altars and temples.jpg",
+    "oa_adamantis2": OAL + "Hannor.jpg",
+    "oa_dragon": OAL + "ziramat dragon.jpg",
+    "oa_seretis": OAL + "seretian temple.jpg",
+    "oa_warchief": SCL + "Athregalian cities.jpg",
+    "oa_forum": OAL + "old armis center.jpg",
+    "oa_reef": OAL + "Armisian Cities 2.jpg",
+    "oa_edges": OAL + "ziramat 5.jpg",
+    # The Shattered Crown
+    "sc_hero": SCL + "wallia.jpg",
+    "sc_medal": SCL + "Ruins of the Empire 1.jpg",
+    "sc_legend": SCL + "shattered crown2.jpg",
+    "sc_legend2": SCL + "shattered crown.jpg",
+    "sc_scroll": SCL + "hills rive scroll.jpg",
+    "sc_ezaro": OAL + "ezaro.jpg",
+    "sc_himilkos": OAL + "Himilkos.jpg",
+    "sc_lissipos": OAL + "Lissipo.jpg",
+    "sc_lyx": OAL + "Armisian city (2).jpg",
+    "sc_thornfield": SCL + "aldari villages.jpg",
+    "sc_krieghorn": SCL + "aldari towns.jpg",
+    "sc_woods": SCL + "hills mountains 0.jpg",
+    "sc_mountains": SCL + "Shattered Keep.jpg",
+    "sc_pass": SCL + "aldar-wallia pass.jpg",
+    "sc_alder": OAL + "halfling village.jpg",
+    "sc_castle": SCL + "castle 2.jpg",
+    # Brightvale
+    "bv_hero": BVL + "ancient ruins.jpg",
+    "bv_medal": AI + "medsen.png",
+    "bv_map": AI + "maps/BRIGHTVALE_MAP.jpg",
+    "bv_valley": BVL + "Brightvale.jpg",
+    "bv_medsen": AI + "medsen 2.png",
+    "bv_aurore": AI + "Aurore.png",
+    "bv_hvergi": AI + "Hvergi.jpg",
+    "bv_aeldenbarrow": AI + "aeldenbarrow.png",
+    "bv_emberfort": AI + "emberfort.jpg",
+    "bv_hearthlands": AI + "hearthlands 2.jpg",
+    "bv_villages": AI + "other villages.jpg",
+    "bv_caretakers": AI + "beacon caretakers.png",
+    "bv_emberguard": AI + "emberguard.png",
+    "bv_slayers": AI + "slayers.png",
+    "bv_explorers": AI + "explorers.png",
+    "bv_academy": AI + "aetherweaver academy.png",
+    "bv_umbra": BVL + "umbra monsters (3).jpg",
+    "bv_trail": BVL + "venturer's trail.jpg",
+    "bv_chronicle": AI + "century of blood (2).png",
+    "bv_chron2": BVL + "Gemini_Generated_Image_nluaconluaconlua.jpg",
+    "bv_orcs": "Assets/ui/library/shared/orcenfolk.jpg",
+    "bv_hdragon": AI + "hollowed dragon.jpg",
+    **{f"bv_m{i}": AI + f"monster {i}.png" for i in range(1, 11)},
+}
+HERO_W = (800, 1400, 2000)
+MAP_W = (900, 1800, 2800)
+CARD_W = (480, 960)
+HEROES = {"oa_hero", "sc_hero", "bv_hero", "bv_umbra", "oa_forum", "sc_castle"}
+MAPS = {"world_map", "bv_map"}
+META = {}
+
+
+def build_images():
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    cache_f = IMG_DIR / "_meta.json"
+    cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
+    for key, rel in IMAGES.items():
+        src = ROOT / rel
+        if not src.exists():
+            print(f"  ! missing image for {key}: {rel}")
+            continue
+        widths = MAP_W if key in MAPS else HERO_W if key in HEROES else CARD_W
+        c = cache.get(key)
+        fresh = c and c.get("src") == rel and c.get("mtime") == src.stat().st_mtime and all(
+            (IMG_DIR / f"{key}-{w}.jpg").exists() for w in c["ws"])
+        if fresh:
+            META[key] = c
+            continue
+        im = ImageOps.exif_transpose(Image.open(src))
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA")
+            bg = Image.new("RGB", im.size, (12, 11, 13))
+            bg.paste(im, mask=im.split()[-1])
+            im = bg
+        else:
+            im = im.convert("RGB")
+        eff = sorted({min(w, im.width) for w in widths})
+        for w in eff:
+            out = im.copy()
+            out.thumbnail((w, w * 4), Image.LANCZOS)
+            out.save(IMG_DIR / f"{key}-{w}.jpg", "JPEG", quality=76, optimize=True, progressive=True)
+            last = out.size
+        META[key] = {"src": rel, "mtime": src.stat().st_mtime, "ws": eff, "w": last[0], "h": last[1]}
+        print(f"  image {key}: {eff}")
+    cache_f.write_text(json.dumps(META, indent=1))
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def strip_tags(s):
+    return re.sub(r"<[^>]+>", "", html.unescape(s))
+
+
+def pic(key, alt="", sizes="100vw", cls="", eager=False):
+    m = META.get(key)
+    if not m:
+        return ""
+    ws = m["ws"]
+    srcset = ", ".join(f"website/img/{key}-{w}.jpg {w}w" for w in ws)
+    mid = ws[min(1, len(ws) - 1)]
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    c = f' class="{cls}"' if cls else ""
+    return (f'<img{c} src="website/img/{key}-{mid}.jpg" srcset="{srcset}" sizes="{sizes}" '
+            f'width="{m["w"]}" height="{m["h"]}" alt="{esc(alt)}" {load} decoding="async">')
+
+
+def biggest(key):
+    m = META.get(key)
+    return f"website/img/{key}-{m['ws'][-1]}.jpg" if m else "#"
+
+
+# ─── Ornaments (the vault's line language) ────────────────────────────────────
+SPARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z" fill="currentColor"/></svg>'
+RINGS = ('<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true">'
+         '<circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="70" stroke-dasharray="1 3"/>'
+         '<circle cx="100" cy="100" r="44"/><line x1="100" y1="0" x2="100" y2="200" stroke-dasharray="2 4"/>'
+         '<line x1="0" y1="100" x2="200" y2="100" stroke-dasharray="2 4"/>'
+         '<circle cx="100" cy="4" r="2.5" fill="currentColor"/><circle cx="100" cy="196" r="2.5" fill="currentColor"/>'
+         '<circle cx="4" cy="100" r="2.5" fill="currentColor"/><circle cx="196" cy="100" r="2.5" fill="currentColor"/>'
+         '<circle cx="100" cy="30" r="1.8" fill="currentColor"/><circle cx="170" cy="100" r="1.8" fill="currentColor"/></svg>')
+ROSETTE = ('<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true">'
+           + "".join(f'<ellipse cx="50" cy="27" rx="7" ry="22" transform="rotate({i * 30} 50 50)"/>' for i in range(12))
+           + '<circle cx="50" cy="50" r="9"/><circle cx="50" cy="50" r="48"/></svg>')
+SUN = ('<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">'
+       '<circle cx="60" cy="60" r="22" fill="currentColor" fill-opacity=".14"/><circle cx="60" cy="60" r="30" stroke-dasharray="1 3"/>'
+       + "".join(f'<line x1="60" y1="6" x2="60" y2="22" transform="rotate({i * 22.5} 60 60)"/>' for i in range(16))
+       + "</svg>")
+LAUREL = ('<svg viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true">'
+          '<path d="M60 34C44 32 26 24 12 8M60 34c16-2 34-10 48-26"/>'
+          + "".join(f'<ellipse cx="{x}" cy="{y}" rx="5" ry="2.2" transform="rotate({r} {x} {y})"/>'
+                    for x, y, r in [(20, 15, -40), (28, 21, -32), (37, 26, -24), (46, 30, -16),
+                                    (100, 15, 40), (92, 21, 32), (83, 26, 24), (74, 30, 16)])
+          + '<circle cx="60" cy="34" r="2.4" fill="currentColor"/></svg>')
+CROWN = ('<svg viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true">'
+         '<path d="M10 58 6 22l22 16L40 10l9 22"/><path d="M57 34l7-24 10 30" transform="translate(2 -3) rotate(4 64 30)"/>'
+         '<path d="M80 30l10-20 12 28 12-16-4 36" transform="translate(4 1) rotate(6 98 36)"/>'
+         '<path d="M10 58h38M58 60h20M86 62h26" /><circle cx="6" cy="22" r="2.6" fill="currentColor"/>'
+         '<circle cx="40" cy="10" r="2.6" fill="currentColor"/><circle cx="92" cy="12" r="2.6" fill="currentColor"/>'
+         '<circle cx="117" cy="21" r="2.6" fill="currentColor"/></svg>')
+TREE = ('<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">'
+        '<path d="M24 44V22M24 30l-8-6M24 26l9-7M24 36l7-4"/><circle cx="24" cy="16" r="12"/><path d="M10 44h28"/></svg>')
+ICONS = BV.ICONS
+
+
+def svg(markup, cls):
+    return f'<span class="svg {cls}">{markup}</span>'
+
+
+# ─── Shared page parts ────────────────────────────────────────────────────────
+FONTS = {
+    "home": "family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Josefin+Sans:wght@400;600",
+    "old-armis": "family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Josefin+Sans:wght@400;600",
+    "shattered-crown": "family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Josefin+Sans:wght@400;600",
+    "brightvale": "family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Josefin+Sans:wght@400;600",
+}
+THEME = {"home": "#0b0b0d", "old-armis": "#f2e9d6", "shattered-crown": "#0a1120", "brightvale": "#0b0b0d"}
+FAVICON = ("data:image/svg+xml," + re.sub(r"\s+", " ", SPARK.replace('fill="currentColor"', 'fill="%23d9b56e"')
+                                            .replace('"', "'").replace("<svg ", "<svg xmlns='http://www.w3.org/2000/svg' ")))
+
+
+def head(world, title, desc, og_img):
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<meta name="theme-color" content="{THEME[world]}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{SITE_URL}{biggest(og_img)}">
+<link rel="icon" href="{FAVICON}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{FONTS[world]}&display=swap">
+<link rel="stylesheet" href="website/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+"""
+
+
+def topbar(name, nav):
+    chips = "".join(f'<a class="chip" href="#{i}">{l}</a>' for i, l in nav)
+    return f"""<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="index.html"><span aria-hidden="true">&larr;</span> All worlds</a>
+  <span class="top-name">{name}</span>
+  <nav class="chips" aria-label="Sections">{chips}</nav>
+</div></header>
+"""
+
+
+def divider(id_, label, cap="", ornament=SPARK):
+    idattr = f' id="{id_}"' if id_ else ""
+    capt = f'<p class="cap">{cap}</p>' if cap else ""
+    return (f'<div class="divider reveal"{idattr}><h2>{label}</h2>{capt}'
+            f'<span class="line" aria-hidden="true"></span>{svg(ornament, "orn")}</div>')
+
+
+SIZES_CARD = "(min-width:1200px) 300px, (min-width:700px) 45vw, 92vw"
+
+
+def card(key, title, sub, text, cls="", alt=None):
+    p = (f'<div class="pic">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD)}</div>' if key
+         else f'<div class="pic blank">{svg(ROSETTE, "rose")}<span class="initial">{strip_tags(title).replace("The ", "")[0]}</span></div>')
+    s = f'<p class="sub">{sub}</p>' if sub else ""
+    return f'<article class="card reveal {cls}">{p}<div class="body"><h3>{title}</h3>{s}<p>{text}</p></div></article>'
+
+
+def medallion(key, alt, cls=""):
+    return (f'<figure class="medallion {cls}">{pic(key, alt, "(min-width:960px) 380px, 70vw")}'
+            f'{svg(RINGS, "rings")}</figure>')
+
+
+def atlas(key, caption, alt):
+    return f"""<figure class="atlas reveal">
+  <a href="{biggest(key)}" data-lightbox data-alt="{esc(alt)}" aria-label="Open the full map">{pic(key, alt, "(min-width:1240px) 1240px, 100vw")}</a>
+  {svg(RINGS, "atlas-rings")}
+  <figcaption><span class="micro">The Atlas</span><span class="atlas-cap">{caption}</span><span class="atlas-hint">Tap to enlarge</span></figcaption>
+</figure>"""
+
+
+def footer(name):
+    return f"""<footer class="foot"><div class="wrap foot-in">
+  {svg(SPARK, "orn")}
+  <p>{"Emberdawn &middot; a player's primer" if name == "Emberdawn" else name + " &middot; a world of Emberdawn"}. These pages hold what your character would know. Your GM keeps the rest.</p>
+  <div class="foot-links"><a href="#top">Back to the top</a><a href="index.html">All worlds</a></div>
+</div></footer>
+<dialog id="lightbox" aria-label="Map"><img alt=""><p class="micro">Click anywhere to close</p></dialog>
+<script>{JS}</script>
+</body></html>
+"""
+
+
+JS = r"""(()=>{const d=document,html=d.documentElement;
+const chips=[...d.querySelectorAll('.chips a')],byId=new Map(chips.map(a=>[a.hash.slice(1),a]));
+const reveals=d.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const a=byId.get(e.target.id);if(!a)return;
+  chips.forEach(c=>c.classList.toggle('on',c===a));const n=a.parentElement;n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}),{rootMargin:'-40% 0px -55% 0px'});
+ byId.forEach((a,id)=>{const s=d.getElementById(id);if(s)io.observe(s)});
+ const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ reveals.forEach(el=>rv.observe(el));
+}else reveals.forEach(el=>el.classList.add('in'));
+const dlg=d.getElementById('lightbox');
+d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(!dlg||!dlg.showModal)return;e.preventDefault();const i=dlg.querySelector('img');i.src=a.href;i.alt=a.dataset.alt||'';dlg.showModal()}));
+if(dlg)dlg.addEventListener('click',()=>dlg.close());
+d.querySelectorAll('[data-era-filter]').forEach(b=>b.addEventListener('click',()=>{const era=b.dataset.eraFilter;
+ d.querySelectorAll('[data-era-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ d.querySelectorAll('.tl-item').forEach(li=>{li.hidden=!(era==='all'||li.dataset.era===era)})}));
+})();"""
+
+
+# ─── Front door ───────────────────────────────────────────────────────────────
+WORLD_CARDS = [
+    ("brightvale", "brightvale.html", "card_bv", "A West Marches campaign", "Brightvale",
+     "One valley endures beneath a dimming Beacon. Beyond its walls, the Umbra."),
+    ("old-armis", "old-armis.html", "card_oa", "An age of discovery", "Old Armis",
+     "An empire at its zenith. Planar fleets, white harbours, and an island in the western ocean that fights back."),
+    ("shattered-crown", "shattered-crown.html", "card_sc", "The Aldari Realm", "The Shattered Crown",
+     "A frontier village, a young realm, and a broken crown whose pieces were meant to stay lost."),
+]
+
+
+def page_home():
+    cards = "".join(f"""
+    <a class="world-card reveal wc-{k}" href="{href}">
+      <div class="wc-art">{pic(img, "", "(min-width:1100px) 380px, (min-width:700px) 45vw, 92vw")}{svg(RINGS, "rings")}</div>
+      <div class="wc-plaque"><p class="micro">{label}</p><h2>{name}</h2><p>{blurb}</p><span class="enter">Enter <span aria-hidden="true">&rarr;</span></span></div>
+    </a>""" for k, href, img, label, name, blurb in WORLD_CARDS)
+    return (head("home", "Emberdawn: Choose Your World",
+                 "The player's primer for the worlds of Emberdawn: Brightvale, Old Armis and The Shattered Crown.", "card_bv")
+            + f"""<body class="w-home" id="top">
+<a class="skip" href="#main">Skip to the worlds</a>
+<section class="home-hero">
+  <div class="home-bg">{pic("world_map", "", "100vw", eager=True)}</div>
+  {svg(RINGS, "home-rings")}
+  <div class="wrap home-cap">
+    <p class="micro">The Codex of</p>
+    <h1 class="display">Emberdawn</h1>
+    <p class="hero-sub">One world, three tables. Choose where your story begins.</p>
+    <a class="btn" href="#main">Choose a world <span aria-hidden="true">&darr;</span></a>
+  </div>
+</section>
+<main id="main" class="wrap">
+  {divider("worlds", "Choose Your World", "each opens its own primer")}
+  <div class="worlds">{cards}
+  </div>
+  <p class="home-note reveal">Each world is its own campaign, with its own players. A world's page holds only what a character living there would know.</p>
+</main>
+""" + footer("Emberdawn"))
+
+
+# ─── Old Armis ────────────────────────────────────────────────────────────────
+def page_old_armis():
+    nav = [("premise", "Premise"), ("world", "Known World"), ("peoples", "Peoples"), ("weave", "The Weave"),
+           ("gods", "The Gods"), ("designs", "Designs"), ("chronicle", "Chronicle")]
+    premise = "".join(f"<p>{p}</p>" for p in OA.PREMISE)
+    places = "".join(card(*p[:1], p[1], p[2], p[3], "oa-card") for p in OA.PLACES)
+    peoples = "".join(card(k, n, s, t, "oa-card oa-person") for k, n, s, t in OA.PEOPLES)
+    weave = "".join(f'<div class="weave-item reveal"><h3>{t}</h3><p>{x}</p></div>' for t, x in OA.WEAVE)
+    three = "".join(f'<article class="god great reveal"><p class="micro">Patron of {c}</p><h3>{n}</h3><p>{d}</p></article>'
+                    for n, d, c in OA.THREE)
+    ten = "".join(f'<article class="god reveal"><h3>{n}</h3><p>{d}</p><p class="micro">{c}</p></article>' for n, d, c in OA.TEN)
+    rites = "".join(f'<article class="rite reveal"><h3>{t}</h3><p>{x}</p></article>' for t, x in OA.RITES)
+    hooks = "".join(f"""<li class="hook reveal"><div class="pic">{pic(k, strip_tags(t), SIZES_CARD)}</div>
+      <div class="body"><span class="hook-n">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i]}</span><h3>{t}</h3><p>{x}</p></div></li>"""
+                    for i, (k, t, x) in enumerate(OA.HOOKS))
+    chron = "".join(f'<li class="reveal"><span class="when">{w}</span><div><h3>{t}</h3><p>{x}</p></div></li>'
+                    for w, t, x in OA.CHRONICLE)
+    who = "".join(f"<p>{p}</p>" for p in OA.WHO)
+    return (head("old-armis", "Old Armis: An Age of Azure and Gold",
+                 "The player's primer for Old Armis: the Armisian Empire at its zenith, 4850 years after the Founding.", "oa_hero")
+            + '<body class="w-old-armis" id="top">\n' + topbar("Old Armis", nav) + f"""
+<main id="main">
+<section class="oa-hero">
+  <div class="oa-hero-img">{pic("oa_hero", "Armis-Caen seen from the sea: a ringed harbour city of white stone", "100vw", eager=True)}</div>
+  <div class="wrap">
+    <div class="stele" id="premise">
+      {svg(SUN, "sun")}
+      <p class="micro">{OA.KICKER}</p>
+      <h1 class="display">{OA.TITLE}</h1>
+      <p class="roman" aria-hidden="true">{OA.ROMAN}</p>
+      <p class="hero-sub">{OA.TAGLINE}</p>
+      <div class="meander" aria-hidden="true"></div>
+      <div class="stele-text">{premise}</div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <section class="oa-who reveal">
+    {medallion("oa_medal", "A circular city of canals seen from above")}
+    <div class="oa-who-text"><p class="micro">This is where you come in</p><h2>Venturers of the West</h2>{who}</div>
+    <figure class="oa-portrait">{pic("oa_admiral", "An Armisian admiral holding a compass", "(min-width:960px) 260px, 50vw")}</figure>
+  </section>
+  {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
+  {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world")}
+  <div class="grid places">{places}</div>
+  {divider("peoples", "Peoples of the Age", "who you might be, and who you will meet", LAUREL)}
+  <div class="grid peoples">{peoples}</div>
+</div>
+<section class="band" id="weave">
+  <div class="wrap">
+    {divider("", "The Weave", "the engine of the golden age", SUN)}
+    <div class="weave-grid">
+      <figure class="weave-fig reveal">{pic("oa_weave", "An aetherweaver channelling light before a temple", "(min-width:960px) 45vw, 100vw")}</figure>
+      <div><p class="lead reveal">{OA.WEAVE_INTRO}</p><div class="weave-items">{weave}</div></div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  {divider("gods", "The Gods", "Three great, Ten lesser, one city each", LAUREL)}
+  <div class="gods-intro reveal"><figure>{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</figure><p class="lead">{OA.GODS_INTRO}</p></div>
+  <div class="three">{three}</div>
+  <div class="ten">{ten}</div>
+  <h3 class="subhead reveal">Voyage-Rites, the heart of the faith</h3>
+  <div class="rites">{rites}</div>
+  {divider("designs", "Designs in Motion", "the work waiting for those willing to sail", LAUREL)}
+  <ol class="hooks">{hooks}</ol>
+  {divider("chronicle", "What Every Citizen Knows", "the story the Empire tells about itself", LAUREL)}
+  <ol class="frieze">{chron}</ol>
+  <p class="closing reveal">{OA.CLOSING}</p>
+</div>
+</main>
+""" + footer("Old Armis"))
+
+
+# ─── The Shattered Crown ──────────────────────────────────────────────────────
+def page_shattered_crown():
+    nav = [("premise", "Premise"), ("realm", "The Realm"), ("frontier", "Frontier"), ("legend", "The Legend"),
+           ("history", "History"), ("faith", "Faith"), ("board", "Bounties")]
+    premise = "".join(f"<p>{p}</p>" for p in SC.PREMISE)
+    realm = "".join(card(k, n, s, t, "sc-card") for k, n, s, t in SC.REALM)
+    frontier = "".join(card(k, n, s, t, "sc-card") for k, n, s, t in SC.FRONTIER)
+    legend = "".join(f"<p>{p}</p>" for p in SC.LEGEND)
+    hist = "".join(f'<li class="reveal"><span class="num">{n}</span><div><h3>{t}</h3><p>{x}</p></div></li>'
+                   for n, t, x in SC.HISTORY)
+    faith = "".join(f'<article class="faith reveal">{svg(TREE, "tree")}<h3>{t}</h3><p>{x}</p></article>' for t, x in SC.FAITH)
+    rots = ["-1.6deg", "1.2deg", "-.6deg", "1.8deg"]
+    notices = "".join(f"""<article class="notice reveal" style="--rot:{rots[i % 4]}"><span class="pin" aria-hidden="true"></span>
+      <p class="micro">Bounty</p><h3>{t}</h3><p class="by">Posted by {b}</p><p>{x}</p></article>""" for i, (t, b, x) in enumerate(SC.NOTICES))
+    shard = pic("sc_hero", "", "(min-width:1240px) 1240px, 100vw", eager=True)
+    return (head("shattered-crown", "The Shattered Crown: The Aldari Realm",
+                 "The player's primer for The Shattered Crown: the Aldari Realm, the northern frontier, and the legend of Roderic's broken crown.", "sc_hero")
+            + '<body class="w-shattered-crown" id="top">\n' + topbar("The Shattered Crown", nav) + f"""
+<main id="main">
+<section class="sc-hero wrap">
+  <div class="shards" role="img" aria-label="A dark castle in a misty highland valley, split into three shards">
+    <div class="shard s1">{shard}</div><div class="shard s2">{shard}</div><div class="shard s3">{shard}</div>
+  </div>
+  <div class="sc-cap">
+    {svg(CROWN, "crown")}
+    <p class="micro">{SC.KICKER}</p>
+    <h1 class="display">{SC.TITLE}</h1>
+    <p class="hero-sub">{SC.TAGLINE}</p>
+  </div>
+</section>
+<div class="wrap">
+  <section class="sc-premise" id="premise">
+    <article class="parchment dropcap reveal">{premise}<p class="start">{SC.START}</p></article>
+    {medallion("sc_medal", "A ruined tower on a green hill", "reveal")}
+  </section>
+  {divider("realm", "The Realm", "Ezaro, and the cities everyone is watching", CROWN)}
+  <div class="grid realm">{realm}</div>
+  {divider("frontier", "The Northern Frontier", "where the story begins", CROWN)}
+  <div class="grid frontier">{frontier}</div>
+  {divider("legend", "The Legend of the Crown", "what every Aldari child is told", CROWN)}
+  <section class="legend">
+    <figure class="legend-fig reveal">{pic("sc_legend", "Travellers resting around a campfire in the snow", "(min-width:960px) 45vw, 100vw")}</figure>
+    <article class="parchment dropcap reveal">{legend}</article>
+  </section>
+</div>
+<section class="annals-band" id="history">
+  <div class="annals-bg">{pic("sc_castle", "", "100vw")}</div>
+  <div class="wrap">
+    {divider("", "As the Aldari Tell It", "from the grove to the realm", CROWN)}
+    <ol class="annals">{hist}</ol>
+  </div>
+</section>
+<div class="wrap">
+  {divider("faith", "The Old Faith", SC.FAITH_INTRO, TREE)}
+  <div class="faiths">{faith}</div>
+  {divider("board", "The Thornfield Board", "bounties posted this season", CROWN)}
+  <div class="board">{notices}</div>
+  <p class="closing reveal">{SC.CLOSING}</p>
+</div>
+</main>
+""" + footer("The Shattered Crown"))
+
+
+# ─── Brightvale ───────────────────────────────────────────────────────────────
+MD_TRIMS = [(" — which, in a sense, is technically true.", ".")]
+
+
+def md(text):
+    for a, b in MD_TRIMS:
+        text = text.replace(a, b)
+    text = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", text)
+    text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
+    text = re.sub(r"^# .*\n", "", text, count=1)
+    return markdown.markdown(text, extensions=["tables", "sane_lists"])
+
+
+def md_sections(path):
+    """Split a markdown file into {## heading: body}."""
+    out, cur = {}, None
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^## (.+)", line)
+        if m:
+            cur = m.group(1).strip()
+            out[cur] = []
+        elif cur:
+            out[cur].append(line)
+    return {k: "\n".join(v).strip().strip("-").strip() for k, v in out.items()}
+
+
+RESOURCES = [
+    ("The Umbra", "What lives in the dark, and what the dark does to living things.", "the-umbra.md"),
+    ("A History of the Enduring", "The world's past and its key terms.", "history-and-legendarium.md"),
+    ("The Order of Brightvale", "Who runs the Vale, and how.", "order-of-brightvale.md"),
+    ("The Guilds", "The five institutions you'll work with.", "guilds.md"),
+    ("The Noble Houses", "The aristocracy you'll navigate.", "noble-houses.md"),
+    ("Ancestries &amp; Cultures", "Who the Enduring are.", "ancestries.md"),
+    ("Rumours &amp; Whispers", "What you've heard before the first expedition.", "rumours.md"),
+]
+PLACE_IMG = {"medsen": "bv_medsen", "aetherweavers": "bv_aurore", "hvergi": "bv_hvergi", "ruin": "bv_aeldenbarrow",
+             "emberfort": "bv_emberfort", "hearthlands": "bv_hearthlands", "other_villages": "bv_villages"}
+GUILD_IMG = {"caretakers": "bv_caretakers", "emberguard": "bv_emberguard", "slayers": "bv_slayers",
+             "explorers": "bv_explorers", "aetherweavers": "bv_academy"}
+ERAS = [("founding", "The Founding", "0&ndash;250"), ("schism", "Age of Strife", "251&ndash;292"),
+        ("war", "The Brightblood War", "293&ndash;308"), ("venturer", "The Venturer Age", "309&ndash;356"),
+        ("council", "The Council Age", "357&ndash;400")]
+
+
+def page_brightvale():
+    nav = [("world", "The World"), ("vale", "The Vale"), ("umbra", "The Umbra"), ("venturer", "Your Venturer"),
+           ("guilds", "Guilds"), ("houses", "Houses"), ("chronicle", "Chronicle"), ("library", "Library")]
+    intro = (WWW_MD / "introduction.md").read_text(encoding="utf-8")
+    opening = [re.sub(r"\.(?=[A-Z])", ". ", m.strip().strip("*")) for m in re.findall(r"^\*[^*\n].*\*$", intro, re.M)]
+    sec = md_sections(WWW_MD / "introduction.md")
+    world_cols = "".join(
+        f'<article class="panel reveal"><p class="micro">{t}</p>{md(sec[t])}</article>' for t in ("The World", "Who You Are", "The Tone") if t in sec)
+
+    chapters = [("world", "The World", "Where you stand", "bv_valley"), ("vale", "The Vale", "Towns & villages", "bv_medsen"),
+                ("umbra", "The Umbra", "What waits below", "bv_umbra"), ("venturer", "Your Venturer", "Five steps", "bv_trail"),
+                ("guilds", "The Guilds", "Who signs your contract", "bv_slayers"), ("houses", "The Houses", "Old blood, new money", "bv_aurore"),
+                ("chronicle", "The Chronicle", "Four centuries", "bv_chron2"), ("library", "The Library", "The long reads", "bv_academy")]
+    chap = "".join(f"""<a class="chapter reveal" href="#{i}"><div class="arch">{pic(k, "", "(min-width:1100px) 150px, 45vw")}<span class="num">{n + 1:02d}</span></div>
+      <div class="plaque"><span class="title">{t}</span><span class="sub">{s}</span></div></a>""" for n, (i, t, s, k) in enumerate(chapters))
+
+    places = "".join(card(PLACE_IMG[k], n, "", d, "bv-card") for k, n, d in BV.PLACES)
+    stages = "".join(f'<li class="reveal"><span class="stage-n">{i + 1}</span><h3>{n}</h3><p>{d}</p></li>' for i, (n, d) in enumerate(BV.UMBRA_STAGES))
+    beasts = "".join(f'<figure class="beast">{pic(f"bv_m{i}", "An Umbra-touched creature", "(min-width:700px) 240px, 60vw")}</figure>' for i in range(1, 11))
+    beasts += f'<figure class="beast">{pic("bv_hdragon", "A hollowed dragon", "(min-width:700px) 240px, 60vw")}</figure>'
+
+    def ancestry(key, name, sub, lead, magic, names):
+        art = f'<div class="anc-art">{pic("bv_orcs", "An Orcen warrior resting beside horses", SIZES_CARD)}</div>' if key == "orcenfolk" else ""
+        return f"""<article class="card anc reveal">{art}<div class="body"><div class="anc-head"><span class="ico">{ICONS[key]}</span><div><h3>{name}</h3><p class="sub">{sub}</p></div></div>
+      <p>{lead}</p><details><summary>Magic &amp; tradition</summary><p>{magic}</p><p class="names"><span class="micro">Names</span> {names}</p></details></div></article>"""
+    ancestries = "".join(ancestry(*a) for a in BV.ANCESTRIES)
+    communities = "".join(f'<div class="community reveal"><h4>{n}</h4><p>{d}</p></div>' for n, d in BV.COMMUNITIES)
+    standings = "".join(f'<article class="standing reveal st-{k.lower()}"><h3>{n}</h3><p>{d}</p></article>' for k, n, d in BV.STANDINGS)
+    guilds = "".join(f"""<article class="card guild reveal"><div class="pic">{pic(GUILD_IMG[k], strip_tags(n), SIZES_CARD)}</div>
+      <div class="body"><div class="anc-head"><span class="ico">{ICONS[k]}</span><div><h3>{n}</h3><p class="sub">{s}</p></div></div><p>{b}</p>
+      <p class="leader"><span class="micro">Leadership</span> {l}</p></div></article>""" for k, n, s, b, l in BV.GUILDS)
+    gkeys = ["explorers", "slayers", "caretakers", "aetherweavers", "emberguard"]
+    gnames = {"explorers": "Explorers", "slayers": "Slayers", "caretakers": "Caretakers", "aetherweavers": "Academy", "emberguard": "Emberguard"}
+    rows = "".join(
+        f'<tr><th scope="row"><strong>{n}</strong><span>{b}</span></th>'
+        + "".join(f'<td class="{"on" if g in gs else "off"}" data-label="{gnames[g]}"><span aria-label="{"open to" if g in gs else "not open to"} {gnames[g]}">{"&#10022;" if g in gs else "&middot;"}</span></td>' for g in gkeys)
+        + "</tr>" for n, gs, b in BV.CLASSES)
+    classes = f"""<div class="class-wrap reveal"><table class="classes"><thead><tr><th scope="col">Class</th>{"".join(f'<th scope="col">{gnames[g]}</th>' for g in gkeys)}</tr></thead><tbody>{rows}</tbody></table></div>"""
+
+    def house(prefix, n, motto, body, hooks):
+        mt = f'<p class="motto">&ldquo;{motto}&rdquo;</p>' if motto != "(none recorded)" else '<p class="motto none">No motto recorded</p>'
+        return f'<article class="house reveal"><h4>{prefix} {n}</h4>{mt}<p>{body}</p><p class="good"><span class="micro">Good for</span> {hooks}</p></article>'
+    old = "".join(house("House", *h) for h in BV.OLD_HOUSES)
+    recent = "".join(house("House", *h) for h in BV.RECENT_HOUSES)
+    clans = "".join(house("Clan", *h) for h in BV.DWARVEN_CLANS)
+
+    era_btns = '<button type="button" data-era-filter="all" aria-pressed="true">All eras</button>' + "".join(
+        f'<button type="button" data-era-filter="{k}" aria-pressed="false">{n} <span>{y}</span></button>' for k, n, y in ERAS)
+    tl = "".join(f"""<li class="tl-item reveal" data-era="{e}"><span class="tl-year">{esc(y)}</span><div class="tl-body"><h3>{esc(t)}</h3><p>{esc(d)}</p>{f'<span class="tl-sig">{esc(s)}</span>' if s else ''}</div></li>"""
+                 for e, t, d, s, y in BV.TIMELINE)
+    tomes = "".join(f"""<details class="tome reveal"><summary><span class="micro">{i + 1:02d}</span><span class="tome-t">{t}</span><span class="tome-s">{s}</span></summary>
+      <div class="tome-body">{md((WWW_MD / f).read_text(encoding="utf-8"))}</div></details>""" for i, (t, s, f) in enumerate(RESOURCES))
+    questions = [("Why did you become a Venturer?", "Duty? Desperation? Curiosity? Debt? Glory? A death wish that hasn't been granted yet?"),
+                 ("What does your guild mean to you?", "A family? A paycheck? A cause? An obligation you're trying to escape?"),
+                 ("What do you carry from your heritage?", "A name? A grudge? A tradition? A gap where a memory used to be?"),
+                 ("What are you afraid of in the Wastes?", "Everyone is afraid of something. The ones who say otherwise haven't been out long enough."),
+                 ("What is Brightvale to you?", "A prison? A haven? Home?")]
+    qs = "".join(f'<li class="reveal"><h3>{q}</h3><p>{a}</p></li>' for q, a in questions)
+    premise = md("\n\n".join(sec.get("The World", "").split("\n\n")[-2:]))
+
+    return (head("brightvale", "Brightvale: A Venturer's Primer",
+                 "The player's primer for Brightvale, a dark fantasy West Marches campaign: the Vale, the Umbra, and how to build a Venturer.", "bv_hero")
+            + '<body class="w-brightvale" id="top">\n' + topbar("Brightvale", nav) + f"""
+<main id="main">
+<section class="hero wrap">
+  <div class="hero-art">
+    {pic("bv_hero", "Dark castles rising out of a sea of mist", "(min-width:960px) 62vw, 100vw", eager=True)}
+    <div class="vtag" aria-hidden="true"><span>400 AA</span><span class="dot"></span><span>After the Apostasy</span></div>
+    <div class="hero-cap">
+      <p class="micro">A dark fantasy West Marches campaign</p>
+      <h1 class="display">Brightvale</h1>
+      <p class="hero-sub">{opening[0] if opening else ""}</p>
+      <p class="hero-sub2">{opening[1] if len(opening) > 1 else ""}</p>
+    </div>
+  </div>
+  <div class="hero-side">
+    {medallion("bv_medal", "Medsen, the white city, with the Beacon's pillar of fire", "beacon")}
+    <article class="panel paper"><p class="micro">The Premise</p>{premise}
+      <div class="pills"><a class="pill solid" href="#venturer">Build a Venturer</a><a class="pill" href="#umbra">The Umbra</a><a class="pill" href="#library">The Library</a></div>
+    </article>
+  </div>
+</section>
+<div class="wrap">
+  {divider("", "Chapters", "where to begin")}
+  <nav class="chapters" aria-label="Chapters">{chap}</nav>
+  {divider("world", "The World", "who you are, and what this is")}
+  <div class="world-cols">{world_cols}</div>
+  {divider("vale", "The Vale", "the last confirmed safe habitation in the known world")}
+  {atlas("bv_map", "The Vale, its roads, and the edge of the Wastes", "Map of Brightvale")}
+  <div class="grid places">{places}</div>
+</div>
+<section class="umbra-band" id="umbra">
+  <div class="umbra-bg">{pic("bv_umbra", "", "100vw")}</div>
+  <div class="wrap">
+    {divider("", "The Umbra", "a darkness that thinks, that hungers, that remembers")}
+    <div class="umbra-grid">
+      <div class="umbra-text reveal">
+        <p class="lead">It is not mere darkness. It is a hive-minded shroud that thinks, that hungers, that remembers.</p>
+        <p>The Umbra settles like a clinging liquid dark into lowlands, ravines and the spaces beneath things. Only altitude and the Beacon's light push it back. Outside the plateau it is everywhere; in the Wastes, the air itself is its territory.</p>
+        <p>It hungers for magic. The greater the arcane potency, the faster it comes. It hums with a constant low vibration, the <strong>Malignant Echo</strong>, felt more than heard. Extended exposure wears away focus, then memory, then thought. The full subversion of a mind is called <strong>Hollowing</strong>, and the shell that walks afterwards still fights like the soldier it was.</p>
+      </div>
+      <ol class="stages">{stages}</ol>
+    </div>
+    <p class="micro beasts-label reveal">What walks there &middot; scroll &rarr;</p>
+    <div class="beasts" tabindex="0" aria-label="Gallery of Umbra-touched creatures">{beasts}</div>
+    <blockquote class="quote reveal"><p>&ldquo;The Scholars talk of the Umbra as a darkness to be feared. We know it as a beast to be bled.&rdquo;</p><cite>First Slayer Makjar One-Eyed</cite></blockquote>
+  </div>
+</section>
+<div class="wrap">
+  {divider("venturer", "Building a Venturer", "five steps, take them in order, or don't")}
+  <p class="lead reveal">Before you choose what your character can do, decide who they are.</p>
+  <h3 class="step reveal"><span class="micro">Step 1</span> Heritage: your ancestry and your community</h3>
+  <div class="grid ancestries">{ancestries}</div>
+  <div class="communities">{communities}</div>
+  <h3 class="step reveal"><span class="micro">Step 2</span> Nobility &amp; standing</h3>
+  <div class="standings">{standings}</div>
+  <h3 class="step reveal" id="guilds"><span class="micro">Step 3</span> Your guild</h3>
+  <div class="grid guilds">{guilds}</div>
+  <h3 class="step reveal"><span class="micro">Step 4</span> Your class, and the guilds that take it</h3>
+  {classes}
+  <h3 class="step reveal"><span class="micro">Step 5</span> Putting it together</h3>
+  <ol class="questions">{qs}</ol>
+  <p class="closing reveal">The Wastes will test every answer you give here. Pack accordingly.</p>
+  {divider("houses", "The Noble Houses", "old blood, new money, and the clans of Hvergi")}
+  <details class="house-group reveal" open><summary><span class="micro">Before the Apostasy</span> The Old Houses</summary><div class="houses">{old}</div></details>
+  <details class="house-group reveal"><summary><span class="micro">Elevated since</span> The Recent Houses</summary><div class="houses">{recent}</div></details>
+  <details class="house-group reveal"><summary><span class="micro">Hvergi</span> The Dwarven Clans</summary><div class="houses">{clans}</div></details>
+  <blockquote class="quote reveal"><p>&ldquo;There is a stair in the Rift that descends for nine days. The maps end because the cartographers end. I am not finished walking it.&rdquo;</p><cite>Grand Explorer Mira Ravenna</cite></blockquote>
+  {divider("chronicle", "The Chronicled Years", "four centuries measured in sacrifice, war and hard-won light &middot; all dates AA")}
+  <div class="era-filter" role="group" aria-label="Filter by era">{era_btns}</div>
+  <ol class="timeline">{tl}</ol>
+  {divider("library", "The Library", "the long reads, for before your first expedition")}
+  <div class="tomes">{tomes}</div>
+</div>
+</main>
+""" + footer("Brightvale"))
+
+
+# ─── Styles ───────────────────────────────────────────────────────────────────
+GRAIN = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'>"
+         "<feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/>"
+         "<feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .10 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\")")
+MARBLE = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='m'>"
+          "<feTurbulence type='fractalNoise' baseFrequency='.0035 .012' numOctaves='5' seed='7'/>"
+          "<feColorMatrix values='0 0 0 0 .32  0 0 0 0 .42  0 0 0 0 .46  0 0 0 -2.4 1.25'/></filter><rect width='100%' height='100%' filter='url(%23m)' opacity='.16'/></svg>\")")
+MEANDER = ("url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'>"
+           "<path d='M0 13h4V3h10v7H8V6h3' fill='none' stroke='%23b8862f' stroke-width='1.3'/>"
+           "<path d='M14 13h4V3h10' fill='none' stroke='%23b8862f' stroke-width='1.3'/><path d='M0 .7h28M0 13.3h28' stroke='%23b8862f' stroke-width='.8'/></svg>\")")
+STARS = ("radial-gradient(1px 1px at 12% 18%,rgba(255,240,210,.55),transparent 60%),radial-gradient(1px 1px at 72% 8%,rgba(255,240,210,.45),transparent 60%),"
+         "radial-gradient(1.4px 1.4px at 38% 62%,rgba(255,240,210,.35),transparent 60%),radial-gradient(1px 1px at 88% 44%,rgba(255,240,210,.5),transparent 60%),"
+         "radial-gradient(1px 1px at 55% 30%,rgba(255,240,210,.3),transparent 60%),radial-gradient(1.2px 1.2px at 22% 82%,rgba(255,240,210,.4),transparent 60%),"
+         "radial-gradient(1px 1px at 93% 90%,rgba(255,240,210,.35),transparent 60%)")
+
+CSS = r"""/* Emberdawn player site. Generated by website/build.py: edit there, not here. */
+:root{--maxw:1240px;--r:22px;--gap:clamp(14px,2vw,22px);--display:"Cinzel",Georgia,serif;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Josefin Sans",system-ui,sans-serif;
+ --bg:#0b0b0d;--bg-2:#121217;--panel:#17171d;--text:#e6e0d2;--text-2:#cbc4b5;--dim:#9d978a;--gold:#a68b5b;--gold-hi:#d9b56e;--line:rgba(166,139,91,.42);--link:#d9b56e;
+ --paper:#d7d2c6;--paper-ink:#1b1716;--accent:#5b0f1a;--chip-ink:#140f0a}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--serif);font-size:clamp(1.08rem,.98rem + .32vw,1.24rem);line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+h1,h2,h3,h4{margin:0;font-weight:500;line-height:1.15;text-wrap:balance}
+p{margin:0 0 .85em}p:last-child{margin-bottom:0}
+figure{margin:0}
+.wrap{width:min(var(--maxw),100% - 2*clamp(16px,4vw,44px));margin-inline:auto}
+.micro{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);margin:0 0 .5em}
+.svg{display:inline-flex;line-height:0}.svg svg{width:100%;height:100%}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--panel);color:var(--text);padding:10px 14px;border-radius:8px}.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.display{font-family:var(--display);font-size:clamp(2.7rem,1.3rem + 6vw,6.2rem);line-height:.95;letter-spacing:.01em;font-weight:500}
+.hero-sub{font-size:clamp(1.15rem,1rem + .6vw,1.55rem);font-style:italic;max-width:36ch;margin-top:.6em}
+.lead{font-size:clamp(1.2rem,1.05rem + .5vw,1.5rem);line-height:1.45;max-width:60ch}
+.closing{text-align:center;font-size:clamp(1.25rem,1.05rem + .8vw,1.7rem);font-style:italic;margin:clamp(40px,7vw,80px) auto 0;max-width:34ch}
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 84%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:16px;min-height:60px}
+.brand{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);text-decoration:none;white-space:nowrap;padding:8px 0}
+.brand:hover{color:var(--text)}
+.top-name{font-family:var(--display);font-size:1.05rem;letter-spacing:.06em;white-space:nowrap}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-left:auto;padding:10px 12px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12px,#000 calc(100% - 12px),transparent);mask-image:linear-gradient(90deg,transparent,#000 12px,#000 calc(100% - 12px),transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:8px 13px 7px;border:1px solid var(--line);border-radius:999px;color:var(--dim);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.chip:hover,.chip.on{color:var(--chip-ink);background:var(--gold-hi);border-color:var(--gold-hi)}
+@media (max-width:860px){.top-in{flex-wrap:wrap;gap:4px 14px;min-height:0;padding-top:6px}.top-name{margin-left:auto}.chips{flex-basis:100%;margin:0 calc(-1*clamp(16px,4vw,44px));padding:4px clamp(16px,4vw,44px) 10px}}
+
+/* dividers */
+.divider{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;margin:clamp(56px,9vw,110px) 0 clamp(20px,3vw,30px)}
+.divider h2{font-family:var(--display);font-size:clamp(1.75rem,1.2rem + 2.2vw,2.9rem)}
+.divider .cap{font-style:italic;color:var(--dim);margin:0;font-size:1.05em}
+.divider .line{flex:1 1 80px;height:1px;background:var(--line)}
+.divider .orn{width:18px;height:18px;color:var(--gold-hi)}
+
+/* grids & cards */
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--min,270px)),1fr))}
+.card{background:var(--panel);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card .pic{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--bg-2)}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img{transform:scale(1.045)}
+.card .pic.blank{display:grid;place-items:center;color:var(--gold)}
+.card .pic.blank .rose{position:absolute;inset:12%;opacity:.45}
+.card .pic.blank .initial{font-family:var(--display);font-size:3.2rem;color:var(--gold-hi);position:relative}
+.card .body{padding:clamp(16px,2vw,22px) clamp(18px,2vw,24px) clamp(20px,2.2vw,26px);flex:1}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:.2em}
+.card .sub{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-hi);margin-bottom:.8em}
+.card p{color:var(--text-2);font-size:.97em}
+.panel{background:var(--panel);border-radius:var(--r);padding:clamp(20px,3vw,32px);position:relative}
+.paper{background-color:var(--paper);background-image:__GRAIN__;color:var(--paper-ink)}
+.paper .micro{color:color-mix(in srgb,var(--paper-ink) 60%,transparent)}
+.medallion{position:relative;aspect-ratio:1;border-radius:50%;width:84%;max-width:360px;margin-inline:auto}
+.medallion img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.medallion .rings{position:absolute;inset:-7%;color:var(--gold-hi);opacity:.6;pointer-events:none}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill,.btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 16px 9px;border-radius:999px;border:1px solid currentColor;text-decoration:none;color:inherit}
+.pill.solid,.btn{background:var(--accent);border-color:var(--accent);color:#f3e8d6}
+.pill:hover,.btn:hover{filter:brightness(1.15)}
+
+/* atlas */
+.atlas{position:relative;border-radius:var(--r);overflow:hidden;margin-bottom:var(--gap);background:var(--bg-2)}
+.atlas a{display:block}
+.atlas img{width:100%;max-height:78vh;object-fit:cover}
+.atlas-rings{position:absolute;width:min(42vw,420px);aspect-ratio:1;right:-6%;top:-12%;color:var(--gold-hi);opacity:.5;pointer-events:none}
+.atlas figcaption{position:absolute;left:0;right:0;bottom:0;padding:clamp(16px,3vw,28px);background:linear-gradient(transparent,rgba(0,0,0,.78));color:#efe6d4;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;pointer-events:none}
+.atlas figcaption .micro{color:#d9c79e;margin:0}
+.atlas-cap{font-family:var(--display);font-size:clamp(1.05rem,.9rem + .6vw,1.45rem)}
+.atlas-hint{margin-left:auto;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+dialog#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;color:#fff}
+dialog#lightbox::backdrop{background:rgba(5,5,8,.9)}
+dialog#lightbox img{max-width:96vw;max-height:88vh;object-fit:contain;border-radius:8px}
+dialog#lightbox .micro{text-align:center;color:#bbb;margin-top:10px}
+
+/* footer */
+.foot{margin-top:clamp(70px,10vw,130px);border-top:1px solid var(--line);padding:36px 0 calc(40px + env(safe-area-inset-bottom))}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;color:var(--dim);font-size:.95rem}
+.foot-in p{margin:0;flex:1 1 320px}
+.foot .orn{width:16px;height:16px;color:var(--gold-hi)}
+.foot-links{display:flex;gap:18px;font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+
+/* ══════════════ FRONT DOOR ══════════════ */
+.home-hero{position:relative;min-height:min(80svh,760px);display:grid;place-items:center;text-align:center;overflow:hidden;isolation:isolate}
+.home-bg{position:absolute;inset:0;z-index:-2}
+.home-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.7) brightness(.85) sepia(.3)}
+.home-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 55% at 50% 45%,rgba(11,11,13,.45),rgba(11,11,13,.86) 85%),linear-gradient(180deg,rgba(91,15,26,.25),transparent 40%,var(--bg))}
+.home-rings{position:absolute;width:min(120vw,980px);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;color:var(--gold-hi);opacity:.38;z-index:-1;animation:spin 240s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.home-cap{display:flex;flex-direction:column;align-items:center;padding:80px 0}
+.home-cap .micro{color:#d9c79e}
+.home-cap .display{font-size:clamp(3.2rem,1.4rem + 9vw,8.5rem);text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.home-cap .hero-sub{margin:.7em auto 1.6em}
+.worlds{display:grid;gap:clamp(18px,3vw,30px);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.world-card{display:flex;flex-direction:column;text-decoration:none;color:var(--text);--wc-line:var(--line)}
+.wc-art{position:relative;aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);overflow:hidden;border:1px solid var(--wc-line)}
+.wc-art img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),filter .6s}
+.wc-art .rings{position:absolute;width:70%;aspect-ratio:1;left:15%;top:6%;color:#f0dcae;opacity:.0;transition:opacity .6s}
+.world-card:hover .wc-art img,.world-card:focus-visible .wc-art img{transform:scale(1.05)}
+.world-card:hover .wc-art .rings{opacity:.55}
+.wc-plaque{margin:-46px 12px 0;position:relative;border-radius:16px;padding:22px 22px 20px;background-image:__GRAIN__}
+.wc-plaque h2{font-family:var(--display);font-size:clamp(1.5rem,1.2rem + 1vw,2rem);margin-bottom:.35em}
+.wc-plaque p:not(.micro){font-size:1.02em}
+.enter{display:inline-block;margin-top:12px;font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.wc-brightvale .wc-plaque{background-color:#1d1a22;border:1px solid rgba(166,139,91,.4)}
+.wc-brightvale .wc-plaque .enter{color:#d4b47a}
+.wc-old-armis .wc-art{border-radius:6px;clip-path:polygon(0 9%,50% 0,100% 9%,100% 100%,0 100%);border:0}
+.wc-old-armis .wc-plaque{background-color:#f2e9d6;color:#1a2333;border-radius:3px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.6),inset 0 0 0 5px #f2e9d6,inset 0 0 0 6px rgba(184,134,47,.5)}
+.wc-old-armis .wc-plaque .micro{color:#1e6e74}.wc-old-armis .wc-plaque h2{text-transform:uppercase;letter-spacing:.06em}.wc-old-armis .enter{color:#9a6a12}
+.wc-shattered-crown .wc-art{border-radius:4px;clip-path:polygon(0 0,100% 0,100% 90%,50% 100%,0 90%);border:0}
+.wc-shattered-crown .wc-plaque{background-color:#dcc99d;color:#2a1d14;border-radius:3px;box-shadow:inset 0 0 40px rgba(110,70,25,.4)}
+.wc-shattered-crown .wc-plaque h2{font-family:"IM Fell English SC","Cinzel",serif;color:#6e2531}
+.wc-shattered-crown .wc-plaque .micro{color:#6e2531}.wc-shattered-crown .enter{color:#6e2531}
+.home-note{text-align:center;color:var(--dim);font-style:italic;max-width:56ch;margin:clamp(36px,5vw,56px) auto 0}
+
+/* ══════════════ BRIGHTVALE: obsidian, shadow plum, blood wine ══════════════ */
+.w-brightvale{--bg:#0b0b0d;--bg-2:#141219;--panel:#1a1820;--text:#e3ded3;--text-2:#cdc6b9;--dim:#9a958b;--gold:#a68b5b;--gold-hi:#d4b47a;--line:rgba(166,139,91,.4);--link:#d4b47a;--paper:#d7d2c6;--paper-ink:#2a1b2e;--accent:#5b0f1a}
+body.w-brightvale{background:radial-gradient(1200px 700px at 10% -5%,rgba(42,27,46,.85),transparent 60%),radial-gradient(900px 600px at 100% 40%,rgba(91,15,26,.3),transparent 60%),#0b0b0d}
+.w-brightvale .hero{display:grid;gap:var(--gap);padding-top:clamp(14px,2.5vw,28px)}
+@media (min-width:960px){.w-brightvale .hero{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}}
+.hero-art{position:relative;border-radius:var(--r);overflow:hidden;min-height:clamp(460px,76svh,780px);display:flex;align-items:flex-end;isolation:isolate}
+.hero-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-art::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,13,.1) 25%,rgba(11,11,13,.92) 88%),radial-gradient(80% 60% at 0% 100%,rgba(91,15,26,.45),transparent)}
+.hero-cap{padding:clamp(22px,4vw,50px)}
+.hero-cap .micro{color:#d6c39c}
+.hero-sub2{font-style:italic;color:var(--gold-hi);font-size:clamp(1.05rem,.95rem + .4vw,1.3rem)}
+.vtag{position:absolute;right:18px;top:22px;writing-mode:vertical-rl;display:flex;gap:10px;align-items:center;font-family:var(--sans);font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#d6c39c}
+.vtag .dot{width:5px;height:5px;border-radius:50%;background:currentColor}
+.hero-side{display:grid;gap:var(--gap);align-content:start}
+@media (min-width:640px) and (max-width:959px){.hero-side{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}}
+.medallion.beacon img{box-shadow:0 0 0 1px rgba(212,180,122,.35),0 0 60px 6px rgba(232,161,74,.22);animation:beacon 7s ease-in-out infinite}
+@keyframes beacon{50%{box-shadow:0 0 0 1px rgba(212,180,122,.5),0 0 90px 16px rgba(232,161,74,.34)}}
+.chapters{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:640px){.chapters{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1100px){.chapters{grid-template-columns:repeat(8,minmax(0,1fr))}}
+.chapter{text-decoration:none;color:var(--text);display:block}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line)}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.chapter:hover .arch img{transform:scale(1.06)}
+.arch .num{position:absolute;left:50%;top:16%;translate:-50% 0;font-family:var(--display);font-size:1.1rem;color:#f0e2c2;text-shadow:0 2px 10px #000}
+.chapter .plaque{display:block;margin:-26px 8px 0;position:relative;text-align:center;background-color:var(--paper);background-image:__GRAIN__;color:var(--paper-ink);border-radius:12px;padding:11px 10px 10px}
+.chapter .title{display:block;font-family:var(--display);font-size:.98rem}
+.chapter .sub{display:block;font-size:.85rem;font-style:italic;opacity:.75}
+.world-cols{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.world-cols .panel p{color:var(--text-2)}
+.w-brightvale .card .pic{aspect-ratio:4/5;border-radius:50% 50% 0 0/30% 30% 0 0}
+.w-brightvale .places{--min:250px}
+.umbra-band{position:relative;isolation:isolate;margin-top:clamp(56px,9vw,110px);padding:1px 0 clamp(60px,9vw,110px);background:#09070c}
+.umbra-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.umbra-bg img{width:100%;height:100%;object-fit:cover;opacity:.32;filter:saturate(.6) hue-rotate(-10deg)}
+.umbra-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0d,rgba(20,10,28,.55) 30%,rgba(20,10,28,.6) 70%,#0b0b0d),radial-gradient(70% 50% at 50% 50%,rgba(107,88,166,.18),transparent)}
+.umbra-band .divider .orn{color:#b9a7e0}
+.umbra-grid{display:grid;gap:clamp(24px,4vw,48px)}
+@media (min-width:960px){.umbra-grid{grid-template-columns:1.15fr 1fr}}
+.umbra-text p{color:var(--text-2)}.umbra-text .lead{color:var(--text)}
+.stages{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.stages li{position:relative;padding:16px 18px 16px 62px;border:1px solid rgba(185,167,224,.25);border-radius:16px;background:rgba(20,14,28,.6)}
+.stage-n{position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);color:#b9a7e0;border:1px solid rgba(185,167,224,.5)}
+.stages h3{font-family:var(--display);font-size:1.1rem;margin-bottom:.25em}
+.stages p{color:var(--text-2);font-size:.96em}
+.beasts-label{margin-top:clamp(36px,5vw,56px)}
+.beasts{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-color:var(--gold) transparent;scrollbar-width:thin}
+.beast{flex:0 0 clamp(170px,22vw,240px);aspect-ratio:2/3;border-radius:999px 999px 14px 14px;overflow:hidden;scroll-snap-align:start;border:1px solid rgba(185,167,224,.25)}
+.beast img{width:100%;height:100%;object-fit:cover;filter:saturate(.75)}
+.quote{margin:clamp(40px,6vw,70px) auto 0;max-width:46ch;text-align:center}
+.quote p{font-size:clamp(1.3rem,1.1rem + .9vw,1.9rem);font-style:italic;line-height:1.35}
+.quote cite{display:block;margin-top:12px;font-family:var(--sans);font-style:normal;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-hi)}
+.step{font-family:var(--display);font-size:clamp(1.25rem,1.05rem + .8vw,1.65rem);margin:clamp(40px,6vw,64px) 0 18px;display:flex;flex-direction:column;gap:4px}
+.step .micro{margin:0;color:var(--gold-hi)}
+.anc-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.anc-head h3{margin:0}.anc-head .sub{margin:2px 0 0}
+.ico{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-hi)}
+.ico svg{width:24px;height:24px}
+.anc-art{aspect-ratio:16/9;overflow:hidden}.anc-art img{width:100%;height:100%;object-fit:cover}
+details>summary{cursor:pointer}
+.anc details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.anc summary{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-hi)}
+.anc details p{margin-top:10px}
+.names .micro{display:inline;margin-right:6px}
+.communities{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));margin-top:var(--gap)}
+.community{border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.community h4{font-family:var(--display);font-size:1rem;color:var(--gold-hi);margin-bottom:.3em}
+.community p{font-size:.93em;color:var(--text-2)}
+.standings{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.standing{border-radius:var(--r);padding:22px;background:var(--panel);border-top:3px solid var(--gold)}
+.standing h3{font-family:var(--display);font-size:1.12rem;margin-bottom:.5em}
+.standing p{color:var(--text-2);font-size:.96em}
+.st-old{border-color:#0062ff}.st-recent{border-color:#2bb3ee}.st-minor{border-color:#9a958b}.st-none{border-color:#5b0f1a}
+.w-brightvale .guilds{--min:300px}
+.w-brightvale .guild .pic{aspect-ratio:16/10;border-radius:0}
+.leader{margin-top:12px;font-size:.92em}.leader .micro{display:block;color:var(--gold-hi)}
+.class-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);-webkit-overflow-scrolling:touch}
+.classes{border-collapse:collapse;width:100%;min-width:720px}
+.classes th,.classes td{padding:14px 12px;border-bottom:1px solid rgba(166,139,91,.18);text-align:center;vertical-align:middle}
+.classes thead th{font-family:var(--sans);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.classes tbody th{text-align:left;font-weight:400;width:46%}
+.classes tbody th strong{display:block;font-family:var(--display);font-weight:500;font-size:1.05rem}
+.classes tbody th span{display:block;font-size:.88em;color:var(--text-2)}
+.classes td.on{color:var(--gold-hi);font-size:1.15rem}.classes td.off{color:#4a4650}
+.classes tbody tr:last-child>*{border-bottom:0}
+.classes thead th:first-child,.classes tbody th{position:sticky;left:0;background:#15131a}
+.questions{list-style:none;padding:0;margin:0;display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));counter-reset:q}
+.questions li{border-left:2px solid var(--accent);padding:6px 0 6px 18px}
+.questions h3{font-family:var(--display);font-size:1.08rem;margin-bottom:.35em}
+.questions p{color:var(--text-2);font-style:italic}
+.house-group{border-top:1px solid var(--line);padding:6px 0}
+.house-group>summary{list-style:none;display:flex;flex-direction:column;gap:2px;padding:18px 0;font-family:var(--display);font-size:clamp(1.25rem,1.05rem + .8vw,1.6rem)}
+.house-group>summary::-webkit-details-marker{display:none}
+.house-group>summary::after{content:"+";position:absolute;right:4px;font-family:var(--sans);color:var(--gold-hi)}
+.house-group{position:relative}.house-group[open]>summary::after{content:"\2013"}
+.house-group>summary .micro{margin:0;color:var(--gold-hi)}
+.houses{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));padding-bottom:24px}
+.house{background-color:var(--paper);background-image:__GRAIN__;color:var(--paper-ink);border-radius:18px;padding:22px}
+.house h4{font-family:var(--display);font-size:1.15rem}
+.house .motto{font-style:italic;color:#5b0f1a;margin:.3em 0 .8em}.house .motto.none{opacity:.6}
+.house p{font-size:.95em}
+.house .good{margin-top:12px;font-size:.88em}.house .good .micro{display:block;color:#5b0f1a}
+.era-filter{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;margin-bottom:18px;scrollbar-width:none}
+.era-filter::-webkit-scrollbar{display:none}
+.era-filter button{flex:none;font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:9px 14px 8px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--dim);cursor:pointer}
+.era-filter button span{opacity:.7;letter-spacing:.05em}
+.era-filter button[aria-pressed="true"]{background:var(--gold-hi);color:#140f0a;border-color:var(--gold-hi)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:clamp(84px,14vw,130px);top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl-item{display:grid;grid-template-columns:clamp(84px,14vw,130px) 1fr;gap:0 clamp(18px,3vw,34px);padding:12px 0}
+.tl-item[hidden]{display:none}
+.tl-year{font-family:var(--display);color:var(--gold-hi);text-align:right;font-size:.95rem;padding-top:3px}
+.tl-body{position:relative}
+.tl-body::before{content:"";position:absolute;left:calc(-1*clamp(18px,3vw,34px) - 4px);top:10px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1px solid var(--gold-hi)}
+.tl-body h3{font-family:var(--display);font-size:1.08rem;margin-bottom:.25em}
+.tl-body p{color:var(--text-2);font-size:.96em;max-width:68ch}
+.tl-sig{display:inline-block;margin-top:6px;font-family:var(--sans);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:#e6b3b3;border:1px solid rgba(140,30,45,.7);background:rgba(91,15,26,.35);border-radius:999px;padding:4px 10px 3px}
+.tomes{display:grid;gap:12px}
+.tome{border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+.tome>summary{list-style:none;display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:baseline;padding:18px 22px}
+.tome>summary::-webkit-details-marker{display:none}
+.tome>summary .micro{grid-row:span 2;margin:0;color:var(--gold-hi)}
+.tome-t{font-family:var(--display);font-size:1.2rem}
+.tome-s{font-style:italic;color:var(--dim);font-size:.95em}
+.tome[open]>summary{border-bottom:1px solid var(--line)}
+.tome-body{padding:clamp(18px,3vw,32px) clamp(18px,4vw,44px);max-width:78ch;color:var(--text-2)}
+.tome-body h2,.tome-body h3,.tome-body h4{font-family:var(--display);color:var(--text);margin:1.4em 0 .5em}
+.tome-body h2{font-size:1.45rem}.tome-body h3{font-size:1.2rem}.tome-body h4{font-size:1.05rem}
+.tome-body hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+.tome-body ul,.tome-body ol{padding-left:1.2em}.tome-body li{margin:.3em 0}
+.tome-body strong{color:var(--text)}
+.tome-body blockquote{margin:1em 0;padding:.2em 0 .2em 1em;border-left:2px solid var(--accent);font-style:italic}
+.tome-body table{border-collapse:collapse;width:100%;font-size:.92em;display:block;overflow-x:auto}
+.tome-body th,.tome-body td{border-bottom:1px solid rgba(166,139,91,.2);padding:8px 10px;text-align:left;vertical-align:top}
+
+/* ══════════════ OLD ARMIS: azure, ivory marble and gold ══════════════ */
+.w-old-armis{--bg:#f2e9d6;--bg-2:#e6d9bd;--panel:#fbf6ea;--text:#1a2333;--text-2:#2f3846;--dim:#6b6a66;--gold:#b8862f;--gold-hi:#9a6a12;--line:rgba(160,112,32,.42);--link:#1e6e74;--paper:#0f3e47;--paper-ink:#f6ecd6;--accent:#1e6e74;--chip-ink:#fff;--r:3px}
+body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gradient(1100px 600px at 85% -10%,rgba(30,110,116,.12),transparent 60%);background-attachment:fixed}
+.w-old-armis .top{background:color-mix(in srgb,#f6efe0 86%,transparent)}
+.w-old-armis .chip.on,.w-old-armis .chip:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.w-old-armis .top-name,.w-old-armis .divider h2,.w-old-armis .card h3,.w-old-armis .display{text-transform:uppercase;letter-spacing:.06em}
+.w-old-armis .divider{flex-direction:column;align-items:center;text-align:center;gap:8px}
+.w-old-armis .divider .line{display:none}
+.w-old-armis .divider .orn{order:-1;width:120px;height:40px;color:var(--gold)}
+.w-old-armis .divider::after{content:"";width:min(420px,70%);height:14px;background:__MEANDER__ repeat-x center;opacity:.8;margin-top:6px}
+.meander{height:14px;background:__MEANDER__ repeat-x center;opacity:.85;margin:22px auto}
+.oa-hero-img{height:clamp(320px,64svh,680px);position:relative;overflow:hidden}
+.oa-hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.oa-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(242,233,214,0) 55%,#f2e9d6)}
+.stele{position:relative;margin:calc(-1*clamp(110px,16vw,190px)) auto 0;max-width:920px;text-align:center;background:#fbf6ea;padding:clamp(34px,5vw,64px) clamp(20px,5vw,64px) clamp(30px,4vw,50px);box-shadow:0 30px 60px -36px rgba(26,35,51,.55),inset 0 0 0 1px rgba(184,134,47,.55),inset 0 0 0 7px #fbf6ea,inset 0 0 0 8px rgba(184,134,47,.45)}
+.stele .sun{position:absolute;width:86px;height:86px;left:50%;top:-43px;translate:-50% 0;color:var(--gold);background:#fbf6ea;border-radius:50%;padding:6px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
+.stele .micro{color:var(--accent);margin-top:12px}
+.stele .display{font-size:clamp(2.1rem,1.1rem + 4.6vw,4.9rem);line-height:1.02;color:#14202f}
+.roman{font-family:var(--display);letter-spacing:.42em;color:var(--gold);font-size:.85rem;margin:.9em 0 0}
+.stele .hero-sub{margin:.5em auto 0;color:#2f3846}
+.stele-text{text-align:left;color:var(--text-2)}
+@media (min-width:860px){.stele-text{columns:2;column-gap:44px}.stele-text p{break-inside:avoid}}
+.stele-text p:first-child{font-size:1.18em;color:var(--text)}
+.oa-who{display:grid;gap:clamp(20px,4vw,48px);align-items:center;margin-top:clamp(50px,8vw,90px)}
+@media (min-width:900px){.oa-who{grid-template-columns:300px 1fr 220px}}
+.oa-who .medallion{max-width:300px}
+.oa-who .medallion img{border:6px solid #fbf6ea;box-shadow:0 0 0 1px rgba(184,134,47,.6)}
+.oa-who .medallion .rings{color:var(--gold)}
+.oa-who h2{font-family:var(--display);font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5em}
+.oa-who .micro{color:var(--accent)}
+.oa-portrait{max-width:240px;margin-inline:auto;padding:10px;background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.55),0 20px 40px -28px rgba(26,35,51,.6);rotate:2deg}
+@media (max-width:899px){.oa-portrait{display:none}}
+.w-old-armis .card{background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45),0 22px 44px -34px rgba(26,35,51,.55)}
+.w-old-armis .card .pic{clip-path:polygon(0 11%,50% 0,100% 11%,100% 100%,0 100%);margin:10px 10px 0}
+.w-old-armis .card .sub{color:var(--accent)}
+.w-old-armis .card h3{font-size:1.1rem}
+.w-old-armis .oa-person .pic{aspect-ratio:1}
+.w-old-armis .oa-person .pic img{object-position:50% 25%}
+.w-old-armis .atlas{box-shadow:inset 0 0 0 1px rgba(184,134,47,.5),0 30px 60px -40px rgba(26,35,51,.6);padding:10px;background:#fbf6ea}
+.w-old-armis .atlas img{border-radius:2px}
+.w-old-armis .atlas figcaption{left:10px;right:10px;bottom:10px}
+.band{background:#0f3e47 linear-gradient(180deg,rgba(0,0,0,.12),transparent 30%,transparent 70%,rgba(0,0,0,.18));color:#f3ead2;margin-top:clamp(60px,9vw,110px);--text:#f3ead2;--text-2:#d8d6c4;--dim:#a9c1bd;--gold:#d4a24c;--gold-hi:#f0c46a;--line:rgba(212,162,76,.45)}
+.band::before,.band::after{content:"";display:block;height:14px;background:__MEANDER__ repeat-x center;filter:brightness(1.6)}
+.band>.wrap{padding:1px 0 clamp(60px,8vw,96px)}
+.band .divider::after{filter:brightness(1.4)}
+.band .divider .orn{color:var(--gold-hi)}
+.weave-grid{display:grid;gap:clamp(24px,4vw,52px);align-items:start}
+@media (min-width:960px){.weave-grid{grid-template-columns:.95fr 1.05fr}}
+.weave-fig{padding:10px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(212,162,76,.5)}
+.weave-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.weave-items{display:grid;gap:18px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:26px}
+.weave-item h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:1rem;color:var(--gold-hi);margin-bottom:.4em}
+.weave-item p{color:var(--text-2);font-size:.97em}
+.gods-intro{display:grid;gap:clamp(20px,3vw,40px);align-items:center;margin-bottom:var(--gap)}
+@media (min-width:860px){.gods-intro{grid-template-columns:1fr 1.2fr}}
+.gods-intro figure{padding:10px;background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
+.gods-intro img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.three{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.god{position:relative;background:#fbf6ea;padding:22px 20px 20px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45)}
+.god h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem;margin-bottom:.35em}
+.god p{font-size:.95em;color:var(--text-2)}
+.god .micro{margin:.6em 0 0;color:var(--accent)}
+.god.great{text-align:center;padding:40px 24px 30px;background:#0f3e47;color:#f3ead2;clip-path:polygon(0 14%,50% 0,100% 14%,100% 100%,0 100%)}
+.god.great h3{font-size:1.6rem;color:#f0c46a}
+.god.great p{color:#d8d6c4}
+.god.great .micro{color:#a9c1bd;margin:12px 0 6px}
+.ten{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));margin-top:var(--gap)}
+.subhead{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(1.15rem,1rem + .5vw,1.4rem);text-align:center;margin:clamp(40px,6vw,64px) 0 18px}
+.rites{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.rite{border-top:2px solid var(--gold);padding-top:14px}
+.rite h3{font-family:var(--display);font-size:1rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.4em;color:var(--accent)}
+.rite p{font-size:.95em;color:var(--text-2)}
+.hooks{list-style:none;margin:0;padding:0;display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.hook{display:grid;grid-template-columns:118px 1fr;background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45);overflow:hidden}
+.hook .pic{position:relative}.hook .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hook .body{padding:16px 18px 18px}
+.hook-n{font-family:var(--display);color:var(--gold);font-size:.85rem;letter-spacing:.2em}
+.hook h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:1rem;margin:.2em 0 .4em}
+.hook p{font-size:.95em;color:var(--text-2)}
+.frieze{list-style:none;margin:0;padding:0;position:relative}
+.frieze::before{content:"";position:absolute;left:calc(clamp(96px,16vw,150px) + 14px);top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),rgba(184,134,47,.2))}
+.frieze li{display:grid;grid-template-columns:clamp(96px,16vw,150px) 1fr;gap:0 36px;padding:10px 0}
+.frieze .when{font-family:var(--display);text-align:right;color:var(--accent);font-size:.92rem;letter-spacing:.04em;padding-top:2px}
+.frieze h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.05em;font-size:1rem;margin-bottom:.25em;position:relative}
+.frieze h3::before{content:"";position:absolute;left:-27px;top:5px;width:9px;height:9px;rotate:45deg;background:var(--gold)}
+.frieze p{font-size:.96em;color:var(--text-2);max-width:66ch}
+.frieze li:last-child h3::before{background:var(--accent);box-shadow:0 0 0 4px rgba(30,110,116,.2)}
+.w-old-armis .closing{color:var(--accent)}
+.w-old-armis .foot{border-top:0;background:__MEANDER__ repeat-x top;padding-top:46px}
+.w-old-armis .btn,.w-old-armis .pill.solid{background:var(--accent);border-color:var(--accent)}
+
+/* ══════════════ THE SHATTERED CROWN: night sky, candle paper, burgundy ══════════════ */
+.w-shattered-crown{--display:"IM Fell English SC","Cinzel",Georgia,serif;--serif:"EB Garamond",Georgia,serif;--bg:#0a1120;--bg-2:#101b31;--panel:#122039;--text:#ece0c2;--text-2:#d4c9ad;--dim:#a9a58f;--gold:#bc8133;--gold-hi:#e0a85a;--line:rgba(188,129,51,.42);--link:#e0a85a;--paper:#dcc99d;--paper-ink:#2a1d14;--accent:#6e2531;--r:4px}
+body.w-shattered-crown{background-color:#0a1120;background-image:__STARS__,radial-gradient(1200px 700px at 10% -5%,rgba(24,41,74,.9),transparent 60%),radial-gradient(900px 600px at 100% 40%,rgba(110,37,49,.28),transparent 60%);background-size:420px 420px,auto,auto;background-attachment:fixed}
+.w-shattered-crown .display,.w-shattered-crown h2,.w-shattered-crown h3,.w-shattered-crown h4{font-weight:400}
+.sc-hero{position:relative;padding-top:clamp(18px,3vw,34px)}
+.shards{position:relative;aspect-ratio:16/8;min-height:340px;max-height:72svh;width:100%}
+.shard{position:absolute;inset:0;overflow:hidden;filter:drop-shadow(0 0 1px rgba(224,168,90,.75)) drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.shard img{width:100%;height:100%;object-fit:cover}
+.shard.s1{clip-path:polygon(0 0,47% 0,39% 52%,0 66%);translate:-8px -6px;rotate:-.5deg}
+.shard.s2{clip-path:polygon(47.6% 0,100% 0,100% 46%,61% 60%,39.6% 52.6%);translate:9px -9px;rotate:.45deg}
+.shard.s3{clip-path:polygon(0 67%,39.2% 53.4%,61.2% 60.8%,100% 46.8%,100% 100%,0 100%);translate:0 7px}
+@media (max-width:640px){.shards{aspect-ratio:4/5;min-height:0}.shard.s1{translate:-4px -3px}.shard.s2{translate:4px -5px}.shard.s3{translate:0 3px}}
+.sc-cap{position:relative;max-width:760px;margin:calc(-1*clamp(70px,12vw,150px)) auto 0;text-align:center;background:#dcc99d;background-image:__GRAIN__;color:#2a1d14;padding:clamp(28px,4vw,48px) clamp(20px,4vw,48px) clamp(24px,3vw,36px);box-shadow:inset 0 0 0 1px rgba(90,60,20,.35),inset 0 0 70px rgba(110,70,25,.5),0 30px 60px -30px #000}
+.sc-cap .crown{width:110px;height:64px;color:#6e2531;margin-bottom:6px}
+.sc-cap .micro{color:#6e2531}
+.sc-cap .display{color:#3b1219;font-size:clamp(2.5rem,1.3rem + 5vw,5.4rem)}
+.sc-cap .hero-sub{margin:.5em auto 0;color:#3a2a1c}
+.parchment{background:#dcc99d;background-image:__GRAIN__;color:#2a1d14;padding:clamp(24px,4vw,46px);box-shadow:inset 0 0 0 1px rgba(90,60,20,.35),inset 0 0 70px rgba(110,70,25,.45),0 24px 50px -30px #000;border-radius:3px}
+.parchment strong{color:#5a1a24}
+.dropcap>p:first-child::first-letter{float:left;font-family:"IM Fell English SC",serif;font-size:4.1em;line-height:.82;color:#6e2531;padding:.06em .1em 0 0}
+.sc-premise{display:grid;gap:clamp(24px,4vw,48px);align-items:center;margin-top:clamp(50px,8vw,90px)}
+@media (min-width:900px){.sc-premise{grid-template-columns:1.5fr 1fr}}
+.sc-premise .parchment{font-size:1.06em}
+.start{font-style:italic;font-size:1.15em;border-top:1px solid rgba(90,60,20,.35);padding-top:14px;margin-top:18px}
+.w-shattered-crown .medallion img{border:5px solid #dcc99d;box-shadow:0 0 0 1px rgba(224,168,90,.6),0 20px 50px -20px #000}
+.w-shattered-crown .divider{flex-direction:column;align-items:center;text-align:center;gap:6px}
+.w-shattered-crown .divider .orn{order:-1;width:96px;height:54px;color:var(--gold-hi)}
+.w-shattered-crown .divider .line{order:3;flex:none;width:min(320px,60%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin-top:8px}
+.w-shattered-crown .divider h2{font-size:clamp(1.9rem,1.3rem + 2.4vw,3.2rem)}
+.w-shattered-crown .card{background:transparent;border-radius:0;overflow:visible}
+.w-shattered-crown .card .pic{aspect-ratio:1/1;clip-path:polygon(0 0,100% 0,100% 84%,50% 100%,0 84%);filter:sepia(.18)}
+.w-shattered-crown .card .body{padding:16px 6px 0;text-align:center}
+.w-shattered-crown .card h3{font-size:1.45rem}
+.w-shattered-crown .card .sub{font-family:"IM Fell English",serif;font-style:italic;letter-spacing:0;text-transform:none;font-size:1rem;color:var(--gold-hi)}
+.w-shattered-crown .card p{text-align:left}
+.w-shattered-crown .realm,.w-shattered-crown .frontier{--min:250px;gap:clamp(26px,4vw,44px) var(--gap)}
+.legend{display:grid;gap:clamp(24px,4vw,48px);align-items:center}
+@media (min-width:900px){.legend{grid-template-columns:1fr 1.25fr}}
+.legend-fig{background:#f4efe4;padding:12px;rotate:-1.2deg;box-shadow:0 20px 40px -20px #000}
+.legend .parchment{font-size:1.08em}
+.annals-band{position:relative;isolation:isolate;margin-top:clamp(56px,9vw,110px);padding:1px 0 clamp(60px,8vw,100px)}
+.annals-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.annals-bg img{width:100%;height:100%;object-fit:cover;opacity:.22;filter:grayscale(.4) sepia(.3)}
+.annals-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a1120,rgba(10,17,32,.6) 25%,rgba(10,17,32,.7) 75%,#0a1120)}
+.annals{list-style:none;margin:0 auto;padding:0;max-width:980px;display:grid;gap:16px}
+@media (min-width:900px){.annals{grid-template-columns:1fr 1fr;gap:18px 40px}}
+.annals li{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.annals .num{font-family:"IM Fell English SC",serif;font-size:1.5rem;color:var(--gold-hi);text-align:center;line-height:1;padding-top:4px}
+.annals h3{font-size:1.4rem;margin-bottom:.25em;color:#f1e3c3}
+.annals p{color:var(--text-2);font-size:.98em}
+.annals strong{color:var(--text)}
+.faiths{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.faith{text-align:center;padding:26px 22px;border:1px solid var(--line);background:rgba(18,32,57,.6)}
+.faith .tree{width:46px;height:46px;color:var(--gold-hi);margin-bottom:10px}
+.faith h3{font-size:1.4rem;margin-bottom:.35em}
+.faith p{color:var(--text-2);font-size:.97em}
+.board{display:grid;gap:clamp(22px,3vw,34px);grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));padding:clamp(26px,4vw,44px);background:#2a1d14 linear-gradient(90deg,rgba(0,0,0,.22) 1px,transparent 1px) 0 0/90px 100%,linear-gradient(#3a2818,#2a1d14);border:8px solid #1c130c;box-shadow:inset 0 0 50px rgba(0,0,0,.6)}
+.notice{position:relative;background:#e8dcbf;background-image:__GRAIN__;color:#2a1d14;padding:26px 20px 20px;rotate:var(--rot,0deg);box-shadow:0 14px 24px -12px rgba(0,0,0,.7)}
+.js .notice.reveal.in{transform:none}
+.notice .pin{position:absolute;top:9px;left:50%;width:12px;height:12px;border-radius:50%;translate:-50% 0;background:radial-gradient(circle at 35% 35%,#c96b6b,#6e2531);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.notice .micro{color:#6e2531;text-align:center;margin-top:6px}
+.notice h3{font-size:1.45rem;text-align:center;margin-bottom:.2em}
+.notice .by{font-style:italic;text-align:center;font-size:.9em;opacity:.8;border-bottom:1px solid rgba(90,60,20,.3);padding-bottom:10px}
+.w-shattered-crown .closing{color:var(--gold-hi)}
+.w-shattered-crown .btn,.w-shattered-crown .pill.solid{background:var(--accent);border-color:var(--accent)}
+.w-shattered-crown .foot{border-top-color:rgba(188,129,51,.3)}
+"""
+
+
+def write_css():
+    css = (CSS.replace("__GRAIN__", GRAIN).replace("__MARBLE__", MARBLE)
+           .replace("__MEANDER__", MEANDER).replace("__STARS__", STARS))
+    (HERE / "site.css").write_text(css, encoding="utf-8")
+
+
+def main():
+    print("Resizing art...")
+    build_images()
+    write_css()
+    pages = {
+        "index.html": page_home(),
+        "old-armis.html": page_old_armis(),
+        "shattered-crown.html": page_shattered_crown(),
+        "brightvale.html": page_brightvale(),
+    }
+    for name, content in pages.items():
+        (ROOT / name).write_text(content, encoding="utf-8")
+        print(f"  wrote {name} ({len(content.encode()) // 1024} KB)")
+    print("Done.")
+
+
+if __name__ == "__main__":
+    main()
