@@ -10,7 +10,7 @@ Left over from reconciling this Cosmology with the older Codex notes (Nov 2026).
 
 ## Cosmology and the sky
 - Which lands of the canon map lie under the ring shadow?
-- How exactly do the rings and the second moon shape calendars and tides in each culture?
+- How exactly do the rings and the second moon shape calendars and tides in each culture? (Armisian answer: [[The Armisian Calendar]]; other cultures still open.)
 
 ## Peoples
 - When, where and why did each race evolve, and how attuned to aether is each?

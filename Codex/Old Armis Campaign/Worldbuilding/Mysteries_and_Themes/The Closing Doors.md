@@ -5,7 +5,7 @@ The **Iron Tide is closing the Otherworld** in the old country. As Dwarven cold 
 > **GM-only.** The **[[Elves]]** and their druids half-know this; no one with power believes them. Show it as a dread, never a lecture.
 
 ## What Iron Is Really Doing
-Cold iron is the Fae's bane — it breaks glamour and seals the thresholds between the world and the **[[_Elven Faith and the Fae|Faewilds]]**. It is not common iron but one of the several metals the **[[Dwarven Clans|Dwarves]]** introduced: an iron-like ore that **absorbs aether**, the bane of the Aelders (see Cosmology: [[Elves]]). This is folk-belief to the Elves and literal truth in the setting.
+Cold iron is the Fae's bane — it breaks glamour and seals the thresholds between the world and the **[[_Elven Faith and the Fae|Faewilds]]**. It is not common iron but one of the several metals the **[[Dwarven Clans|Dwarves]]** introduced: an iron forged from meteoric **starmetal** that **absorbs aether**, the bane of the Aelders (see Cosmology: [[Elves]]). This is folk-belief to the Elves and literal truth in the setting.
 
 **Global tide, local wound.** Globally the aether is *rising* in this age, and doors to Nywannwn are multiplying elsewhere in the world; the Archfae visit more than they have in ages. Cold iron cuts against that tide *locally*: it drinks the aether around it, and nearby thresholds go dead. The druids of Eldion watch their own doors close while the wider world opens, which is the cruelty of it.
 

@@ -4,6 +4,8 @@ The faith of **[[Ziramat]]** — **Akkadian-Persian** in form, **draconic** at i
 
 > **Flavour:** ziggurat-temples and cliff-shrines, a present and terrible goddess, ancestor-and-dragon veneration, the female line as sacred.
 
+> **The holy number is 5:** the five dragons of Tiamat's brood, five-sided temples, five-pointed stars and a five-day week. See [[Calendars of the Known World]].
+
 > **GM truth (see Cosmology: [[The Gods]]).** **Tiamat** is an **arrived god**, and her five dragons are **here-born Divine Offspring**. She **shaped the Ziramatian Dragonkin** (and the other draconic peoples) with her gift of draconic aether. She is also one of the **Dissenters**.
 
 ## The Creation Myth *(Ziramati belief; Tiamat is a real ancient god but did not create the world, see [[Tiamat]])*

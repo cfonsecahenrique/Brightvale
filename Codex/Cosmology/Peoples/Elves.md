@@ -14,7 +14,8 @@
 - Before the Dimming, a highly advanced **Elven-led civilisation** flourished in **Annwn**. Complex human civilisation came only later.
 
 ## Cold iron
-- **Cold iron** is a special iron-like ore with the property of **absorbing aether**, one of the several metals introduced by the **Dwarves**.
+- Cold iron is made from **starmetal**, meteoric metal from the gods' star. The Elves, the only intelligent people who arose before the gods' meddling, are baned by this alien metal, which is the root of the old antagonism between Elves and Dwarves. See [[Iron and Bronze#Starmetal]].
+- **Cold iron** is a special iron forged from meteoric **starmetal** with the property of **absorbing aether**, one of the several metals introduced by the **Dwarves**.
 - Where it spreads, it drains the aether that keeps thresholds open. See [[The Faewild]].
 - It is the bane of the **High Elves** (the Aelders, now the Archfae). **Lesser Elves** are far less susceptible.
 - Cold-iron blades were especially effective against the Aelders, and were wielded by the alliance of non-fae peoples in the wars against the Fae. See [[The Aelder Elves and the Archfae]].

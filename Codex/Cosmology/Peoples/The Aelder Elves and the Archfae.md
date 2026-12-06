@@ -9,7 +9,7 @@
 - Aether is finite at any moment, so building it **worsened the Dimming** for everyone else.
 - The most radical groups of the time rebelled, leading to **wars between the High Elves and all other peoples**.
 - That war is why the Fae distrust most outsiders.
-- The alliance of non-fae peoples fought with **cold iron**, an iron-like ore that absorbs aether: the bane of the Aelders, far less harmful to Lesser Elves. See [[Elves]].
+- The alliance of non-fae peoples fought with **cold iron**, an iron forged from meteoric **starmetal** that absorbs aether: the bane of the Aelders, far less harmful to Lesser Elves. See [[Elves]].
 - *(proposed)* A war of survival on both sides: the Aelders would die without the Faewild; everyone else needed the aether it consumed.
 - *(proposed)* The gods, still in their age of watching, did not intervene.
 

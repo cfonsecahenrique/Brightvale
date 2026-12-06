@@ -57,7 +57,7 @@ The thresholds open widest on the festival nights — and a venturer who shelter
 
 ## Cold Iron — the Bane, and the Slow Closing
 
-The one sure defence, and the seed of catastrophe: **cold iron breaks glamour, repels the Fae, and seals the thresholds.** Cold iron is not common iron but one of the several metals the **Dwarves** brought with them: an iron-like ore that **absorbs aether**. A nail of it over the door, a blade of it in the hand, and the Fae cannot come — which is why the Elves who live alongside the Otherworld have always kept iron out, working bronze and gold and stone instead.
+The one sure defence, and the seed of catastrophe: **cold iron breaks glamour, repels the Fae, and seals the thresholds.** Cold iron is not common iron but one of the several metals the **Dwarves** brought with them: an iron forged from meteoric **starmetal** that **absorbs aether**. A nail of it over the door, a blade of it in the hand, and the Fae cannot come — which is why the Elves who live alongside the Otherworld have always kept iron out, working bronze and gold and stone instead.
 
 Which makes the Empire's **Iron Tide** a quiet apocalypse. Across the wider world the aether is **rising** in this age, and the doors to Nywannwn are multiplying. But wherever Dwarven cold iron spreads (every blade forged, every nail in every new building) it drinks the aether around it, and the thresholds nearby go dead. **The Faewilds are receding wherever cold iron advances**, the old country's thresholds closing one by one even as doors open elsewhere, and the Empire is severing the world from the Otherworld without the faintest idea it is doing so. The druids of Eldion know. They cannot stop it, and no one with power will believe them. See [[The Closing Doors]].
 

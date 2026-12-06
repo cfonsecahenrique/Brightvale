@@ -17,6 +17,8 @@ The lifeblood of An'Hiseret is the great river **[[The Seretis|Seretis]]** — t
 ## Towns
 [[Saidz]] · [[Xol]] · [[Atnas]] · [[Atir]] — southern-coast settlements of the old empire, now under occupation. *(Stubs — define their roles.)*
 
+**The delta.** The [[The Seretis|Seretis]] reaches the sea in **six branches**, each with a city. The capital, the city of **An'Hiseret** itself, stands on the central branch; Saidz, Xol, Atnas and Atir hold four of the others, and the sixth branch-town is not yet named. Six is the Seretian holy number (see [[Calendars of the Known World]]).
+
 ## Religion
 The **[[_An'Hiseretian Pantheon|An'Hiseretian Pantheon]]** — an ancient-Egyptian faith of the river, the sun, and the deathless, bound up with the necromantic Weave and the cult of the [[The Seretis|Seretis]].
 

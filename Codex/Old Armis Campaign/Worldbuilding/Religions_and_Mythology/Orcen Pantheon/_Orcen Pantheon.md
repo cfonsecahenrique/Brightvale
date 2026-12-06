@@ -23,6 +23,12 @@ The faith of the **Orcenfolk** of the **[[The Eastern Steppes|Eastern Steppes]]*
 ## The Forgotten
 - The Orcenfolk remember only four powers by name. The kams hint at older, nameless "sky-kin" whose cults died when the clans scattered: the gods were a **civilization**, and the steppe remembers a small part.
 
+## The Eight Holy Monks
+- Eight is the holy number of the steppe, for the legend of the **Eight Holy Monks**, who reached enlightenment and godhood. Their names are long forgotten, so they are remembered by their **philosophies**.
+- The Orcenfolk honour them as **teachers rather than gods**, yet the Monks hold a religious place beside the Endless Sky.
+- The steppe year is a circle of **eight migration months**, travelling and dwelling in each season: south to the temperate coasts in winter, west to the Grassmother's grasslands in spring, north to Tenghar's alpine valleys in summer, and east in autumn to the place all Orcenfolk believe they came from, for the **Grey Wolf Month**, named for Kharzul. See [[Calendars of the Known World]].
+- *(GM truth: the Eight were **Divine Offspring**, among the forgotten sky-kin.)*
+
 ## Hooks (GM)
 - **Kuro and the soul-cycle.** Kuro's rites (sky burial, the sacrificed horse, the long ride) are another mortal rite that **helps release souls correctly**. See Cosmology: [[The Soul Cycle]]. *(proposed)*
 - **The Blood Empire.** Far to the east of the Grass-Sea lies a living primordial dragon (see [[Tiamat]]). What do the kams know of it?

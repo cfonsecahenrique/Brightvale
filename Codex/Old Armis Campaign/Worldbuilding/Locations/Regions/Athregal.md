@@ -21,6 +21,8 @@ one. A Dwarven-forged steel weapon is a genuine treasure in Armisian hands, and
 the long imperial campaign to learn what the Dwarves know by trade, theft, or the
 defection of a single smith is one of the quiet engines of the age.
 
+**Starmetal and nightsteel.** Athregal's greatest treasure is **starmetal**, the meteoric metal that rained on the continent in the distant past. It is the root of **cold iron** and an ingredient of **nightsteel**, the dark, star-flecked steel that is awakened under the winter auroras into a blade that cuts steel. See [[Iron and Bronze#Starmetal]].
+
 ## Hall, Feud, and Honour
 Dwarven life turns on the **hall** and the **feud**. A clan-hall is law-court,
 feast-hall, and treasury at once, ruled by a clan-chief whose authority rests on
@@ -51,7 +53,7 @@ likely to misjudge them there.
 Athregal is one of three powers — with **[[The Armisian Empire]]** and **[[Ziramat]]** — colonising **[[Adamantis]]** in the western ocean, each from its own base-town. The Dwarves approach the Isle from the north.
 
 ## Religion
-The **[[_Athregali Pantheon|Athregali Pantheon]]** — a Norse faith of forge, frost, war, and fate, whose gods are themselves bound up in the war against the [[Glacier Giants|giants]].
+The **[[_Athregali Pantheon|Athregali Pantheon]]** — a Norse faith of forge, frost, war, and fate, whose gods are themselves bound up in the war against the [[Glacier Giants|giants]]. One of them, **Kothar**, taught the clans **nightsteel** and then sailed south-east, where the Armisians took him in as their god of fine craft.
 
 ## The Hidden Forge (GM — looking forward)
 Athregal has been quietly carving its own residuum from **[[Adamantis]]** since before the Empire even noticed it doing so. When the Armisian elites turn the **[[The Amun-Orb|Amun-Orb]]** toward deathless rule during the **[[Timeline (Armis)|Dark Reign]]**, Athregal reads the warning correctly: a stretched, immortal-led empire conquering its way outward will reach the glaciers eventually. Rather than arm its own clans and risk open war it cannot yet win, Athregal forges residuum-weapons in secret and gives them to the one people already inside the Empire's reach with a grudge to spend them on — the conquered **[[Aldari]]**. It is Athregali iron and Athregali residuum-craft, as much as Aldari fury, that lets the plateau retake itself and march on **[[Armis]]**.

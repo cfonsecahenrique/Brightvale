@@ -69,9 +69,9 @@ Where they went:
 
 - **Anaru** is the father of **Setharis**, **Aster (the Dawnfather)** and, as Tenghar, **Aoi**.
 - **Eanna** is the mother of **Aelun**, **Elennē** and **Aster**, and Erde is the later synthesis of Elda and Terra.
-- **Thalassos**, a Dissenter, is the father of **Kalvris** and **Aetheon**.
+- **Thalassos**, a Dissenter, is the father of **Kerdous** and **Aetheon**.
 - **Elaia** is the mother of **Alexios**; **Elennē** of the demigod **Llira**. The dead dragon in Adamantis is **Irishtae-mardu**, one of Tiamat's five.
-- **Tjaldi Silverbeard** and **Ragna** are the parents of **Halla**, **Skallagrim** and **Rundal**; **Hrimvald** of **Vlaki**; **Skallagrim** of the hero **Aurrag, the Shieldbearer**.
+- **Tjaldi Silverbeard** and **Ragna** are the parents of **Halla**, **Skallagrim**, **Rundal** and **Kothar** (the Dwarves' god of craftsmanship, who later became the Armisians' god of fine craft); **Kothar** of the demigods **Daedrion** and **Pyrrhai**; **Hrimvald** of **Vlaki**; **Skallagrim** of the hero **Aurrag, the Shieldbearer**.
 - **Amun** and **Sume** are the parents of **Amun-Atir**, **Amun-Seret** and **Amun-Saidz**; **Daeghom** is the father of **Waldar**.
 
 ## The Armisian Pantheon

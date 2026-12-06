@@ -26,7 +26,7 @@ All of these are possible in reality. Henrique wants all of them in the cosmolog
 - Its debris formed the rings. See [[The Rings and Moons]].
 
 ## The Wanderer
-- **The Wanderer** is what mortals call the star of the Arrival. Its orbit takes **about 12,000 years**: after each close pass it recedes, **dims** for about 6,000 years, reaches its farthest point, then **returns, growing brighter** for another 6,000.
+- **The Wanderer** is what mortals call the star of the Arrival. The Elves, who track it across the ages, call it **Rianaí** (Irish: "wayfarer, tracker"); see [[Calendars of the Known World]]. Its orbit takes **about 12,000 years**: after each close pass it recedes, **dims** for about 6,000 years, reaches its farthest point, then **returns, growing brighter** for another 6,000.
 - It crosses the night sky slowly, always in one direction. Observers who track it over generations see it move and fade, then, after the turn, move and brighten.
 - **Mortal knowledge:** civilizations such as the Armisians keep **charts of its position** across millennia, passed down in temples, observatories and later academies. They treat it as an **omen** (its brightness and position are read in portents, coronations and wars) and as the key to **aether study**, because aether visibly rises and falls with it. No mortal knows that it is the gods' star. *(Worldbuilder secret: see [[The Soul Cycle]].)*
 - **The turn:** the Wanderer was farthest and faintest around **6000 YAC**. The **Founding** (6050 YAC) falls just after, and Armisian tradition dates **the Coming of the Wanderer** to it: the first years in which it was seen to brighten.

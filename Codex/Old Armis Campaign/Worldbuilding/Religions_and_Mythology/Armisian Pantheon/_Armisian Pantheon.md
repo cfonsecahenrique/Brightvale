@@ -7,18 +7,18 @@ The gods of **[[The Armisian Empire]]** — a **Bronze Age Mediterranean** faith
 ---
 
 ## The Three
-> **GM truth.** The Three are **arrived gods**, who left with the Departure (Eanna only pretended to; see [[_The Goddess — GM Truth]]). The Ten are **here-born gods** (Divine Offspring), not demigods; the Armisians remember only ten, but there were many more, now forgotten. **Anaru** is also the Orcs' **Tenghar**, the Endless Sky, who shaped the Orcs. **Thalassos** is one of the **Dissenters** (the Deep Court). Parentage *(proposed)*: Anaru fathered Setharis and the Orcs' Aoi; Thalassos fathered Kalvris and Aetheon; Eanna bore Aelun and Elennē; and **Aster, the Dawnfather** (see Brightvale) is a child of both Anaru and Eanna. See Cosmology: [[The Gods]].
+> **GM truth.** The Three are **arrived gods**, who left with the Departure (Eanna only pretended to; see [[_The Goddess — GM Truth]]). The Ten are **here-born gods** (Divine Offspring), not demigods; the Armisians remember only ten, but there were many more, now forgotten. **Anaru** is also the Orcs' **Tenghar**, the Endless Sky, who shaped the Orcs. **Thalassos** is one of the **Dissenters** (the Deep Court). Parentage *(proposed)*: Anaru fathered Setharis and the Orcs' Aoi; Thalassos fathered Kerdous and Aetheon; Eanna bore Aelun and Elennē; and **Aster, the Dawnfather** (see Brightvale) is a child of both Anaru and Eanna. **Kothar** is the odd one out: a son of the Dwarves' arrived gods **Tjaldi Silverbeard** and **Ragna**, who came to the Armisians from the north (see below). See Cosmology: [[The Gods]].
 
 
 The cosmos, in Armisian theology, was divided at the beginning between three siblings — sky, sea, and the dark beneath the earth. Every other god serves, attends, or answers to one of these three domains. The Three are not merely the strongest gods; they are the shape of the world itself.
 
 | God | Domain | Patron city |
 |---|---|---|
-| **[[Anaru]]** | Sky, thunder, kings, oaths | [[Armis-Caen\|Armis]] |
-| **[[Thalassos]]** | Sea, storms, sailors, voyaging | [[Pattis]] |
+| **[[Anaru]]** | Open sky, mandate, oaths, measure | [[Armis-Caen\|Armis]] |
+| **[[Thalassos]]** | The deep, currents, fortune, sailors' vows | [[Pattis]] |
 | **[[Eanna]]** | Death, the dead, soul-judgment, oaths sworn on death | [[Armis-Caen\|Caen]] |
 
-Fittingly, the twin capital holds two of the Three between its two halves — Anaru enthroned in old Armis, Eanna in old Caen — while Pattis, alone among the free cities, hosts the third. No other city has ever seriously contested that these three sit above the rest, though which of the Three sits *highest* is an argument that has started more than one civic riot.
+Fittingly, the twin capital holds two of the Three between its two halves — Anaru enthroned in a roofless circular sky-court in old Armis, where his statue wears a smooth mirror-polished bronze mask reflecting the sky above, and Eanna veiled in her twilight cypress cloister in old Caen — while Pattis, alone among the free cities, hosts the third in its vast submerged undersea cathedral, where Thalassos is carved in dark sea-green serpentine and verdigris bronze amid anchors, astrolabes, and stacked sailors' vows. No other city has ever seriously contested that these three sit above the rest, though which of the Three sits *highest* is an argument that has started more than one civic riot.
 
 ---
 
@@ -29,17 +29,17 @@ The lesser gods — no less real, no less demanding of their due, but each subor
 | God | Domains | Patron city |
 |---|---|---|
 | **[[Aetheon]]** | War, common soldiers, blood, battle's aftermath | [[Orierba]] |
-| **[[Hevrek]]** | Forge, craft, fire, [[Aetherweave Mastery\|Aetherweaving]] | [[Venagillium]] |
+| **[[Kothar]]** | Fine craft, jewellery, artisans, the forge, [[Aetherweave Mastery\|Aetherweaving]] | [[Venagillium]] *(imposed; his own island is [[Kotharion]])* |
 | **[[Elennē]]** | Desire, love, beauty, the sea's abundance | [[Lyx]] |
-| **[[Kalvris]]** | Trade, luck, travel, thieves, messages, deception | [[Triverium]] |
+| **[[Kerdous]]** | Trade, luck, travel, thieves, messages, deception | [[Triverium]] |
 | **[[Setharis]]** | Wisdom, strategy, ideas, writing, scribes | [[Himilkos]] |
 | **[[Thespis]]** | Stories, theatre, myth, memory, the performed lie | [[Thespis]] |
 | **[[Kythera]]** | Childbirth, mothers, children, vengeance | [[Lissipos]] |
 | **[[Aelun]]** | Moon, night, tides, dreams, madness | [[Aelunos]] |
 | **[[Terra]]** | Harvest, earth, seasons, grief, endurance; the Aether as a natural energy | [[Ezaro]] |
-| **[[Rethis]]** | Scavengers, ravens, battlefield aftermath, spies, secrets | *None — see below* |
+| **[[Korax]]** | Scavengers, ravens, battlefield aftermath, spies, secrets | *None — see below* |
 
-**Rethis is the exception that proves the rule.** No city claims him, and he claims no city — fitting for a god of margins, battlefields, and ruins. He has a wayside shrine in every settlement of consequence and a temple in none. Some priests of the other Ten consider this beneath a god's dignity. Rethis's own cultists consider it the point.
+**Korax is the exception that proves the rule.** No city claims him, and he claims no city — fitting for a god of margins, battlefields, and ruins. He has a wayside shrine in every settlement of consequence and a temple in none. Some priests of the other Ten consider this beneath a god's dignity. Korax's own cultists consider it the point.
 
 ---
 
@@ -77,6 +77,7 @@ No Armisian crew sails without propitiation, and a captain who skimps is a capta
 - **Harbor-temples** stand over every great port, their fires visible from the sea — a returning sailor sees the temple before the dock. The undersea Temple of [[Thalassos]] in [[Pattis]] is the grandest single structure the faith has ever raised; [[Armis-Caen]] holds the only two other temples that can claim comparable weight, one for each half of the old twin city.
 - **The priesthood** is a civic office as much as a sacred one: priests keep the calendars, take the omens, hold temple treasuries (and so act as banks and lenders), and bless the state's ventures. A haruspex's word can move a fleet.
 - **Festivals** mark the turning of the sailing season: the **Opening of the Sea** in spring, when the first fleets are blessed out of harbor amid feasting and sacrifice, and the **Closing** in autumn, when the year's dead-at-sea are mourned and the winter's vows are made. The Opening is the great holiday of the Armisian year.
+- **The sacred week.** Twelve is the Armisians' holy number, taught to them by [[Eanna]]. The **12-day week** follows the moon **Delphi**, and each day belongs to a god: every one of the Three and the Ten except [[Thespis]]. The weekend is Anaru's day and Eanna's day; Thalassos's day, which opens the week, is a half-holiday for setting sail with the tide. See [[The Armisian Calendar]].
 
 ---
 
@@ -84,7 +85,7 @@ No Armisian crew sails without propitiation, and a captain who skimps is a capta
 
 The youngest of the Ten — and the newest god the Empire has ever raised to full cult status. The other twelve are ancient; Thespis's temple at **[[Thespis]]** is perhaps two centuries old, a product of the Empire's golden age rather than its founding. He is the god of **stories**: theatre, myth, the performed lie, the tale that is false in its facts and true in its meaning.
 
-Armisians consider theatre a sacred act — the players wear the masks of gods and heroes, speak their words, suffer their fates. To perform is to do something holy. To tell a story badly is a minor blasphemy. Every city keeps a working theatre regardless of its patron — Armis-Caen's is famous for its acoustics — but only Thespia holds his temple.
+Armisians consider theatre a sacred act — the players wear the masks of gods and heroes, speak their words, suffer their fates. To perform is to do something holy. To tell a story badly is a minor blasphemy. Every city keeps a working theatre regardless of its patron — Armis-Caen's is famous for its acoustics — but only Thespia holds his temple. He is also the only god without a day in the sacred week, which is older than he is; he has the **Feast of Masks** instead (see [[The Armisian Calendar]]).
 
 Thespis himself is depicted always in **two masks** — comedy and tragedy, one face laughing, one weeping, worn simultaneously so that no expression is complete without the other. His priests are indistinguishable from his players; both are called *thespians*, and the distinction between ritual and performance is considered beside the point.
 
@@ -96,9 +97,23 @@ He is also, quietly, the god of **necessary untruths** — the story told to com
 
 ## Terra
 
-Most Armisians know **[[Terra]]** as a farmer's goddess: harvest, earth, the turning seasons, grief, and the endurance that carries a household through a bad year. In **[[Ezaro]]**, her one temple-city, she is also something larger: the **Aether itself as a natural energy**, the living current that runs through earth and season and that every Aetherweaver draws on. Where [[Hevrek]] is the *craft* of Aetherweaving — the commanding, shaping and forging of the Weave — Terra is the *current*. Ezaro's Aetherweavers are her celebrants, and her temple there is half sanctuary, half Weave-works.
+Most Armisians know **[[Terra]]** as a farmer's goddess: harvest, earth, the turning seasons, grief, and the endurance that carries a household through a bad year. In **[[Ezaro]]**, her one temple-city, she is also something larger: the **Aether itself as a natural energy**, the living current that runs through earth and season and that every Aetherweaver draws on. Where [[Kothar]] is the *craft* of Aetherweaving — the commanding, shaping and forging of the Weave — Terra is the *current*. Ezaro's Aetherweavers are her celebrants, and her temple there is half sanctuary, half Weave-works.
 
 ---
+
+## Kothar — the God Who Came from the North
+
+**Kothar** is the one god of the Ten the Armisians know came from **outside**. The legend says he sailed in from the north-west, a stranger-god out of an unknown sea, and settled on **[[Kotharion]]**, the island in the western reaches of the Empire that now bears his name. There he taught the Armisians **fine craftsmanship**: jewellery, inlay, filigree, the precise and patient arts. His disciples kept a school of the finer crafts on the island, and they still do.
+
+He is a god of the *making*, not the *weapon*. His cult has no war-forge, and it looks down a little on smiths who only make blades.
+
+**Venagillium.** The Armisian Senate named Kothar the patron of **[[Venagillium]]**, the Elven city famed for its craftsmanship, and raised his temple there. To the Senate it was obvious: a city of craftsmen should have the god of craft. To the city's Elves it was an insult. They had never seen this god, and their own craft is a different art entirely, nothing to do with his. The cult is one more instrument of imperial unification, kept up by Armisian appointees and scorned by the people it was meant to bind.
+
+> **GM truth (see [[_Athregali Pantheon]] and [[Iron and Bronze#Nightsteel]]).** Kothar is a **Divine Offspring** of the Dwarves' arrived gods **Tjaldi Silverbeard** and **Ragna**: first an **Athregalian god**. He gave the Dwarves the secret of **nightsteel** to help them hold off **Hrimvald**'s giants. Then, for reasons the Dwarves never learned, he left them and sailed **south-east** to the Armisian coast. He brought with him a band of **fire giants**, who worked his forge on Kotharion. He never taught the Armisians nightsteel: they had no need of it, and no auroras to awaken it this far south. He also wanted to give himself and his disciples to the finer crafts, and to leave war-smithing behind him in the horrors of the Dwarf-Giant war.
+>
+> When Armisians and Dwarves finally met, at **First Contact** on [[The Titan's Sword]] (~4755–4855 AF), their smiths compared their gods and found **one god in common**: the Dwarves learned where their craftsman had gone, and the Armisians where theirs had come from.
+>
+> His demigod sons are **Daedrion the Maker** and **Pyrrhai the One-Eyed**, who rebelled against his father's turn from war (see [[The Pyrrhai]]).
 
 ## Eanna — A Deeper Note *(GM)*
 
@@ -114,7 +129,7 @@ The Armisians needed judgment. They needed the dead to be managed. So they made 
 
 [[Aetherweave Mastery|Aetherweave]] mastery is two and a half centuries old; the gods are older. The theological tension this creates is real and unresolved:
 
-- **The pious view:** the command of Water and Air is a *gift* of [[Anaru]] and [[Hevrek]], and the Aetherwrights are their blessed servants — which is why the great workings are still consecrated and the Aether-Helm of Pattis is half a temple.
+- **The pious view:** the command of Water and Air is a *gift* of [[Anaru]] and [[Kothar]], and the Aetherwrights are their blessed servants — which is why the great workings are still consecrated and the Aether-Helm of Pattis is half a temple.
 - **The uneasy view:** to command the wind and the deep is to do the gods' own work with mortal hands — a theft, or a hubris, that the gods will one day answer. Older priests mutter that a people who no longer *needs* to pray for wind has forgotten how to fear. They are, though no one knows it, correct to worry.
 
 ---

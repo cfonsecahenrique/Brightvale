@@ -4,6 +4,8 @@ The faith of the **[[Aldari]]** — a **Continental Germanic** tradition of eart
 
 > **Flavour:** matrilineal sacred authority, sacred groves not temples, the dead in the earth rather than judged in an underworld, seasonal rites that blur into the Elven tradition at their edges.
 
+> **The Aldari count by 10**, as the Elves and the Halflings do. See [[Calendars of the Known World]].
+
 > **Cultural inspiration (GM):** Continental Germanic paganism — Tacitus's *Germania*, the Matronae cults of the Rhine, sacred grove traditions. Distinct from the Norse flavour of [[_Athregali Pantheon|Athregal's faith]].
 
 ---
@@ -104,7 +106,7 @@ Over the six centuries of the Cold Centuries, the eleven remaining gods of the [
 
 Three schools of interpretation emerge, and all three coexist:
 
-- **The Servant school** — the other gods are real, but they serve Erde as Waldar and Doinnean serve Elda. [[Thalassos]] is Erde's voice on the water; [[Aetheon]] is her arm in battle; [[Kalvris]] her foot in the marketplace. Their temples stand and their names are spoken, but every rite ends with acknowledgment of the one from whom all flows.
+- **The Servant school** — the other gods are real, but they serve Erde as Waldar and Doinnean serve Elda. [[Thalassos]] is Erde's voice on the water; [[Aetheon]] is her arm in battle; [[Kerdous]] her foot in the marketplace. Their temples stand and their names are spoken, but every rite ends with acknowledgment of the one from whom all flows.
 - **The Envoy school** — the gods are divine messengers sent by Erde into the world to tend her domains. They are her hands, not independent powers. Popular among former Armisian civic priests: it preserves the structure of temple life while repositioning authority upward.
 - **The Facets school** — the gods are expressions of Erde's singular divine nature, not separate beings but the goddess seen through different lenses. The most theologically radical reading, trending toward outright monotheism; most common in the Aldari heartland, least welcome among former Armisian elites who liked their patron gods distinct and personal.
 

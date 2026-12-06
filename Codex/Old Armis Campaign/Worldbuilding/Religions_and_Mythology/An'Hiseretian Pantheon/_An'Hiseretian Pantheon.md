@@ -4,6 +4,8 @@ The gods of **[[An'Hiseret]]** — an **ancient-Egyptian** faith of the river, t
 
 > **Flavour:** animal-headed gods, mortuary cults, divine kingship, the weighing of souls — and a uniquely literal traffic between the living and the dead.
 
+> **The holy number is 6:** the six branches of the Seretis delta, each with its city, and a six-day week, half the Armisian one, in months of 6 × 6 days. See [[Calendars of the Known World]].
+
 > **GM truth (see Cosmology: [[The Gods]]).** The Seretian gods (the pantheon of the river **Seretis**) descend from **Amun**, an **arrived god**, and **Sume**, an **arrived goddess**. Their children are **Divine Offspring** (*Amun-Atir, Amun-Seret, Amun-Saidz* and others unknown), are the gods the river-kingdoms worship. Working domains below are *(proposed)*.
 
 ## The Main Gods

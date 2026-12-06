@@ -23,7 +23,7 @@
 | *4600 →* | Golden Age | **The Western Voyages** | Planar-powered fleets sail from [[Pattis]] across the [[The Azurian Ocean]], returning with new-world riches. |
 | *post-4600* | Golden Age | **The Fall of [[An'Hiseret]]** | Armed with the Awakening, the Empire subdues the ancient necromantic empire of the southern [[The Central Sea]]. |
 | *post-4600* | Golden Age | **The Continental Dominion** | Imperial rule reaches to the northern [[Wallia]] and [[Alder]] shields, eastern grassland outposts, the puppet capital of [[An'Hiseret]], and colonies across the [[The Titan's Sword]]. The deep south remains beyond dependable control. |
-| *~4755–4855* | Golden Age | **First Contact** | At **[[Zergas-by-Azure]]** on the [[The Titan's Sword]], Armisian and [[Dwarven Clans|Dwarves of Athregal]] colonists clash; early wars give way to uneasy trade. |
+| *~4755–4855* | Golden Age | **First Contact** | At **[[Zergas-by-Azure]]** on the [[The Titan's Sword]], Armisian and [[Dwarven Clans|Dwarves of Athregal]] colonists clash; early wars give way to uneasy trade. The two peoples discover they share one god, **[[Kothar]]**. |
 | *recent* | Golden Age | **The Crimson Coast** | Armisian voyages make first contact with the desert empire of **[[Ziramat]]**, south of the [[The Azurian Ocean]]. |
 | *recent* | Golden Age | **The Scramble for the Isle** | Armis, [[Athregal]], and [[Ziramat]] all plant footholds on **[[Adamantis]]** and begin the race for its **Aether-heavy residuum**. |
 | *Golden Age (TBD)* | Golden Age | **Eanna's Withdrawal** | Ashamed of the Empire's conquests, Eanna removes herself completely from the humanoid world; her name is almost forgotten and her Divine Offspring go into hiding to await the next pass of the star. *(GM only.)* |

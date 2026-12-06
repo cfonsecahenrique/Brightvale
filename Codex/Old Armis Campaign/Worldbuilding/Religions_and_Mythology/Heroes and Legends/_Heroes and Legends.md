@@ -12,7 +12,7 @@ They are not exaggerated enough.
 
 - **On the stage.** [[Thespis]] performs the great cycles every year at the Festival of Twin Faces. *The Bull-King* is the most-staged tragedy in the Empire; *The Smiling Thief* is the most-staged comedy. The masks in the Mask-Vaults are the faces most Armisians picture when they think of a hero, which is why most of those faces are wrong.
 - **In oaths.** Soldiers swear *"by Alkaon's spear"*, merchants *"by the empty peg"*, sailors *"by Nerissa's horn"*. Nobody swears by the Gorgon.
-- **In every city's own version.** Each patron city tells the tale of its own god's child as the central story and pushes the others into the margins. [[Venagillium]] says Daedrion was the greatest hero who ever lived. [[Triverium]] says it was Ereskes, and that Daedrion owed him money.
+- **In every city's own version.** Each patron city tells the tale of its own god's child as the central story and pushes the others into the margins. [[Kotharion]] says Daedrion was the greatest hero who ever lived. [[Triverium]] says it was Ereskes, and that Daedrion owed him money.
 - **With educated contempt.** The Concord's scholars and the Aetherwrights of [[Pattis]] regard the monster-tales as provincial superstition, or at best as ordinary beasts grown large in the telling. This is why no imperial fleet has ever been sent against any of them. A civilisation that commands wind and sea does not trouble itself with a bull in a cellar. *(GM: this is hubris in miniature. Let it be wrong.)*
 
 ---
@@ -47,7 +47,7 @@ He did not lay down his arms with the other demi-gods. He was already dead, and 
 
 ### IV. The Smiling Thief and the Blinded One
 
-**Ereskes**, son of [[Kalvris]], was a liar, a thief, a charmer of widows, and the most beloved rogue in Armisian myth. In the oldest days, the story goes, only the gods and their servants had **the forge-fire**, the fire hot enough to work bronze. It burned in the volcanic isles of the **[[The Pyrrhai|Pyrrhai]]**, where the **[[The Cyclopes of the Pyrrhai|Cyclopes]]** worked it for [[Hevrek]].
+**Ereskes**, son of [[Kerdous]], was a liar, a thief, a charmer of widows, and the most beloved rogue in Armisian myth. In the oldest days, the story goes, only the gods and their servants had **the forge-fire**, the fire hot enough to work bronze. It burned in the volcanic isles of the **[[The Pyrrhai|Pyrrhai]]**, where the **[[The Cyclopes of the Pyrrhai|Cyclopes]]** worked it for **Pyrrhai the One-Eyed**, the rebel son of [[Kothar]], who had built his forge there to make the weapons his father refused to make.
 
 Ereskes went there with a herd of stolen sheep and a jar of wine. He made friends with **Ourkon**, eldest of the Cyclopes, got him drunk, and when the giant slept he carried off a live ember in a hollow fennel-stalk. Ourkon woke as the thief was escaping. Ereskes put out his single eye with a burning stake, and he went laughing all the way to the boat.
 
@@ -81,7 +81,7 @@ She stands in the Garden still, one hand raised, her face turned toward the Gorg
 
 ### VIII. Daedrion the Maker
 
-**Daedrion**, son of [[Hevrek]], learned his craft at the anvils of the Cyclopes before Ereskes's theft soured the islands against mortals. He built the maze of the Horned Court, the **Bronze Watchmen** that guarded the coasts, and the wings he wore when he fled the Pyrrhai after the theft, because the Cyclopes blamed the god's own son. One wing broke in the crossing. He hung the other at Hoplonesos.
+**Daedrion**, son of [[Kothar]], learned his craft at the anvils of the Cyclopes before Ereskes's theft soured the islands against mortals. He built the maze of the Horned Court, the **Bronze Watchmen** that guarded the coasts, and the wings he wore when he fled the Pyrrhai after the theft, because the Cyclopes blamed Pyrrhai's own brother. One wing broke in the crossing. He hung the other at Hoplonesos.
 
 Venagillium's Smiths' Guild claims descent from his apprentices and keeps a "Daedrion's tool" in every master's workshop. Most of them are fakes. One of them isn't.
 
@@ -109,7 +109,7 @@ Seeds for the GM. Each one is a tale someone in a harbour tavern will swear to, 
 | The Laying-Down of Arms | **[[Hoplonesos]]** | Mid-Central Sea | The arms of the demi-gods, under ancient guard |
 | The Bull-King's Oath | **[[Ambrakis and the Horned Court]]** | East coast of the Titan's Sword | A town living on top of a living curse |
 | The Death of Alkaon | **[[Enneara]]** | The Azurian, on the short lane to [[Adamantis]] | The Hydra, and the Ninefold Bane standing in the rock |
-| The Smiling Thief | **[[The Pyrrhai]]** | Far-eastern Central Sea | The Cyclopes, their forge, and a blind giant who remembers |
+| The Smiling Thief | **[[The Pyrrhai]]** | South-eastern Central Sea, near the Seretian coast | The Cyclopes, their forge, and a blind giant who remembers |
 | The Mother's Prayer / Phaedra's Pity | **[[The Garden of Stone]]** | The hills behind [[Lissipos]] | The Gorgon, and a garden of petrified heroes |
 | Nerissa's Bargain | [[Pattis]] — undersea Temple of Thalassos | The moving city | The Conch, disputed |
 
@@ -120,7 +120,7 @@ Seeds for the GM. Each one is a tale someone in a harbour tavern will swear to, 
 The monsters of the Elder Days come in **three kinds**, and the in-world tellings blur them together:
 
 1. **The Cursed.** These are mortals remade by a god's wrath: Asteros, Ysmene. Divine curses do not lapse, and when the gods withdrew nobody was left with the authority to lift them. These monsters are *people*. They remember, they suffer, and a few of them can be reasoned with. Ending their curses (not their lives) is the most heroic thing a venturer of this age could do, and it may require reaching a **withdrawn god** at [[The Edges of the World|the edges of the world]] to ask.
-2. **The Abandoned Servants.** These are beings made to serve the gods in their works: the Cyclopes at Hevrek's forge, the Bronze Watchmen, the Sphinx at its pass. They were never dismissed. They are still at their posts, guarding a god who doesn't come home, and they have become strange and bitter over the long wait.
+2. **The Abandoned Servants.** These are beings made to serve the gods in their works: the Cyclopes at Pyrrhai's forge, the Bronze Watchmen, the Sphinx at its pass. They were never dismissed. They are still at their posts, guarding masters who don't come home, and they have become strange and bitter over the long wait.
 3. **The Spawn of the Deep.** After bearing her five dragons, [[Tiamat]] brought forth **lesser brood**, monsters of sea and serpent without the dragons' world-shaping minds. The Hydra and the Serpent-Mother are among them. The Ziramati know this and call them *"the second birth."* To the Armisians they are simply the things the sea makes. These are not people. They are pieces of a primordial, and they feed on **Aether**.
 
 **Why it matters now:**

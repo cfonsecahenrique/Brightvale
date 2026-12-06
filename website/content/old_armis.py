@@ -156,7 +156,7 @@ FACTIONS = [
             ("oa_eldion", "Eldion", "The oldest barrow-town",
              "Ancient before the Empire was founded, ringed by the turf-mounded tombs of the elder dead and watched by standing stones that still mark the turning of the year. Where others assimilated, Eldion endured: its people keep the old tongue, the druidic faith, the blue woad marks and the living bond with the Fae, and the Faewilds are said to touch the world here more easily than almost anywhere. It pays its taxes and keeps the imperial peace, and otherwise turns its back on the younger world."),
             ("oa_venagillium", "Venagillium", "The Empire's forge",
-             "An Elven city that took the Empire's hand: its colonnades follow Armisian models and its nobles speak court Armisian. It is the patron city of Kothar, god of the forge, and its temple is a working foundry built over the oldest smithing pits. Much of the fleet's ironwork is made here, under a permanent haze of smoke. To Eldion's druids, Venagillium is a cautionary tale; to Venagillium, Eldion is a museum that mistakes poverty for virtue."),
+             "An Elven city that took the Empire's hand: its colonnades follow Armisian models and its nobles speak court Armisian. The Senate made Kothar, god of fine craft, its patron for the city's famous Elven craftsmanship, and built his temple as a working foundry over the oldest smithing pits; the city's Elves, who had never heard of him, pay it its dues and little else. Much of the fleet's ironwork is made here, under a permanent haze of smoke. To Eldion's druids, Venagillium is a cautionary tale; to Venagillium, Eldion is a museum that mistakes poverty for virtue."),
             ("oa_medessos", "Medessos", "A Halfling vale",
              "A small mountain village in a nested valley of the high green north, ringed by high ground and watered by clean springs, in the country where the Halflings keep their burrow-homes. Its folk are stubborn, self-sufficient and unimpressed by the Empire's golden age, which has never had much reason to reach this high. Travellers pass through on the way to somewhere that matters, and almost no one stays."),
         ])],
@@ -219,7 +219,7 @@ THREE = [
 ]
 TEN = [
     ("Aetheon", "War, common soldiers, blood, battle's aftermath", "Orierba"),
-    ("Kothar", "Forge, craft, fire, Aetherweaving", "Venagillium"),
+    ("Kothar", "Fine craft, jewellery, artisans, the forge", "Venagillium"),
     ("Elenn&emacr;", "Desire, love, beauty, the sea's abundance", "Lyx"),
     ("Kerdous", "Trade, luck, travel, thieves, messages, deception", "Triverium"),
     ("Setharis", "Wisdom, strategy, ideas, writing, scribes", "Himilkos"),

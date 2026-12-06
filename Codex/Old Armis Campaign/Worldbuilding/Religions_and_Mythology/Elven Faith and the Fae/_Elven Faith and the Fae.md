@@ -4,6 +4,8 @@ The faith of the **[[Elves]]** — older than any human pantheon, and unlike the
 
 > **Flavour:** standing stones and barrow-thresholds, druid-keepers, the turning of the year, oaths and bargains, the Otherworld a footstep away rather than a heaven above.
 
+> **The Elves count by 10** and keep time by the sun, the moons and the stars, knowing little of tides. They alone track the **Wanderer**, which they call **Rianaí**, across the ages. See [[Calendars of the Known World]].
+
 ## The Fae
 The **Fae** are the denizens of the Otherworld — not gods and not mortals, but powers of nature, glamour, and bargain: beautiful, perilous, and bound by their own laws of debt and courtesy. To the Elves they are kin, patrons, and danger all at once.
 

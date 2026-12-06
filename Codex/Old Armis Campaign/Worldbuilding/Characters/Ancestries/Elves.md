@@ -48,7 +48,7 @@ A people who refuse ink for knowledge nonetheless write on **themselves**. The E
 
 ## The Iron Dread
 
-The Elves work no iron, and it is not only craft-conservatism. **Cold iron** is not ordinary iron but a special iron-like ore with the property of **absorbing aether**. It is the bane of the **High Elves** (the Aelders, now the Archfae); Lesser Elves, the ancestors of today's Elves, are far less susceptible. Cold-iron blades were the weapon of the alliance of non-fae peoples in the ancient wars against the Fae, and the Elves remember. Cold iron is one of the several metals the **Dwarves** introduced, and where it spreads it drinks the aether that keeps the thresholds open. See [[The Closing Doors]].
+The Elves work no iron, and it is not only craft-conservatism. **Cold iron** is not ordinary iron but a special iron forged from meteoric **starmetal** with the property of **absorbing aether**. It is the bane of the **High Elves** (the Aelders, now the Archfae); Lesser Elves, the ancestors of today's Elves, are far less susceptible. Cold-iron blades were the weapon of the alliance of non-fae peoples in the ancient wars against the Fae, and the Elves remember. Cold iron is one of the several metals the **Dwarves** introduced, and where it spreads it drinks the aether that keeps the thresholds open. See [[The Closing Doors]].
 
 ## The Conquest — How the Elder People Fell
 
