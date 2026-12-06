@@ -23,7 +23,7 @@ The map shows the world at the **height of the Armisian Empire** (the Old Armis 
 ## The Aldari Peninsula
 The great peninsula north-west of the Central Sea. Walled off at its north by the **Mountains of Roderic**.
 - **Alder Kingdom** *(Aldar in the Codex)*, the west of the peninsula, with its broken western coast of islands and isthmuses. Places: **Aldergaard** (main city), **Krieghorn**, **Coldharbour**, **Ardel**, **Harvel**, **Delvin**, **Grovetown**, **Greendail**, **Eurictown**, **Akrvael**, **Sunnagard**, **Ostholm**, **Fisklheim**, **Zaltgards**, **Euglstein**; **Thornfield** lies in its north, under the Mountains of Roderic.
-- **Wallia**, the north-east highlands: **Wulfsgard**, **Valkarden**, **Caseade Gate**.
+- **Wallia**, the north-east highlands: **Wulfsgard**, **Valkarden**, **Cascade Gate**.
 - **Aurelian Kingdom**, the south: **Lyx** on the southern coast, **Telmene**; the islet of **Hoplonese** *(Hoplonesos)* lies just off its south-western cape.
 - **Erbe**, the east, between Aurelia and the elven lands: capital **Orierba**.
 - **Northern Wildlands**, beyond the Mountains of Roderic, north of Wallia and Alder: once the **Lost Kingdom of Ulm**, now goblinoid country. Beyond it rises a tall icy mountain range, and behind that a large active volcanic plateau where the Ulmish survivors live in three geothermal enclaves (hot lakes, rivers, thermae and geysers keep the ground warm). See [[The Aldari Kingdoms]].

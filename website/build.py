@@ -78,11 +78,45 @@ IMAGES = {
     "oa_temples": OAL + "Altars and temples.jpg",
     "oa_adamantis2": OAL + "Hannor.jpg",
     "oa_dragon": OAL + "ziramat dragon.jpg",
-    "oa_seretis": OAL + "seretian temple.jpg",
+    "oa_seretis": OAL + "seretian cities.jpg",
     "oa_warchief": SCL + "Athregalian cities.jpg",
     "oa_forum": OAL + "old armis center.jpg",
     "oa_reef": OAL + "Armisian Cities 2.jpg",
     "oa_edges": OAL + "ziramat 5.jpg",
+    # Known World galleries
+    "oa_ezaro": OAL + "ezaro.jpg",
+    "oa_triverium": OAL + "Armisian city (2).jpg",
+    "oa_aelunos": OAL + "Armisian Cities 2.jpg",
+    "oa_thespis": OAL + "armisian city.jpg",
+    "oa_asimo": OAL + "Exotic far cities.jpg",
+    "oa_aldergaard": OAL + "aldergaard.webp",
+    "oa_harvel": OAL + "Harvel.jpg",
+    "oa_aldari_town": OAL + "aldari town.webp",
+    "oa_aldari_village": OAL + "aldari village.webp",
+    "oa_old_forest": OAL + "the old forest.webp",
+    "oa_aldar_ruins": OAL + "aldar ruins.jpeg",
+    "oa_north_wallia": OAL + "north wallian city.webp",
+    "oa_south_wallia": OAL + "southern wallia city.webp",
+    "oa_wallian_village": OAL + "wallian village.webp",
+    "oa_wallian_plateau": OAL + "Wallian plateau.webp",
+    "oa_wallgant": OAL + "Mount Wallgant.webp",
+    "oa_telmutos": OAL + "telmutos vale.webp",
+    "oa_orierba": OAL + "orierban city.webp",
+    "oa_orierba_river": OAL + "orierban city.jpg",
+    "oa_atir": OAL + "seretian temple.jpg",
+    "oa_xol": OAL + "an'hiseret.jpg",
+    "oa_saidz": OAL + "seretian town.jpg",
+    "oa_atnas": OAL + "seretian town (2).jpg",
+    "oa_anhiseret_land": OAL + "an'hiseret 2.jpg",
+    "oa_zir_coast": OAL + "ziaramatian coast 2.jpg",
+    "oa_asharhadae": OAL + "ziramatian mountains.jpg",
+    "oa_elikrys": OAL + "ziramatian cities 3.jpg",
+    "oa_hiraks": OAL + "ziramatian cities.jpg",
+    "oa_arakses": OAL + "ziramat 3.jpg",
+    "oa_yaviks": OAL + "Ziramatian city.jpg",
+    "oa_eldion": OAL + "Eldion.webp",
+    "oa_medessos": OAL + "halfling village.jpg",
+    "oa_wildlands": OAL + "Norhtern Wildlands.jpg",
     # The Shattered Crown
     "sc_hero": SCL + "wallia.jpg",
     "sc_medal": SCL + "Ruins of the Empire 1.jpg",
@@ -92,7 +126,7 @@ IMAGES = {
     "sc_ezaro": OAL + "ezaro.jpg",
     "sc_himilkos": OAL + "Himilkos.jpg",
     "sc_lissipos": OAL + "Lissipo.jpg",
-    "sc_lyx": OAL + "Armisian city (2).jpg",
+    "sc_lyx": OAL + "Armisian Cities.jpg",
     "sc_thornfield": SCL + "aldari villages.jpg",
     "sc_krieghorn": SCL + "aldari towns.jpg",
     "sc_woods": SCL + "hills mountains 0.jpg",
@@ -131,14 +165,15 @@ IMAGES = {
 # Generated art: drop "<key>.jpg|png|webp" into this folder and it replaces the image above,
 # or fills one of the OPTIONAL slots (used only once its art exists). See website/ILLUSTRATION_PROMPTS.md.
 GEN_DIR = "Assets/ui/library/web/"
-OPTIONAL = ["oa_elves", "oa_god_anaru", "oa_god_thalassos", "oa_god_eanna", "sc_roderic",
+OPTIONAL = ["oa_elves", "oa_god_anaru", "oa_god_thalassos", "oa_god_eanna",
+            "oa_god_aetheon", "oa_god_kothar", "oa_god_elenne", "oa_god_kerdous", "oa_god_setharis",
+            "oa_god_thespis", "oa_god_kythera", "oa_god_aelun", "oa_god_terra", "oa_god_korax",
+            "sc_roderic",
             "bv_anc_humankind", "bv_anc_elves", "bv_anc_dwarvenkind", "bv_anc_halflings",
             "bv_anc_orcenfolk", "bv_anc_infernis"]
-for _k in list(IMAGES) + OPTIONAL:
-    for _ext in (".jpg", ".jpeg", ".png", ".webp"):
-        if (ROOT / GEN_DIR / f"{_k}{_ext}").exists():
-            IMAGES[_k] = GEN_DIR + _k + _ext
-            break
+for _f in sorted((ROOT / GEN_DIR).glob("*")) if (ROOT / GEN_DIR).is_dir() else []:
+    if _f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+        IMAGES[_f.stem] = GEN_DIR + _f.name
 SYSTEMS = {"old-armis": ["D&amp;D", "Daggerheart"], "shattered-crown": ["D&amp;D"], "brightvale": ["Daggerheart"]}
 
 
@@ -149,7 +184,7 @@ def systems(world, cls="systems"):
 
 HERO_W = (800, 1400, 2000)
 MAP_W = (900, 1800, 2800)
-CARD_W = (480, 960)
+CARD_W = (480, 960, 1600)
 HEROES = {"bv_w1", "oa_hero", "sc_hero", "bv_hero", "bv_umbra", "oa_forum", "sc_castle"}
 MAPS = {"world_map", "bv_map"}
 META = {}
@@ -208,7 +243,7 @@ def pic(key, alt="", sizes="100vw", cls="", eager=False):
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ""
     return (f'<img{c} src="website/img/{key}-{mid}.jpg" srcset="{srcset}" sizes="{sizes}" '
-            f'width="{m["w"]}" height="{m["h"]}" alt="{esc(alt)}" {load} decoding="async">')
+            f'width="{m["w"]}" height="{m["h"]}" alt="{esc(alt)}" data-full="website/img/{key}-{ws[-1]}.jpg" {load} decoding="async">')
 
 
 def biggest(key):
@@ -335,7 +370,7 @@ def footer(name):
   <p>{"Emberdawn &middot; a player's primer" if name == "Emberdawn" else name + " &middot; a world of Emberdawn"}. These pages hold what your character would know. Your GM keeps the rest.</p>
   <div class="foot-links"><a href="#top">Back to the top</a><a href="index.html">All worlds</a></div>
 </div></footer>
-<dialog id="lightbox" aria-label="Map"><img alt=""><p class="micro">Click anywhere to close</p></dialog>
+<dialog id="lightbox" aria-label="Illustration"><img alt=""><p class="lb-cap"></p><p class="micro">Click anywhere or press Esc to close</p></dialog>
 <script>{JS}</script>
 </body></html>
 """
@@ -352,7 +387,12 @@ if('IntersectionObserver' in window){
  reveals.forEach(el=>rv.observe(el));
 }else reveals.forEach(el=>el.classList.add('in'));
 const dlg=d.getElementById('lightbox');
-d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(!dlg||!dlg.showModal)return;e.preventDefault();const i=dlg.querySelector('img');i.src=a.href;i.alt=a.dataset.alt||'';dlg.showModal()}));
+const show=(src,alt)=>{if(!dlg||!dlg.showModal)return false;const i=dlg.querySelector('img');i.src=src;i.alt=alt||'';dlg.querySelector('.lb-cap').textContent=alt||'';dlg.showModal();return true};
+d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(show(a.href,a.dataset.alt))e.preventDefault()}));
+d.querySelectorAll('img[data-full]').forEach(im=>{if(im.closest('a,.umbra-bg,.annals-bg'))return;const host=im.closest('.shards')||im;
+ host.classList.add('zoomable');if(host.dataset.zoom)return;host.dataset.zoom=1;host.tabIndex=0;host.setAttribute('role','button');host.setAttribute('aria-label','View full size'+(im.alt?': '+im.alt:''));
+ const go=()=>show(im.dataset.full,im.alt||host.getAttribute('aria-label').replace(/^View full size:? ?/,''));
+ host.addEventListener('click',go);host.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 if(dlg)dlg.addEventListener('click',()=>dlg.close());
 d.querySelectorAll('[data-era-filter]').forEach(b=>b.addEventListener('click',()=>{const era=b.dataset.eraFilter;
  d.querySelectorAll('[data-era-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
@@ -363,7 +403,7 @@ d.querySelectorAll('[data-era-filter]').forEach(b=>b.addEventListener('click',()
 # ─── Front door ───────────────────────────────────────────────────────────────
 WORLD_CARDS = [
     ("old-armis", "old-armis.html", "card_oa", "I", "An age of discovery", "Old Armis",
-     "An empire at its zenith: sea-lanes, aetherweavers, and an island that fights back."),
+     "An empire at its zenith: sea-lanes, aetherweavers, and an untamed island in the western ocean."),
     ("shattered-crown", "shattered-crown.html", "card_sc", "II", "The Aldari Realm", "The Shattered Crown",
      "A frontier village, a young realm, and a broken crown whose pieces were meant to stay lost."),
     ("brightvale", "brightvale.html", "card_bv", "III", "A West Marches campaign", "Brightvale",
@@ -420,15 +460,30 @@ def page_old_armis():
     nav = [("premise", "Premise"), ("world", "Known World"), ("peoples", "Peoples"), ("weave", "The Weave"),
            ("gods", "The Gods"), ("designs", "Designs"), ("chronicle", "Chronicle")]
     premise = "".join(f"<p>{p}</p>" for p in OA.PREMISE)
-    places = "".join(card(*p[:1], p[1], p[2], p[3], "oa-card") for p in OA.PLACES)
+    def gallery(items):
+        return f'<div class="grid g3 places">{"".join(card(k, n, s, t, "oa-card") for k, n, s, t in items)}</div>'
+    fac_nav = "".join(f'<a href="#f-{f["id"]}">{f["name"]}</a>' for f in OA.FACTIONS)
+    factions = ""
+    for f in OA.FACTIONS:
+        body = ""
+        for gname, gsub, gintro, items in ([(g[0], g[1], g[2], g[3]) for g in f["groups"]] if len(f["groups"][0]) == 4
+                                          else [(None, None, None, g[2]) for g in f["groups"]]):
+            if gname:
+                body += (f'<div class="realm-head reveal"><h4>{gname}</h4><p class="micro">{gsub}</p>'
+                         f'<p class="realm-intro">{gintro}</p></div>')
+            body += gallery(items)
+        factions += (f'<section class="faction" id="f-{f["id"]}"><header class="faction-head reveal">'
+                     f'<p class="micro">{f["kicker"]}</p><h3>{f["name"]}</h3><p>{f["intro"]}</p></header>{body}</section>')
     peoples = "".join(card(k, n, s, t, "oa-card oa-person") for k, n, s, t in OA.PEOPLES)
     weave = "".join(f'<div class="weave-item reveal"><h3>{t}</h3><p>{x}</p></div>' for t, x in OA.WEAVE)
-    def god_pic(n):
-        k = "oa_god_" + strip_tags(n).lower()
-        return f'<div class="god-pic">{pic(k, n, "(min-width:980px) 380px, 92vw")}</div>' if k in META else ""
+    def god_pic(n, sizes="(min-width:980px) 380px, 92vw"):
+        slug = re.sub(r"[^a-z0-9]", "", html.unescape(strip_tags(n)).lower().replace("ē", "e"))
+        k = "oa_god_" + slug
+        return f'<div class="god-pic">{pic(k, strip_tags(n), sizes)}</div>' if k in META else ""
     three = "".join(f'<article class="god great reveal">{god_pic(n)}<p class="micro">Patron of {c}</p><h3>{n}</h3><p>{d}</p></article>'
                     for n, d, c in OA.THREE)
-    ten = "".join(f'<article class="god reveal"><h3>{n}</h3><p>{d}</p><p class="micro">{c}</p></article>' for n, d, c in OA.TEN)
+    ten = "".join(f'<article class="god reveal">{god_pic(n, "(min-width:980px) 240px, 46vw")}<h3>{n}</h3><p>{d}</p><p class="micro">{c}</p></article>'
+                  for n, d, c in OA.TEN)
     rites = "".join(f'<article class="rite reveal"><h3>{t}</h3><p>{x}</p></article>' for t, x in OA.RITES)
     hooks = "".join(f"""<li class="hook reveal"><div class="pic">{pic(k, strip_tags(t), SIZES_CARD)}</div>
       <div class="body"><span class="hook-n">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i]}</span><h3>{t}</h3><p>{x}</p></div></li>"""
@@ -463,7 +518,8 @@ def page_old_armis():
   </section>
   {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
   {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world")}
-  <div class="grid g3 places">{places}</div>
+  <nav class="faction-nav reveal" aria-label="Factions">{fac_nav}</nav>
+  {factions}
   {divider("peoples", "Peoples of the Age", "who you might be, and who you will meet", LAUREL)}
   <div class="grid g3 peoples">{peoples}</div>
 </div>
@@ -838,8 +894,10 @@ figure{margin:0}
 .atlas-hint{margin-left:auto;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
 dialog#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;color:#fff}
 dialog#lightbox::backdrop{background:rgba(5,5,8,.9)}
-dialog#lightbox img{max-width:96vw;max-height:88vh;object-fit:contain;border-radius:8px}
-dialog#lightbox .micro{text-align:center;color:#bbb;margin-top:10px}
+dialog#lightbox img{max-width:96vw;max-height:82vh;margin:auto;object-fit:contain;border-radius:8px}
+dialog#lightbox .micro{text-align:center;color:#bbb;margin-top:6px}
+dialog#lightbox .lb-cap{text-align:center;color:#eee;font-style:italic;margin:10px 0 0}
+.zoomable{cursor:zoom-in}
 
 /* footer */
 .foot{margin-top:clamp(70px,10vw,130px);border-top:1px solid var(--line);padding:36px 0 calc(40px + env(safe-area-inset-bottom))}
@@ -1199,7 +1257,22 @@ body.w-shattered-crown{font-weight:400}
 .w-shattered-crown .closing{color:var(--gold-hi)}
 .w-shattered-crown .btn,.w-shattered-crown .pill.solid{background:var(--accent);border-color:var(--accent)}
 .w-shattered-crown .foot{border-top-color:rgba(188,129,51,.3)}
-.god-pic{margin:-40px -24px 18px;aspect-ratio:4/5;overflow:hidden}.god-pic img{width:100%;height:100%;object-fit:cover}
+.god-pic{margin:-22px -20px 14px;aspect-ratio:4/5;overflow:hidden}.god.great .god-pic{margin:-40px -24px 18px}.god-pic img{width:100%;height:100%;object-fit:cover}
+.ten .god-pic{margin:-22px -20px 14px;aspect-ratio:1}
+.faction-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:clamp(26px,4vw,40px) 0 0}
+.faction-nav a{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:9px 14px 8px;background:#fbf6ea}
+.faction-nav a:hover{background:var(--accent);color:#fff}
+.faction{margin-top:clamp(50px,8vw,90px);scroll-margin-top:110px}
+.faction-head{text-align:center;max-width:780px;margin:0 auto clamp(22px,3vw,34px)}
+.faction-head .micro{color:var(--accent)}
+.faction-head h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.07em;font-size:clamp(1.5rem,1.15rem + 1.5vw,2.3rem);margin-bottom:.4em}
+.faction-head h3::after{content:"";display:block;width:min(260px,60%);height:14px;margin:12px auto 0;background:__MEANDER__ repeat-x center;opacity:.75}
+.faction-head p:last-child{color:var(--text-2)}
+.realm-head{display:grid;gap:2px 18px;margin:clamp(34px,5vw,54px) 0 18px;padding-top:18px;border-top:1px solid var(--line)}
+@media (min-width:860px){.realm-head{grid-template-columns:240px 1fr;align-items:baseline}.realm-head .micro{grid-column:1;grid-row:2}.realm-head .realm-intro{grid-column:2;grid-row:1/3}}
+.realm-head h4{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:1.45rem;color:var(--accent)}
+.realm-head .micro{color:var(--gold-hi);margin:0}
+.realm-intro{color:var(--text-2);margin:0}
 
 /* galleries: three across on wide screens */
 .g3{grid-template-columns:1fr}

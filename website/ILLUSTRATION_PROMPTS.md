@@ -10,14 +10,28 @@ then run `python website/build.py`. The builder picks the file up automatically:
 **replaces** an existing image (marked *replaces*) or **fills a new slot** that stays hidden until
 its art exists (marked *new slot*). No code changes needed.
 
-Every prompt is self-contained, so they can all be generated in parallel. Append the world's
-style line to each prompt in that section. None of them contains text or lettering.
+Every prompt is self-contained, so they can all be generated in parallel. Append the
+style block below to every prompt. None of them contains text or lettering.
+
+## Style (append to every prompt)
+
+> Lineless opaque matte gouache anime background painting (Japanese prestige TV anime background art, Madhouse / Studio Easter aesthetic, *Frieren: Beyond Journey's End* moodshots). Full-bleed edge-to-edge widescreen frame—no ink outlines, no pen linework, no watercolour paper texture, no comic hatching, no storybook line art, no 3D/CGI look, no white margins or borders. Forms are sculpted purely from clean painted planes of natural light and cool blue-grey/slate shadows, with crisp grounded architectural perspective, broad painterly foliage dabs, soft volumetric valley mist, and subtle anime sunlight bloom/halation along the horizon. Crisp natural daylight (or authentic overcast, snowfall, or low sunset where called for): bright pale cerulean sky fading to luminous pale aqua-cream at the horizon; deep cool pine greens in foreground shadows, sunlit olive-sage in the midground, and cool misty teal-blue atmospheric perspective across distant ridges. Quiet, grounded, lived-in historical realism. Strictly no text, no Japanese characters, no vertical title cards, no letters, no words, no numbers, no signage, no watermark, no signature, no logo.
+
+### Location illustrations (addendum for places & landscapes)
+
+Applies to: `oa_zergas`, `oa_lyx`, `oa_reef`, `sc_thornfield`, `sc_krieghorn`, `sc_woods`, `sc_mountains`, `sc_pass`, `sc_alder`, `sc_lyx`, `sc_castle`, `bv_w1`.
+
+> Grounded natural hillside or elevated cliffside vantage point (never an artificial toy-like isometric diorama): anchor the lower or side foreground with dark shadowed natural foliage, grass, stone walls, or boulders opening out onto massive, realistic human geography. Settlements must look genuinely lived-in and properly scaled—dozens to hundreds of tightly packed vernacular roofs following real terrain contours, stone walls hugging ridges and river cliffs, arched stone bridges, dirt cart roads, hedged patchwork farmland, orchards, grazing pastures, timber fences, outlying farmsteads, and distant forests or mountains receding into cool atmospheric haze.
+
+### Peoples, scenes & ancestry illustrations (addendum for non-locations)
+
+Applies to all character, ancestry, and group entries (`oa_elves`, `oa_anhiseret_people`, `sc_roderic`, `bv_w2`, `bv_w3`, `bv_anc_*`, `bv_chron2`).
+
+> Avoid close-up RPG hero portraits, dramatic posing, ornate protagonist gear, or hyper-detailed faces staring at the camera. Instead compose as a quiet, candid environmental wide or medium-wide shot showing understated, anonymous, representative everyday folk (a solitary figure or small group of 2–4 ordinary people seen from three-quarter distance, side profile, or mid-distance going about daily life), rendered with simple, restrained anime cel/matte shading seamlessly scaled inside their richly painted homeland, architecture, and landscape so their culture and environment define the people. Keep the focal figures centred in the middle third so cards crop cleanly.
 
 ---
 
 ## Old Armis
-
-**Style line (append to every prompt):** *luminous watercolour and ink illustration, Bronze Age Hellenic and Phoenician golden age, white stone and terracotta, azure sea, touches of gold leaf, warm morning light, airy travel-sketch feel, no text, no lettering*
 
 | File | Aspect | Used for | Prompt |
 |---|---|---|---|
@@ -26,14 +40,12 @@ style line to each prompt in that section. None of them contains text or letteri
 | `oa_zergas` | 4:3 | Zergas-by-Azure card, *replaces* | A rough, colourful frontier harbour town at the tip of a great landmass facing the open ocean: a heavy dwarven cut-stone jetty and rock-cut lower quarter, with bright Armisian brick and paint slapped on top of it, ships of four different nations at the quay, crowded market, half-mended walls |
 | `oa_lyx` | 4:3 | Lyx card, *replaces* | A harbour city on a green, rain-washed northern headland: Armisian white-stone harbour works and a temple of the goddess of love built beside steep-roofed timber halls of a Germanic hill people, fishing boats, soft northern light |
 | `oa_weave` | 4:3 | The Weave figure, *replaces* | An Armisian planar warship crossing a dead calm ocean: robed weavers on deck with glowing hands, summoned wind filling the sails, the sea parting in a smooth glassy channel ahead of the bow, motes of light in the air |
-| `oa_god_anaru` | 4:5 | The Three, *new slot* | Painted marble statue of Anaru, sky-king of the gods, bearded, crowned with a circlet of lightning, holding a sceptre and an oath-stone, storm clouds parting behind him, temple columns |
-| `oa_god_thalassos` | 4:5 | The Three, *new slot* | Painted marble statue of Thalassos, god of sea, storms and voyaging, wild wet hair and beard, a ship's steering oar in one hand, waves breaking around the plinth, gulls, spray |
+| `oa_god_anaru` | 4:5 | The Three, *new slot* | Polychrome marble and bronze statue of the Sky-Witness inside a roofless circular white-limestone sky-court: tall hieratic Bronze Age sovereign in deep lapis-blue and ivory-gold drapery, smooth mirror-polished bronze face-mask reflecting the open sky, open circular bronze celestial ring halo behind the head, holding a bronze surveyor's plumb-rod and a carved circular oath-disc, clear open cerulean sky and drifting high clouds directly overhead |
+| `oa_god_thalassos` | 4:5 | The Three, *new slot* | Dark sea-green serpentine and verdigris bronze statue of the Deep Bargainer inside a hushed submerged undersea cathedral: arched translucent walls holding back deep turquoise ocean water with dappled underwater light, lean poised hooded figure crowned with a delicate bronze nautical astrolabe ring, heavy barnacle-flecked robes, holding a weighted brass sounding-lead on a coiled chain and a bronze vow-bowl, surrounded by salt-crusted anchors, shipwreck bells, and stacked clay vow-jars |
 | `oa_god_eanna` | 4:5 | The Three, *new slot* | Painted marble statue of Eanna, goddess of death and soul-judgment, veiled, serene, holding a balance scale and a lamp, cypress trees, a dim underworld glow at her feet, solemn but not frightening |
 | `oa_reef` | 4:5 | The Reef-Born hook, *replaces* | A hidden pirate anchorage among the jagged islets of a coral reef archipelago, makeshift ships built from captured Armisian hulls, rope bridges, deserters and exiles around cooking fires, sunset |
 
 ## The Shattered Crown
-
-**Style line (append to every prompt):** *muted watercolour and gouache, early-medieval northern Europe with Visigothic and Germanic flavour, misty highlands and deep forests, candlelight and dusk tones, storybook realism, no text, no lettering*
 
 | File | Aspect | Used for | Prompt |
 |---|---|---|---|
@@ -48,8 +60,6 @@ style line to each prompt in that section. None of them contains text or letteri
 | `sc_castle` | 16:9 | History band background, *replaces* | Wide panorama of a green peninsula seen from the hills: four distant kingdoms with their castles and towns, rivers running to the sea, an old imperial city on the coast, a storm passing over |
 
 ## Brightvale
-
-**Style line (append to every prompt):** *dark painterly concept art, desaturated palette, crimson-veiled sky, violet-black shadow pooling in low ground, warm ember-gold light from the Beacon, grim but beautiful, no text, no lettering*
 
 | File | Aspect | Used for | Prompt |
 |---|---|---|---|
@@ -71,3 +81,14 @@ style line to each prompt in that section. None of them contains text or letteri
 - Cards crop to the centre; keep the subject in the middle third.
 - Pages show these at most around 1000 px wide; anything from 1200 px up is plenty.
 - To try a different crop or a different image for any other slot, every key the builder uses is listed in `IMAGES` near the top of `website/build.py`.
+
+## Added for the Known World galleries
+
+Two Old Armis places that have no art yet. Use the style block and the location addendum above.
+
+| File | Aspect | Used for | Prompt |
+|---|---|---|---|
+| `oa_venagillium` | 4:3 | Venagillium card, *new slot* | An Elven city that adopted imperial ways: Armisian colonnades and temples built among great forest trees beside a lake, a permanent haze of forge-smoke over the rooftops, a huge foundry-temple glowing at its heart |
+| `oa_hoplonesos` | 4:3 | Hoplonesos card, *new slot* | A small sheer-cliffed island in a calm blue sea, a single rock-cut stair from a tiny stone quay, and on its crown a long roofless marble colonnade where ancient weapons and shields hang between the columns, golden light |
+
+Any file you drop into `Assets/ui/library/web/` is picked up under its own name, so a file named after any key in `IMAGES` (in `website/build.py`) replaces that image.
