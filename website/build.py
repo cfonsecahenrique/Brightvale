@@ -259,8 +259,9 @@ def pic(key, alt="", sizes="100vw", cls="", eager=False, slot=None):
     if not m:
         return ""
     ws = m["ws"]
-    srcset = ", ".join(f"website/img/{key}-{w}.jpg {w}w" for w in ws)
-    mid = ws[min(1, len(ws) - 1)]
+    use_ws = [w for w in ws if w >= 720] or [ws[-1]]
+    srcset = ", ".join(f"website/img/{key}-{w}.jpg {w}w" for w in use_ws)
+    mid = use_ws[0]
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ""
     cid = slot or key
@@ -377,7 +378,7 @@ def divider(id_, label, cap="", ornament=SPARK):
             f'<span class="line" aria-hidden="true"></span>{svg(ornament, "orn")}</div>')
 
 
-SIZES_CARD = "(min-width:1200px) 400px, (min-width:620px) 48vw, 92vw"
+SIZES_CARD = "(min-width:1200px) 640px, (min-width:620px) 55vw, 96vw"
 
 
 def card(key, title, sub, text, cls="", alt=None, slot=None, e_title=None, e_sub=None, e_text=None):
@@ -1184,7 +1185,8 @@ figure{margin:0}
 .pic-in{position:relative;width:100%;height:100%;overflow:hidden}
 .pic-in::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1}
 .card .pic img,.pic-in img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-img[data-crop]{object-position:var(--fp,50% 50%);transform-origin:var(--fp,50% 50%);transform:scale(var(--fz,1))}
+img[data-crop]{object-position:var(--fp,50% 50%);transform-origin:var(--fp,50% 50%)}
+img[data-crop][style*="--fz"]{transform:scale(var(--fz,1))}
 .card:hover .pic img,.card:hover .pic-in img,.framed:hover .pic-in img{transform:scale(calc(var(--fz,1) * 1.045))}
 body.editing .card:hover .pic img,body.editing .card:hover .pic-in img,body.editing .framed:hover .pic-in img,body.editing .age:hover .age-img img,body.editing .chapter:hover .arch img{transform:scale(var(--fz,1))}
 .card .pic.blank .pic-in{display:grid;place-items:center;color:var(--gold);background:var(--bg-2)}

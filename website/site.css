@@ -49,7 +49,8 @@ figure{margin:0}
 .pic-in{position:relative;width:100%;height:100%;overflow:hidden}
 .pic-in::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1}
 .card .pic img,.pic-in img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-img[data-crop]{object-position:var(--fp,50% 50%);transform-origin:var(--fp,50% 50%);transform:scale(var(--fz,1))}
+img[data-crop]{object-position:var(--fp,50% 50%);transform-origin:var(--fp,50% 50%)}
+img[data-crop][style*="--fz"]{transform:scale(var(--fz,1))}
 .card:hover .pic img,.card:hover .pic-in img,.framed:hover .pic-in img{transform:scale(calc(var(--fz,1) * 1.045))}
 body.editing .card:hover .pic img,body.editing .card:hover .pic-in img,body.editing .framed:hover .pic-in img,body.editing .age:hover .age-img img,body.editing .chapter:hover .arch img{transform:scale(var(--fz,1))}
 .card .pic.blank .pic-in{display:grid;place-items:center;color:var(--gold);background:var(--bg-2)}
