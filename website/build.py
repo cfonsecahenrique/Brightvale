@@ -406,7 +406,23 @@ def footer(name):
   <p>{"Emberdawn &middot; a player's primer" if name == "Emberdawn" else name + " &middot; a world of Emberdawn"}. These pages hold what your character would know. Your GM keeps the rest.</p>
   <div class="foot-links"><a href="#top">Back to the top</a><a href="index.html">All worlds</a></div>
 </div></footer>
-<dialog id="lightbox" aria-label="Illustration"><img alt=""><p class="lb-cap"></p><p class="micro">Click anywhere or press Esc to close</p></dialog>
+<dialog id="lightbox" aria-label="Illustration">
+  <div class="lb-shell">
+    <button type="button" class="lb-close" aria-label="Close">&times;</button>
+    <div class="lb-stage">
+      <button type="button" class="lb-nav lb-prev" aria-label="Previous illustration" hidden>&#8249;</button>
+      <div class="lb-frame"><img alt=""></div>
+      <button type="button" class="lb-nav lb-next" aria-label="Next illustration" hidden>&#8250;</button>
+    </div>
+    <div class="lb-info">
+      <p class="lb-meta micro" hidden></p>
+      <h3 class="lb-cap"></h3>
+      <p class="lb-sub" hidden></p>
+      <div class="lb-body" hidden></div>
+      <p class="lb-hint micro">Click outside or press Esc to close</p>
+    </div>
+  </div>
+</dialog>
 <script>{JS}</script>
 </body></html>
 """
@@ -423,13 +439,175 @@ if('IntersectionObserver' in window){
  reveals.forEach(el=>rv.observe(el));
 }else reveals.forEach(el=>el.classList.add('in'));
 const dlg=d.getElementById('lightbox');
-const show=(src,alt)=>{if(d.body.classList.contains('editing')||!dlg||!dlg.showModal)return false;const i=dlg.querySelector('img');i.src=src;i.alt=alt||'';dlg.querySelector('.lb-cap').textContent=alt||'';dlg.showModal();return true};
-d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(d.body.classList.contains('editing')){e.preventDefault();return}if(show(a.href,a.dataset.alt))e.preventDefault()}));
+let lbList=[],lbIdx=0,panRaf=0,panTimer=0;
+const stopPan=()=>{if(panRaf){cancelAnimationFrame(panRaf);panRaf=0}if(panTimer){clearTimeout(panTimer);panTimer=0}};
+const q=(el,sel)=>el?el.querySelector(sel):null;
+const txt=(el)=>el?el.textContent.trim():'';
+const startTallPan=(frame)=>{
+ stopPan();
+ const max=frame.scrollHeight-frame.clientHeight;
+ if(max<=8)return;
+ frame.scrollTop=max;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ panTimer=setTimeout(()=>{
+  let last=0,pos=frame.scrollTop;
+  const speed=28; // px per second upward
+  const step=(ts)=>{
+   if(!dlg||!dlg.open||!frame.classList.contains('is-tall')){panRaf=0;return}
+   if(!last)last=ts;
+   const dt=Math.min(0.05,(ts-last)/1000);last=ts;
+   pos=Math.max(0,pos-speed*dt);
+   frame.scrollTop=pos;
+   if(pos>0.5)panRaf=requestAnimationFrame(step);else panRaf=0;
+  };
+  panRaf=requestAnimationFrame(step);
+ },450);
+};
+const extractItem=(el)=>{
+ const isLink=el.matches&&el.matches('a[data-lightbox]');
+ const im=isLink?(q(el,'img')||el):el;
+ const src=isLink?el.href:(im.dataset.full||im.src);
+ const galEl=el.closest('[data-gallery]');
+ const gallery=galEl?galEl.dataset.gallery:'';
+ const facEl=el.closest('.faction');
+ const facName=facEl?txt(q(facEl,'.faction-head h3')):'';
+ let title='',sub='',body='';
+ const card=el.closest('.card');
+ const god=el.closest('.god');
+ const hook=el.closest('.hook');
+ const wrow=el.closest('.wrow');
+ if(card){
+  const b=q(card,'.body');
+  title=q(b,'h3')?q(b,'h3').innerHTML:'';
+  sub=q(b,'.sub')?q(b,'.sub').innerHTML:'';
+  const parts=[];
+  if(b){
+   [...b.children].forEach(ch=>{
+    if(ch.matches('p:not(.sub)'))parts.push('<p>'+ch.innerHTML+'</p>');
+    else if(ch.matches('details')){
+     [...ch.children].forEach(dc=>{if(!dc.matches('summary'))parts.push('<p>'+dc.innerHTML+'</p>')});
+    }
+   });
+  }
+  body=parts.join('');
+ }else if(god){
+  title=q(god,'h3')?q(god,'h3').innerHTML:'';
+  sub=q(god,'.micro')?q(god,'.micro').innerHTML:'';
+  body=[...god.querySelectorAll(':scope > p:not(.micro)')].map(p=>'<p>'+p.innerHTML+'</p>').join('');
+ }else if(hook){
+  title=q(hook,'h3')?q(hook,'h3').innerHTML:'';
+  const hn=txt(q(hook,'.hook-n'));
+  sub=hn?'Design '+hn:'';
+  body=[...hook.querySelectorAll('.body p')].map(p=>'<p>'+p.innerHTML+'</p>').join('');
+ }else if(wrow){
+  const wt=q(wrow,'.wrow-text');
+  title=q(wt,'.micro')?q(wt,'.micro').innerHTML:'';
+  body=wt?[...wt.children].filter(ch=>!ch.matches('.micro')).map(ch=>ch.outerHTML).join(''):'';
+ }else if(el.closest('.weave-fig')){
+  title='The Weave';
+  const l=q(el.closest('.weave-grid'),'.lead');
+  body=l?l.outerHTML:'';
+ }else if(el.closest('.gods-intro')){
+  title='The Gods';
+  const l=q(el.closest('.gods-intro'),'.lead');
+  body=l?l.outerHTML:'';
+ }else if(el.closest('.legend-fig')){
+  title='The Legend of the Crown';
+  const pa=q(el.closest('.legend'),'.parchment');
+  body=pa?pa.innerHTML:'';
+ }else if(el.closest('.atlas')){
+  const at=el.closest('.atlas');
+  title=q(at,'.atlas-cap')?q(at,'.atlas-cap').innerHTML:(el.dataset.alt||im.alt||'');
+  sub='The Atlas';
+ }else{
+  title=im.alt||el.dataset.alt||'';
+ }
+ return {src,alt:im.alt||el.dataset.alt||'',gallery,facName,title,sub,body};
+};
+const renderLb=()=>{
+ if(!dlg||!lbList.length)return;
+ stopPan();
+ const item=lbList[lbIdx];
+ const frame=q(dlg,'.lb-frame'),img=q(frame,'img');
+ frame.classList.remove('is-tall');frame.scrollTop=0;
+ const meta=q(dlg,'.lb-meta'),cap=q(dlg,'.lb-cap'),sub=q(dlg,'.lb-sub'),body=q(dlg,'.lb-body'),hint=q(dlg,'.lb-hint');
+ const prev=q(dlg,'.lb-prev'),next=q(dlg,'.lb-next');
+ const multi=lbList.length>1;
+ prev.hidden=!multi;next.hidden=!multi;
+ const crumbs=[];
+ if(item.gallery)crumbs.push(item.gallery);
+ if(item.facName&&item.facName!==item.gallery)crumbs.push(item.facName);
+ if(multi)crumbs.push(`${lbIdx+1} / ${lbList.length}`);
+ meta.textContent=crumbs.join(' \u00b7 ');meta.hidden=!crumbs.length;
+ cap.innerHTML=item.title||item.alt||'';cap.hidden=!cap.innerHTML;
+ sub.innerHTML=item.sub||'';sub.hidden=!sub.innerHTML;
+ body.innerHTML=item.body||'';body.hidden=!body.innerHTML;
+ dlg.classList.toggle('lb-compact',!item.body);
+ q(dlg,'.lb-info').scrollTop=0;
+ const setHint=(tall)=>{
+  const p=[];
+  if(tall)p.push('Scroll or \u2191 \u2193 to pan');
+  if(multi)p.push('\u2190 \u2192 to browse');
+  p.push('Esc or click outside to close');
+  hint.textContent=p.join(' \u00b7 ');
+ };
+ setHint(false);
+ const onImgReady=()=>{
+  if(img.getAttribute('src')!==item.src)return;
+  const tall=img.naturalWidth>0&&(img.naturalHeight/img.naturalWidth)>=1.45;
+  frame.classList.toggle('is-tall',tall);
+  setHint(tall);
+  if(tall)requestAnimationFrame(()=>startTallPan(frame));
+ };
+ img.onload=onImgReady;
+ img.src=item.src;img.alt=item.alt;
+ if(img.complete&&img.naturalWidth)onImgReady();
+ if(multi){
+  [lbList[(lbIdx+1)%lbList.length],lbList[(lbIdx-1+lbList.length)%lbList.length]].forEach(n=>{const p=new Image();p.src=n.src});
+ }
+};
+const openLb=(trigger)=>{
+ if(d.body.classList.contains('editing')||!dlg||!dlg.showModal)return false;
+ const galEl=trigger.closest('[data-gallery]');
+ if(galEl){
+  const els=[...galEl.querySelectorAll('img[data-full]')].filter(i=>!i.closest('a,.umbra-bg,.annals-bg'));
+  lbList=els.map(extractItem);
+  const targetImg=trigger.matches('img[data-full]')?trigger:q(trigger,'img[data-full]');
+  lbIdx=Math.max(0,els.indexOf(targetImg));
+ }else{
+  lbList=[extractItem(trigger)];lbIdx=0;
+ }
+ if(!dlg.open)dlg.showModal();
+ renderLb();
+ return true;
+};
+const stepLb=(delta)=>{if(lbList.length<2)return;lbIdx=(lbIdx+delta+lbList.length)%lbList.length;renderLb()};
+d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(d.body.classList.contains('editing')){e.preventDefault();return}if(openLb(a))e.preventDefault()}));
 d.querySelectorAll('img[data-full]').forEach(im=>{if(im.closest('a,.umbra-bg,.annals-bg'))return;const host=im.closest('.shards')||im;
  host.classList.add('zoomable');if(host.dataset.zoom)return;host.dataset.zoom=1;host.tabIndex=0;host.setAttribute('role','button');host.setAttribute('aria-label','View full size'+(im.alt?': '+im.alt:''));
- const go=()=>{if(d.body.classList.contains('editing'))return;show(im.dataset.full,im.alt||host.getAttribute('aria-label').replace(/^View full size:? ?/,''))};
+ const go=()=>{if(d.body.classList.contains('editing'))return;openLb(im)};
  host.addEventListener('click',go);host.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
-if(dlg)dlg.addEventListener('click',()=>dlg.close());
+if(dlg){
+ const frame=q(dlg,'.lb-frame');
+ q(dlg,'.lb-close').addEventListener('click',()=>dlg.close());
+ q(dlg,'.lb-prev').addEventListener('click',e=>{e.stopPropagation();stepLb(-1)});
+ q(dlg,'.lb-next').addEventListener('click',e=>{e.stopPropagation();stepLb(1)});
+ dlg.addEventListener('close',stopPan);
+ dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.matches('.lb-shell,.lb-stage')||(e.target===frame&&!frame.classList.contains('is-tall')))dlg.close()});
+ ['wheel','touchstart','pointerdown'].forEach(ev=>frame.addEventListener(ev,stopPan,{passive:true}));
+ dlg.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){e.preventDefault();stepLb(-1)}
+  else if(e.key==='ArrowRight'){e.preventDefault();stepLb(1)}
+  else if(frame.classList.contains('is-tall')&&(e.key==='ArrowUp'||e.key==='ArrowDown')){
+   e.preventDefault();stopPan();
+   frame.scrollBy({top:e.key==='ArrowUp'?-160:160,behavior:'smooth'});
+  }
+ });
+ let sx=0,sy=0;
+ const st=q(dlg,'.lb-stage');
+ st.addEventListener('touchstart',e=>{if(e.touches.length===1){sx=e.touches[0].clientX;sy=e.touches[0].clientY}},{passive:true});
+ st.addEventListener('touchend',e=>{if(!sx||e.changedTouches.length!==1)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=0;sy=0;if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.3)stepLb(dx<0?1:-1)},{passive:true});
+}
 d.querySelectorAll('[data-era-filter]').forEach(b=>b.addEventListener('click',()=>{const era=b.dataset.eraFilter;
  d.querySelectorAll('[data-era-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
  d.querySelectorAll('.tl-item').forEach(li=>{li.hidden=!(era==='all'||li.dataset.era===era)})}));
@@ -570,9 +748,9 @@ def page_old_armis():
   {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
   {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world", e_cap="oa:ATLAS_CAPTION")}
   <nav class="faction-nav reveal" aria-label="Factions">{fac_nav}</nav>
-  {factions}
+  <div data-gallery="Known World">{factions}</div>
   {divider("peoples", "Peoples of the Age", "who you might be, and who you will meet", LAUREL)}
-  <div class="grid g3 peoples">{peoples}</div>
+  <div class="grid g3 peoples" data-gallery="Peoples of the Age">{peoples}</div>
 </div>
 <section class="band" id="weave">
   <div class="wrap">
@@ -586,12 +764,12 @@ def page_old_armis():
 <div class="wrap">
   {divider("gods", "The Gods", "Three great, Ten lesser, one city each", LAUREL)}
   <div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead"{ed("oa:GODS_INTRO")}>{OA.GODS_INTRO}</p></div>
-  <div class="three">{three}</div>
-  <div class="ten">{ten}</div>
+  <div data-gallery="The Gods"><div class="three">{three}</div>
+  <div class="ten">{ten}</div></div>
   <h3 class="subhead reveal">Voyage-Rites, the heart of the faith</h3>
   <div class="rites">{rites}</div>
   {divider("designs", "Designs in Motion", "the work waiting for those willing to sail", LAUREL)}
-  <ol class="hooks g3">{hooks}</ol>
+  <ol class="hooks g3" data-gallery="Designs in Motion">{hooks}</ol>
   {divider("chronicle", "What Every Citizen Knows", "the story the Empire tells about itself", LAUREL)}
   <ol class="frieze">{chron}</ol>
   <p class="closing reveal"{ed("oa:CLOSING")}>{OA.CLOSING}</p>
@@ -640,9 +818,9 @@ def page_shattered_crown():
     {medallion("sc_medal", "A ruined tower on a green hill", "reveal")}
   </section>
   {divider("realm", "The Realm", "Ezaro, and the cities everyone is watching", CROWN)}
-  <div class="grid g3 realm">{realm}</div>
+  <div class="grid g3 realm" data-gallery="The Realm">{realm}</div>
   {divider("frontier", "The Northern Frontier", "where the story begins", CROWN)}
-  <div class="grid g3 frontier">{frontier}</div>
+  <div class="grid g3 frontier" data-gallery="The Northern Frontier">{frontier}</div>
   {divider("legend", "The Legend of the Crown", "what every Aldari child is told", CROWN)}
   <section class="legend">
     <figure class="legend-fig framed reveal"><div class="pic-in">{pic("sc_roderic" if "sc_roderic" in META else "sc_legend", "Travellers resting around a campfire in the snow", "(min-width:960px) 45vw, 100vw")}</div></figure>
@@ -806,10 +984,10 @@ def page_brightvale():
   {divider("", "Chapters", "where to begin")}
   <nav class="chapters" aria-label="Chapters">{chap}</nav>
   {divider("world", "The World", "who you are, and what this is")}
-  <div class="wrows">{world_cols}</div>
+  <div class="wrows" data-gallery="The World">{world_cols}</div>
   {divider("vale", "The Vale", "the last confirmed safe habitation in the known world")}
   {atlas("bv_map", "The Vale, its roads, and the edge of the Wastes", "Map of Brightvale")}
-  <div class="grid g3 places">{places}</div>
+  <div class="grid g3 places" data-gallery="The Vale">{places}</div>
 </div>
 <section class="umbra-band" id="umbra">
   <div class="umbra-bg">{pic("bv_umbra", "", "100vw")}</div>
@@ -824,7 +1002,7 @@ def page_brightvale():
       <ol class="stages">{stages}</ol>
     </div>
     <p class="micro beasts-label reveal">What walks there &middot; scroll &rarr;</p>
-    <div class="beasts" tabindex="0" aria-label="Gallery of Umbra-touched creatures">{beasts}</div>
+    <div class="beasts" tabindex="0" data-gallery="What Walks There" aria-label="Gallery of Umbra-touched creatures">{beasts}</div>
     <blockquote class="quote reveal"><p>&ldquo;The Scholars talk of the Umbra as a darkness to be feared. We know it as a beast to be bled.&rdquo;</p><cite>First Slayer Makjar One-Eyed</cite></blockquote>
   </div>
 </section>
@@ -832,12 +1010,12 @@ def page_brightvale():
   {divider("venturer", "Building a Venturer", "five steps, take them in order, or don't")}
   <p class="lead reveal">Before you choose what your character can do, decide who they are.</p>
   <h3 class="step reveal"><span class="micro">Step 1</span> Heritage: your ancestry and your community</h3>
-  <div class="grid g3 ancestries">{ancestries}</div>
+  <div class="grid g3 ancestries" data-gallery="Ancestries">{ancestries}</div>
   <div class="communities">{communities}</div>
   <h3 class="step reveal"><span class="micro">Step 2</span> Nobility &amp; standing</h3>
   <div class="standings">{standings}</div>
   <h3 class="step reveal" id="guilds"><span class="micro">Step 3</span> Your guild</h3>
-  <div class="grid g3 guilds">{guilds}</div>
+  <div class="grid g3 guilds" data-gallery="The Guilds">{guilds}</div>
   <h3 class="step reveal"><span class="micro">Step 4</span> Your class, and the guilds that take it</h3>
   {classes}
   <h3 class="step reveal"><span class="micro">Step 5</span> Putting it together</h3>
@@ -1036,11 +1214,37 @@ body.editing .card:hover .pic img,body.editing .card:hover .pic-in img,body.edit
 .atlas figcaption .micro{color:#d9c79e;margin:0}
 .atlas-cap{font-family:var(--display);font-size:clamp(1.05rem,.9rem + .6vw,1.45rem)}
 .atlas-hint{margin-left:auto;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
-dialog#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;color:#fff}
-dialog#lightbox::backdrop{background:rgba(5,5,8,.9)}
-dialog#lightbox img{max-width:96vw;max-height:82vh;margin:auto;object-fit:contain;border-radius:8px}
-dialog#lightbox .micro{text-align:center;color:#bbb;margin-top:6px}
-dialog#lightbox .lb-cap{text-align:center;color:#eee;font-style:italic;margin:10px 0 0}
+dialog#lightbox{border:0;padding:10px 14px;background:transparent;width:min(1320px,98vw);max-width:98vw;max-height:98vh;color:#f0e9db;overflow:visible}
+dialog#lightbox::backdrop{background:rgba(5,5,8,.92)}
+.lb-shell{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;max-height:calc(98vh - 20px)}
+.lb-close{position:fixed;top:14px;right:18px;z-index:6;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(10,10,14,.55);color:#ddd;font-size:1.45rem;line-height:1;display:grid;place-items:center;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.lb-close:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff}
+.lb-stage{position:relative;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(8px,1.6vw,20px)}
+.lb-frame{display:grid;place-items:center;min-width:0}
+.lb-frame img{max-width:100%;max-height:78vh;width:auto;height:auto;object-fit:contain;border-radius:6px}
+dialog#lightbox.lb-compact .lb-frame img{max-height:84vh}
+.lb-frame.is-tall{display:block;width:min(860px,82vw);height:min(76vh,760px);margin-inline:auto;overflow-y:auto;overflow-x:hidden;border-radius:6px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.32) transparent}
+dialog#lightbox.lb-compact .lb-frame.is-tall{height:min(82vh,820px)}
+.lb-frame.is-tall img{width:100%;height:auto;max-height:none;border-radius:0}
+.lb-nav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(10,10,14,.5);color:#e6dfd0;font-size:1.9rem;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0 0 3px;transition:background .18s,border-color .18s,color .18s}
+.lb-nav:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.55);color:#fff}
+.lb-nav[hidden]{visibility:hidden;pointer-events:none;display:grid}
+.lb-info{width:min(1080px,94vw);max-height:20vh;overflow-y:auto;text-align:center;padding:2px 8px 0;background:transparent;border:0;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.28) transparent}
+.lb-meta{color:#bfb8aa;margin:0 0 2px;font-size:.62rem;letter-spacing:.2em}
+.lb-cap{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.1rem,1rem + .45vw,1.35rem);color:#f4eee0;margin:0;text-transform:none;letter-spacing:.01em}
+.lb-sub{font-family:var(--sans);font-size:.64rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#c9b892;margin:2px 0 0}
+.lb-body{margin:5px auto 0;max-width:100ch;text-align:center;color:#d6d0c4;font-size:clamp(.95rem,.92rem + .16vw,1.03rem);line-height:1.45}
+.lb-body p{margin:0 0 .45em}.lb-body p:last-child{margin-bottom:0}
+.lb-body strong{color:#f5efe0}.lb-body .micro{color:#c9b892;margin-right:6px}
+.lb-hint{text-align:center;color:#8e8980;margin:6px 0 0;font-size:.6rem;letter-spacing:.16em}
+@media (max-width:680px){
+ .lb-stage{grid-template-columns:1fr}
+ .lb-nav{position:absolute;top:50%;translate:0 -50%;z-index:4;width:38px;height:38px;font-size:1.6rem;background:rgba(10,10,14,.68)}
+ .lb-prev{left:6px}.lb-next{right:6px}
+ .lb-frame img{max-height:66vh}
+ .lb-frame.is-tall{width:100%;height:62vh}
+ .lb-info{max-height:26vh}
+}
 .zoomable{cursor:zoom-in}
 
 /* footer */

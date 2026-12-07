@@ -79,11 +79,37 @@ body.editing .card:hover .pic img,body.editing .card:hover .pic-in img,body.edit
 .atlas figcaption .micro{color:#d9c79e;margin:0}
 .atlas-cap{font-family:var(--display);font-size:clamp(1.05rem,.9rem + .6vw,1.45rem)}
 .atlas-hint{margin-left:auto;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
-dialog#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;color:#fff}
-dialog#lightbox::backdrop{background:rgba(5,5,8,.9)}
-dialog#lightbox img{max-width:96vw;max-height:82vh;margin:auto;object-fit:contain;border-radius:8px}
-dialog#lightbox .micro{text-align:center;color:#bbb;margin-top:6px}
-dialog#lightbox .lb-cap{text-align:center;color:#eee;font-style:italic;margin:10px 0 0}
+dialog#lightbox{border:0;padding:10px 14px;background:transparent;width:min(1320px,98vw);max-width:98vw;max-height:98vh;color:#f0e9db;overflow:visible}
+dialog#lightbox::backdrop{background:rgba(5,5,8,.92)}
+.lb-shell{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;max-height:calc(98vh - 20px)}
+.lb-close{position:fixed;top:14px;right:18px;z-index:6;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(10,10,14,.55);color:#ddd;font-size:1.45rem;line-height:1;display:grid;place-items:center;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
+.lb-close:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff}
+.lb-stage{position:relative;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(8px,1.6vw,20px)}
+.lb-frame{display:grid;place-items:center;min-width:0}
+.lb-frame img{max-width:100%;max-height:78vh;width:auto;height:auto;object-fit:contain;border-radius:6px}
+dialog#lightbox.lb-compact .lb-frame img{max-height:84vh}
+.lb-frame.is-tall{display:block;width:min(860px,82vw);height:min(76vh,760px);margin-inline:auto;overflow-y:auto;overflow-x:hidden;border-radius:6px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.32) transparent}
+dialog#lightbox.lb-compact .lb-frame.is-tall{height:min(82vh,820px)}
+.lb-frame.is-tall img{width:100%;height:auto;max-height:none;border-radius:0}
+.lb-nav{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(10,10,14,.5);color:#e6dfd0;font-size:1.9rem;line-height:1;display:grid;place-items:center;cursor:pointer;padding:0 0 3px;transition:background .18s,border-color .18s,color .18s}
+.lb-nav:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.55);color:#fff}
+.lb-nav[hidden]{visibility:hidden;pointer-events:none;display:grid}
+.lb-info{width:min(1080px,94vw);max-height:20vh;overflow-y:auto;text-align:center;padding:2px 8px 0;background:transparent;border:0;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.28) transparent}
+.lb-meta{color:#bfb8aa;margin:0 0 2px;font-size:.62rem;letter-spacing:.2em}
+.lb-cap{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.1rem,1rem + .45vw,1.35rem);color:#f4eee0;margin:0;text-transform:none;letter-spacing:.01em}
+.lb-sub{font-family:var(--sans);font-size:.64rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#c9b892;margin:2px 0 0}
+.lb-body{margin:5px auto 0;max-width:100ch;text-align:center;color:#d6d0c4;font-size:clamp(.95rem,.92rem + .16vw,1.03rem);line-height:1.45}
+.lb-body p{margin:0 0 .45em}.lb-body p:last-child{margin-bottom:0}
+.lb-body strong{color:#f5efe0}.lb-body .micro{color:#c9b892;margin-right:6px}
+.lb-hint{text-align:center;color:#8e8980;margin:6px 0 0;font-size:.6rem;letter-spacing:.16em}
+@media (max-width:680px){
+ .lb-stage{grid-template-columns:1fr}
+ .lb-nav{position:absolute;top:50%;translate:0 -50%;z-index:4;width:38px;height:38px;font-size:1.6rem;background:rgba(10,10,14,.68)}
+ .lb-prev{left:6px}.lb-next{right:6px}
+ .lb-frame img{max-height:66vh}
+ .lb-frame.is-tall{width:100%;height:62vh}
+ .lb-info{max-height:26vh}
+}
 .zoomable{cursor:zoom-in}
 
 /* footer */
