@@ -10,22 +10,23 @@ then run `python website/build.py`. The builder picks the file up automatically:
 **replaces** an existing image (marked *replaces*) or **fills a new slot** that stays hidden until
 its art exists (marked *new slot*). No code changes needed.
 
-Every prompt is self-contained, so they can all be generated in parallel. Append the
-style block below to every prompt. None of them contains text or lettering.
+Every prompt is self-contained, so they can all be generated in parallel. Each world has its own
+artstyle block below—append that world's style block (and matching Location or Peoples addendum)
+to every prompt in its section. None of them contains text or lettering.
 
-## Style (append to every prompt)
+## Style — Old Armis (& current Shattered Crown): *Frieren* Matte Gouache (append to Old Armis & Shattered Crown prompts)
 
 > Lineless opaque matte gouache anime background painting (Japanese prestige TV anime background art, Madhouse / Studio Easter aesthetic, *Frieren: Beyond Journey's End* moodshots). Full-bleed edge-to-edge widescreen frame—no ink outlines, no pen linework, no watercolour paper texture, no comic hatching, no storybook line art, no 3D/CGI look, no white margins or borders. Forms are sculpted purely from clean painted planes of natural light and cool blue-grey/slate shadows, with crisp grounded architectural perspective, broad painterly foliage dabs, soft volumetric valley mist, and subtle anime sunlight bloom/halation along the horizon. Crisp natural daylight (or authentic overcast, snowfall, or low sunset where called for): bright pale cerulean sky fading to luminous pale aqua-cream at the horizon; deep cool pine greens in foreground shadows, sunlit olive-sage in the midground, and cool misty teal-blue atmospheric perspective across distant ridges. Quiet, grounded, lived-in historical realism. Strictly no text, no Japanese characters, no vertical title cards, no letters, no words, no numbers, no signage, no watermark, no signature, no logo.
 
 ### Location illustrations (addendum for places & landscapes)
 
-Applies to: `card_sc`, `oa_zergas`, `oa_lyx`, `oa_reef`, `oa_venagillium`, `oa_hoplonesos`, `oa_asimo`, `oa_aelunos`, `oa_zir_coast`, `sc_thornfield`, `sc_krieghorn`, `sc_woods`, `sc_mountains`, `sc_pass`, `sc_alder`, `sc_lyx`, `sc_castle`, `bv_w1`.
+Applies to: `card_sc`, `oa_zergas`, `oa_lyx`, `oa_reef`, `oa_venagillium`, `oa_hoplonesos`, `oa_asimo`, `oa_aelunos`, `oa_zir_coast`, `sc_thornfield`, `sc_krieghorn`, `sc_woods`, `sc_mountains`, `sc_pass`, `sc_alder`, `sc_lyx`, `sc_castle`.
 
 > Grounded natural hillside or elevated cliffside vantage point (never an artificial toy-like isometric diorama): anchor the lower or side foreground with dark shadowed natural foliage, grass, stone walls, or boulders opening out onto massive, realistic human geography. Settlements must look genuinely lived-in and properly scaled—dozens to hundreds of tightly packed vernacular roofs following real terrain contours, stone walls hugging ridges and river cliffs, arched stone bridges, dirt cart roads, hedged patchwork farmland, orchards, grazing pastures, timber fences, outlying farmsteads, and distant forests or mountains receding into cool atmospheric haze.
 
 ### Peoples, scenes & ancestry illustrations (addendum for non-locations)
 
-Applies to all character, ancestry, and group entries (`oa_elves`, `oa_anhiseret_people`, `oa_aldari`, `sc_roderic`, `bv_w2`, `bv_w3`, `bv_anc_*`, `bv_chron2`).
+Applies to all Old Armis & Shattered Crown character and group entries (`oa_elves`, `oa_anhiseret_people`, `oa_aldari`, `sc_roderic`).
 
 > Avoid close-up RPG hero portraits, dramatic posing, ornate protagonist gear, or hyper-detailed faces staring at the camera. Instead compose as a quiet, candid environmental wide or medium-wide shot showing understated, anonymous, representative everyday folk (a solitary figure or small group of 2–4 ordinary people seen from three-quarter distance, side profile, or mid-distance going about daily life), rendered with simple, restrained anime cel/matte shading seamlessly scaled inside their richly painted homeland, architecture, and landscape so their culture and environment define the people. Keep the focal figures centred in the middle third so cards crop cleanly.
 
@@ -61,18 +62,38 @@ Applies to all character, ancestry, and group entries (`oa_elves`, `oa_anhiseret
 
 ## Brightvale
 
+### Style — Brightvale: Loose Dark Oil & Dungeon Synth (append to every Brightvale prompt)
+
+> Loose, moody dark-fantasy oil painting in the spirit of classic Dungeon Synth cover art and Souls-like mood sketches. Broad impasto brushstrokes, rough painterly texture, soft lost edges, heavy fog and deep shadow that obscure fine details—never hyper-detailed, never crisp photorealistic CGI, never anime or ink outlines. Full-bleed edge-to-edge frame, no borders. Muted dark palette of charcoal black, cold slate grey, bruised twilight violet, ash mist, and dark moss, with rare warm ember-gold firelight or pale eerie luminescence as the sole focal glow. Minimal, atmospheric, vast and haunting. No text, no letters, no signatures, no watermarks.
+
+#### Brightvale Locations addendum
+
+> Vast monumental scale with tiny silhouetted figures to show immensity; heavy mist and darkness swallow distant shapes into simple evocative silhouettes.
+
+#### Brightvale Peoples, Ancestries & Guilds addendum
+
+> Never close-up hero portraits or detailed faces looking at the camera. Small, anonymous cloaked or armored figures seen from mid-distance or behind, simplified into painterly silhouettes sculpted by dim firelight or mist inside a vast dark setting, centred in the middle third.
+
 | File | Aspect | Used for | Prompt |
 |---|---|---|---|
-| `bv_w1` | 4:3 | "The World" row, *replaces* | A high mountain plateau seen from its edge: a white city with a towering pillar of holy fire at its heart, farmland and villages around it, and far below the cliffs a sea of clinging liquid darkness swallowing ruined lowlands |
-| `bv_w2` | 4:3 | "Who You Are" row, *replaces* | A party of five mismatched adventurers (human, elf, dwarf, orc, horned infernis) descending a steep stone stair from a fortress gate into misty, darkened wasteland, packs and lanterns, determined |
-| `bv_w3` | 4:3 | "The Tone" row, *replaces* | Weary townsfolk and venturers sharing food and laughter around a fire in a narrow street, a distant pillar of golden light above the rooftops, dark sky, warmth against the cold |
-| `bv_anc_humankind` | 16:9 | Ancestry card, *new slot* | Portrait of a human noble scholar in faded imperial finery, house signet ring, candlelit study full of family records, ambitious, proud |
-| `bv_anc_elves` | 16:9 | Ancestry card, *new slot* | Portrait of a long-lived elf in a half-hidden forest sanctuary veiled by glamour, standing stones behind, precise and melancholy, mourning a lost otherworld |
-| `bv_anc_dwarvenkind` | 16:9 | Ancestry card, *new slot* | Portrait of a dwarf rune-keeper in a mountain forge, holding a crystal-shard blade that glows faintly, carved runes of ships and the sea on the walls, longing for a home across the water |
-| `bv_anc_halflings` | 16:9 | Ancestry card, *new slot* | Portrait of a halfling farmer-storyteller in golden fields at dusk, telling a tale to children, faint fae lights in the wheat |
-| `bv_anc_orcenfolk` | 16:9 | Ancestry card, *replaces the current orc art* | Portrait of an orcen horse-steward and blade-artist, lacquered armour, sitting beside horses on a windswept plateau, serene, a katana-like sword across the knees |
-| `bv_anc_infernis` | 16:9 | Ancestry card, *new slot* | Portrait of two infernis siblings, one red-skinned with neat horns and formal dress, one grey-blue-skinned with dark curling horns, standing together in a candlelit temple |
-| `bv_chron2` | 3:4 | "The Chronicle" chapter arch, *replaces* | A faded painted tapestry of four centuries: a man ascending into a pillar of fire, a civil war in burning streets, a king walking into a great pyre, a council of seven seated beneath the light |
+| `bv_aeldenbarrow` | 4:5 | Aeldenbarrows card, *replaces* | An ancient, living elven grove-town hidden deep inside a dark, mist-filled old forest: ornate slender pale-stone towers, graceful carved arches, and lanterns glowing warmly among colossal ancient trees, veiled in hushed twilight mist and faint pale drifting forest lights—alive, mysterious, and hauntingly beautiful rather than ruined |
+| `bv_medsen` | 4:5 | Medsen card, *replaces* | A towering gothic mountain city climbing steeply up a dark crag into stormy twilight clouds: pale jagged cathedral spires at the summit crowned by a single blinding pillar of golden fire scattering embers into the dark sky, tiers of dark stone halls below, and huddled lantern-lit rooftops fading into cold valley fog at the base |
+| `bv_hvergi` | 4:5 | Hvergi card, *replaces* | Deep inside a colossal subterranean dwarven mountain cavern: impossibly tall carved stone pillars rising into pitch-black darkness, narrow arched stone bridges spanning a bottomless misty chasm with tiny lantern-bearing figures crossing, lit by glowing clusters of pale luminous crystals along the cavern walls and faint orange forge light far below |
+| `bv_emberguard` | 16:10 | The Emberguard guild card, *replaces* | A tight line of dark-armored soldiers in battered iron plate and tattered dark crimson cloaks holding a crumbling stone wall and bridge at the edge of a towering black cliff fortress, shields and spears braced against a rising wall of ink-black fog, lit only by a single roaring iron brazier and faint silver-gold glow on their gauntlets |
+| `bv_slayers` | 16:10 | The Slayers guild card, *replaces* | Inside a dark rocky mountain gorge under bruised storm clouds: a colossal, monstrous pale-skinned giant with broken iron chains dangling from its wrist and a massive stone hammer looming right of center in swirling mist, while four small dark-clad hunters close in around it—an archer drawing a bow in the left foreground, a swordsman charging with a curved blade from the lower right, and two tiny figures darting through the fog at its feet |
+| `bv_explorers` | 16:10 | The Explorers' Guild card, *replaces* | Seen from behind on a rocky, windswept highland ridge: four or five small heavily-packed cloaked scouts with staffs and tiny glowing lanterns walking single-file along a winding dirt path across a vast bleak dark-moss moorland toward a towering, jagged ruined stone spire rising out of cold valley mist on a distant crag beneath brooding twilight storm clouds |
+| `bv_academy` | 16:10 | The Aetherweaver Academy guild card, *replaces* | Inside a towering, shadowy vaulted gothic stone study chamber: a massive circular stained-glass rose window glowing softly in cold cobalt-blue and violet light high on the far wall above narrow pointed arches overlooking misty dark peaks, shadowed wooden shelves of books and glass vessels flanking the room, and a lone robed scholar centred at a heavy wooden worktable beside softly glowing pale-blue alchemical flasks and a single flickering candle |
+| `bv_aurore` | 4:5 | Aurore & the Aetherweaver Academy card, *replaces* | Framed by dark gnarled trees and rocky crags in the lower foreground, looking up at a grand, weathered grey-and-cobalt-stone domed gothic academy with slender spires, tall arched facades, and tarnished-gold domes built into a sheer misty mountain peak; a few tall arched doorways and windows glow faintly with warm amber light, while faint ghostly pale-blue and violet aurora ribbons drift across the dark stormy twilight sky behind the peaks |
+| `bv_anc_humankind` | 16:9 | Humankind ancestry card, *replaces* | Inside a cavernous, shadowy gothic hall with towering stone pillars and faded dark crimson banners: two or three cloaked nobles gathered at a long wooden table lit by a single cluster of candles, poring over old scrolls beneath tall dim grey windows |
+| `bv_anc_elves` | 16:9 | Elves ancestry card, *replaces* | Inside a quiet, mist-shrouded ancient forest sanctuary of carved pale stone arches and mossy standing stones: two tall cloaked elves standing silently in soft shafts of pale twilight mist, faint pale-gold lights drifting around them, solemn and otherworldly |
+| `bv_anc_dwarvenkind` | 16:9 | Dwarvenkind ancestry card, *replaces* | Inside a vast, pitch-dark subterranean stone forge hall carved with faint reliefs of ancient ships: two broad bearded dwarven smiths beside an anvil tempering a pale glowing crystal-steel blade that throws cold ice-gold light across the smoky darkness |
+| `bv_anc_halflings` | 16:9 | Halflings ancestry card, *replaces* | On a misty twilight hillside of dark autumn wheat and low turf-roofed burrow cottages beneath a bruised violet sky: a small group of cloaked halfling villagers and children gathered quietly around a warm glowing hearth-fire while tiny pale-gold lights drift softly over the shadowed fields |
+| `bv_anc_orcenfolk` | 16:9 | Orcenfolk ancestry card, *replaces* | On a bleak, fog-swept highland moor under brooding dark storm clouds with a ruined watchtower far behind: two tall weathered orc warriors in dark lamellar armor and wind-blown cloaks standing calmly beside two dark mountain horses, a curved sword resting at the hip |
+| `bv_anc_infernis` | 16:9 | Infernis ancestry card, *replaces* | Inside a vast, incense-hazed gothic stone cloister drowned in deep shadow: two tall horned figures standing side by side by flickering candlelight—one red-skinned in austere dark robes, one pale grey-blue-skinned with dark curling horns in a heavy weathered coat |
+| `bv_w2` | 4:3 | "Who You Are" row, *replaces* | Five small cloaked travelers (human, elf, dwarf, orc, and horned figure) seen from behind descending a steep wet stone staircase cut into a sheer black cliff below a towering dark fortress gate, carrying two tiny glowing amber lanterns down into a bottomless sea of swirling violet-black mist and drowned ruins |
+| `bv_w3` | 4:3 | "The Tone" row, *replaces* | In a narrow, wet dark-stone alley at night surrounded by looming shadows and mist: a small huddle of weary cloaked travelers and townsfolk sharing warm bowls and quiet laughter around a glowing iron brazier, while far above the dark rooftops a distant pillar of golden fire glows against a stormy night sky |
+| `bv_w1` | 4:3 | "The World" row, *replaces* | Seen from a dark rocky cliff edge under stormy clouds: a high mountain plateau holding a pale gothic citadel crowned by a tall pillar of golden fire with tiny farms clinging around it, while far below the sheer precipice an endless sea of ink-black mist swallows drowned ruins |
+| `bv_chron2` | 3:4 | "The Chronicle" chapter arch, *replaces* | A dark, smoke-aged painted gothic mural in muted crimson, ash grey, black, and tarnished gold divided by a single rising pillar of golden fire: a robed figure ascending into the flame, shadowed soldiers fighting in burning streets, a crowned king stepping into a pyre, and seven hooded figures seated below |
 
 ---
 

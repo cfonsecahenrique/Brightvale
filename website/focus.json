@@ -1,42 +1,12 @@
 {
-  "bv_academy": {
-    "pos": "49.2% 61.1%"
-  },
-  "bv_aeldenbarrow": {
-    "pos": "60.6% 41%"
-  },
-  "bv_anc_dwarvenkind": {
-    "pos": "47.5% 50%"
-  },
-  "bv_anc_halflings": {
-    "pos": "77.6% 47.8%"
-  },
-  "bv_anc_humankind": {
-    "pos": "76.8% 47.4%"
-  },
-  "bv_anc_infernis": {
-    "pos": "66.7% 48.7%"
-  },
-  "bv_anc_orcenfolk": {
-    "pos": "69.8% 48.5%"
-  },
   "bv_aurore": {
     "pos": "36.6% 40.1%"
   },
   "bv_emberfort": {
     "pos": "60% 0%"
   },
-  "bv_emberguard": {
-    "pos": "52.8% 27.8%"
-  },
-  "bv_explorers": {
-    "pos": "45.5% 62.5%"
-  },
   "bv_hearthlands": {
     "pos": "63.1% 27.1%"
-  },
-  "bv_hvergi": {
-    "pos": "45% 37%"
   },
   "bv_m1": {
     "pos": "41.6% 4.5%"
@@ -89,12 +59,6 @@
   "oa_atir": {
     "pos": "0% 20.7%"
   },
-  "oa_bv_anc_halflings": {
-    "pos": "95.2% 25.3%"
-  },
-  "oa_bv_anc_orcenfolk": {
-    "pos": "77.8% 23.6%"
-  },
   "oa_elves": {
     "pos": "100% 23.9%"
   },
@@ -131,6 +95,9 @@
   "oa_god_thespis": {
     "pos": "55.4% 36.4%"
   },
+  "oa_halflings": {
+    "pos": "95.2% 25.3%"
+  },
   "oa_himilkos": {
     "pos": "34.1% 28%"
   },
@@ -145,6 +112,9 @@
   },
   "oa_old_forest": {
     "pos": "0% 29.5%"
+  },
+  "oa_orcenfolk": {
+    "pos": "77.8% 23.6%"
   },
   "oa_orierba": {
     "pos": "87.7% 46.1%"

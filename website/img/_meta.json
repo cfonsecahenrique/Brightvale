@@ -885,14 +885,15 @@
   "h": 1104
  },
  "bv_medsen": {
-  "src": "Assets/images/medsen 2.png",
-  "mtime": 1776688983.359501,
+  "src": "Assets/ui/library/web/bv_medsen.jpg",
+  "mtime": 1796646601.6504116,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 1200
+  "w": 1600,
+  "h": 1986
  },
  "bv_aurore": {
   "src": "Assets/images/Aurore.png",
@@ -905,24 +906,26 @@
   "h": 427
  },
  "bv_hvergi": {
-  "src": "Assets/images/Hvergi.jpg",
-  "mtime": 1777200846.397381,
+  "src": "Assets/ui/library/web/bv_hvergi.jpg",
+  "mtime": 1796646601.8509028,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 523
+  "w": 1600,
+  "h": 1986
  },
  "bv_aeldenbarrow": {
-  "src": "Assets/images/aeldenbarrow.png",
-  "mtime": 1795774503.703536,
+  "src": "Assets/ui/library/web/bv_aeldenbarrow.jpg",
+  "mtime": 1796642916.111014,
   "ws": [
    480,
-   960
+   960,
+   1258
   ],
-  "w": 960,
-  "h": 480
+  "w": 1258,
+  "h": 2000
  },
  "bv_emberfort": {
   "src": "Assets/images/emberfort.jpg",
@@ -965,44 +968,48 @@
   "h": 973
  },
  "bv_emberguard": {
-  "src": "Assets/images/emberguard.png",
-  "mtime": 1777115663.4892771,
+  "src": "Assets/ui/library/web/bv_emberguard.jpg",
+  "mtime": 1796646601.4448438,
   "ws": [
    480,
-   674
+   960,
+   1600
   ],
-  "w": 674,
-  "h": 1198
+  "w": 1600,
+  "h": 893
  },
  "bv_slayers": {
-  "src": "Assets/images/slayers.png",
-  "mtime": 1777118391.8210273,
+  "src": "Assets/ui/library/web/bv_slayers.jpg",
+  "mtime": 1796648347.3473935,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 652
+  "w": 1600,
+  "h": 893
  },
  "bv_explorers": {
-  "src": "Assets/images/explorers.png",
-  "mtime": 1777115816.2852507,
+  "src": "Assets/ui/library/web/bv_explorers.jpg",
+  "mtime": 1796648347.6718485,
   "ws": [
    480,
-   736
+   960,
+   1600
   ],
-  "w": 736,
-  "h": 1104
+  "w": 1600,
+  "h": 893
  },
  "bv_academy": {
-  "src": "Assets/images/aetherweaver academy.png",
-  "mtime": 1777118440.0544631,
+  "src": "Assets/ui/library/web/bv_academy.jpg",
+  "mtime": 1796648347.4955814,
   "ws": [
    480,
-   626
+   960,
+   1600
   ],
-  "w": 626,
-  "h": 626
+  "w": 1600,
+  "h": 893
  },
  "bv_umbra": {
   "src": "Assets/ui/library/brightvale/umbra monsters (3).jpg",
@@ -1047,23 +1054,25 @@
  },
  "bv_w2": {
   "src": "Assets/ui/library/web/bv_w2.jpg",
-  "mtime": 1796504873.860011,
+  "mtime": 1796646600.1454287,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 717
+  "w": 1600,
+  "h": 1194
  },
  "bv_w3": {
-  "src": "Assets/ui/library/brightvale/Gemini_Generated_Image_mogmtxmogmtxmogm.jpg",
-  "mtime": 1795774503.7741804,
+  "src": "Assets/ui/library/web/bv_w3.jpg",
+  "mtime": 1796646600.3271308,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 1431
+  "w": 1600,
+  "h": 1194
  },
  "bv_chron2": {
   "src": "Assets/ui/library/brightvale/Gemini_Generated_Image_nluaconluaconlua.jpg",
@@ -1197,63 +1206,69 @@
  },
  "bv_anc_dwarvenkind": {
   "src": "Assets/ui/library/web/bv_anc_dwarvenkind.jpg",
-  "mtime": 1796508821.3883705,
+  "mtime": 1796646600.9539578,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "bv_anc_elves": {
   "src": "Assets/ui/library/web/bv_anc_elves.jpg",
-  "mtime": 1796508820.7405846,
+  "mtime": 1796646601.1100256,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "bv_anc_halflings": {
   "src": "Assets/ui/library/web/bv_anc_halflings.jpg",
-  "mtime": 1796508821.2311513,
+  "mtime": 1796646600.8040674,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "bv_anc_humankind": {
   "src": "Assets/ui/library/web/bv_anc_humankind.jpg",
-  "mtime": 1796508821.5462599,
+  "mtime": 1796646601.2883823,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "bv_anc_infernis": {
   "src": "Assets/ui/library/web/bv_anc_infernis.jpg",
-  "mtime": 1796508820.9134848,
+  "mtime": 1796646600.487186,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "bv_anc_orcenfolk": {
   "src": "Assets/ui/library/web/bv_anc_orcenfolk.jpg",
-  "mtime": 1796508821.0671773,
+  "mtime": 1796646600.646711,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 536
+  "w": 1600,
+  "h": 893
  },
  "oa_elves": {
   "src": "Assets/ui/library/web/oa_elves.jpg",
@@ -1395,6 +1410,28 @@
   ],
   "w": 960,
   "h": 1192
+ },
+ "oa_halflings": {
+  "src": "Assets/ui/library/web/oa_halflings.jpg",
+  "mtime": 1796508821.2311513,
+  "ws": [
+   480,
+   960,
+   1600
+  ],
+  "w": 1600,
+  "h": 893
+ },
+ "oa_orcenfolk": {
+  "src": "Assets/ui/library/web/oa_orcenfolk.jpg",
+  "mtime": 1796508821.0671773,
+  "ws": [
+   480,
+   960,
+   1600
+  ],
+  "w": 1600,
+  "h": 893
  },
  "sc_roderic": {
   "src": "Assets/ui/library/web/sc_roderic.jpg",
