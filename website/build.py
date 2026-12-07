@@ -58,7 +58,7 @@ IMAGES = {
     # Old Armis
     "oa_hero": OAL + "old armis illustration.jpg",
     "oa_medal": OAL + "Old Armis 2.jpg",
-    "oa_armis_caen": OAL + "Armisian Empire cities.jpg",
+    "oa_armis_caen": AI + "Old Armis.webp",
     "oa_pattis": OAL + "pattis.jpg",
     "oa_himilkos": OAL + "Himilkos.jpg",
     "oa_lissipos": OAL + "Lissipo.jpg",
@@ -345,8 +345,8 @@ SIZES_CARD = "(min-width:1200px) 400px, (min-width:620px) 48vw, 92vw"
 
 
 def card(key, title, sub, text, cls="", alt=None):
-    p = (f'<div class="pic">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD)}</div>' if key in META
-         else f'<div class="pic blank">{svg(ROSETTE, "rose")}<span class="initial">{strip_tags(title).replace("The ", "")[0]}</span></div>')
+    p = (f'<div class="pic"><div class="pic-in">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD)}</div></div>' if key in META
+         else f'<div class="pic blank"><div class="pic-in">{svg(ROSETTE, "rose")}<span class="initial">{strip_tags(title).replace("The ", "")[0]}</span></div></div>')
     s = f'<p class="sub">{sub}</p>' if sub else ""
     return f'<article class="card reveal {cls}">{p}<div class="body"><h3>{title}</h3>{s}<p>{text}</p></div></article>'
 
@@ -479,7 +479,7 @@ def page_old_armis():
     def god_pic(n, sizes="(min-width:980px) 380px, 92vw"):
         slug = re.sub(r"[^a-z0-9]", "", html.unescape(strip_tags(n)).lower().replace("ē", "e"))
         k = "oa_god_" + slug
-        return f'<div class="god-pic">{pic(k, strip_tags(n), sizes)}</div>' if k in META else ""
+        return f'<div class="god-pic pic"><div class="pic-in">{pic(k, strip_tags(n), sizes)}</div></div>' if k in META else ""
     three = "".join(f'<article class="god great reveal">{god_pic(n)}<p class="micro">Patron of {c}</p><h3>{n}</h3><p>{d}</p></article>'
                     for n, d, c in OA.THREE)
     ten = "".join(f'<article class="god reveal">{god_pic(n, "(min-width:980px) 240px, 46vw")}<h3>{n}</h3><p>{d}</p><p class="micro">{c}</p></article>'
@@ -514,7 +514,7 @@ def page_old_armis():
   <section class="oa-who reveal">
     {medallion("oa_medal", "A circular city of canals seen from above")}
     <div class="oa-who-text"><p class="micro">This is where you come in</p><h2>Venturers of the West</h2>{who}</div>
-    <figure class="oa-portrait">{pic("oa_admiral", "An Armisian admiral holding a compass", "(min-width:960px) 260px, 50vw")}</figure>
+    <figure class="oa-portrait framed"><div class="pic-in">{pic("oa_admiral", "An Armisian admiral holding a compass", "(min-width:960px) 260px, 50vw")}</div></figure>
   </section>
   {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
   {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world")}
@@ -527,14 +527,14 @@ def page_old_armis():
   <div class="wrap">
     {divider("", "The Weave", "the engine of the golden age", SUN)}
     <div class="weave-grid">
-      <figure class="weave-fig reveal">{pic("oa_weave", "An aetherweaver channelling light before a temple", "(min-width:960px) 45vw, 100vw")}</figure>
+      <figure class="weave-fig framed reveal"><div class="pic-in">{pic("oa_weave", "An aetherweaver channelling light before a temple", "(min-width:960px) 45vw, 100vw")}</div></figure>
       <div><p class="lead reveal">{OA.WEAVE_INTRO}</p><div class="weave-items">{weave}</div></div>
     </div>
   </div>
 </section>
 <div class="wrap">
   {divider("gods", "The Gods", "Three great, Ten lesser, one city each", LAUREL)}
-  <div class="gods-intro reveal"><figure>{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</figure><p class="lead">{OA.GODS_INTRO}</p></div>
+  <div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead">{OA.GODS_INTRO}</p></div>
   <div class="three">{three}</div>
   <div class="ten">{ten}</div>
   <h3 class="subhead reveal">Voyage-Rites, the heart of the faith</h3>
@@ -591,7 +591,7 @@ def page_shattered_crown():
   <div class="grid g3 frontier">{frontier}</div>
   {divider("legend", "The Legend of the Crown", "what every Aldari child is told", CROWN)}
   <section class="legend">
-    <figure class="legend-fig reveal">{pic("sc_roderic" if "sc_roderic" in META else "sc_legend", "Travellers resting around a campfire in the snow", "(min-width:960px) 45vw, 100vw")}</figure>
+    <figure class="legend-fig framed reveal"><div class="pic-in">{pic("sc_roderic" if "sc_roderic" in META else "sc_legend", "Travellers resting around a campfire in the snow", "(min-width:960px) 45vw, 100vw")}</div></figure>
     <article class="parchment dropcap reveal">{legend}</article>
   </section>
 </div>
@@ -683,13 +683,13 @@ def page_brightvale():
 
     def ancestry(key, name, sub, lead, magic, names):
         k = f"bv_anc_{key}" if f"bv_anc_{key}" in META else ("bv_orcs" if key == "orcenfolk" else None)
-        art = f'<div class="anc-art">{pic(k, name, SIZES_CARD)}</div>' if k else ""
+        art = f'<div class="anc-art pic"><div class="pic-in">{pic(k, name, SIZES_CARD)}</div></div>' if k else ""
         return f"""<article class="card anc reveal">{art}<div class="body"><div class="anc-head"><span class="ico">{ICONS[key]}</span><div><h3>{name}</h3><p class="sub">{sub}</p></div></div>
       <p>{lead}</p><details><summary>Magic &amp; tradition</summary><p>{magic}</p><p class="names"><span class="micro">Names</span> {names}</p></details></div></article>"""
     ancestries = "".join(ancestry(*a) for a in BV.ANCESTRIES)
     communities = "".join(f'<div class="community reveal"><h4>{n}</h4><p>{d}</p></div>' for n, d in BV.COMMUNITIES)
     standings = "".join(f'<article class="standing reveal st-{k.lower()}"><h3>{n}</h3><p>{d}</p></article>' for k, n, d in BV.STANDINGS)
-    guilds = "".join(f"""<article class="card guild reveal"><div class="pic">{pic(GUILD_IMG[k], strip_tags(n), SIZES_CARD)}</div>
+    guilds = "".join(f"""<article class="card guild reveal"><div class="pic"><div class="pic-in">{pic(GUILD_IMG[k], strip_tags(n), SIZES_CARD)}</div></div>
       <div class="body"><div class="anc-head"><span class="ico">{ICONS[k]}</span><div><h3>{n}</h3><p class="sub">{s}</p></div></div><p>{b}</p>
       <p class="leader"><span class="micro">Leadership</span> {l}</p></div></article>""" for k, n, s, b, l in BV.GUILDS)
     gkeys = ["explorers", "slayers", "caretakers", "aetherweavers", "emberguard"]
@@ -815,6 +815,88 @@ STARS = ("radial-gradient(1px 1px at 12% 18%,rgba(255,240,210,.55),transparent 6
          "radial-gradient(1px 1px at 55% 30%,rgba(255,240,210,.3),transparent 60%),radial-gradient(1.2px 1.2px at 22% 82%,rgba(255,240,210,.4),transparent 60%),"
          "radial-gradient(1px 1px at 93% 90%,rgba(255,240,210,.35),transparent 60%)")
 
+
+def _svg_url(markup):
+    return 'url("data:image/svg+xml;utf8,' + re.sub(r"\s+", " ", markup).strip().replace("#", "%23") + '")'
+
+
+def _four_corners(size, inner):
+    c = size / 2
+    urls = []
+    for deg in (0, 90, 180, 270):
+        g = inner if deg == 0 else f"<g transform='rotate({deg} {c:g} {c:g})'>{inner}</g>"
+        urls.append(_svg_url(f"<svg xmlns='http://www.w3.org/2000/svg' width='{size}' height='{size}' viewBox='0 0 {size} {size}'>{g}</svg>"))
+    return f"{urls[0]} 0 0/{size}px {size}px no-repeat,{urls[1]} 100% 0/{size}px {size}px no-repeat,{urls[2]} 100% 100%/{size}px {size}px no-repeat,{urls[3]} 0 100%/{size}px {size}px no-repeat"
+
+
+def _finial_pair(w, h, inner):
+    u_top = _svg_url(f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'>{inner}</svg>")
+    u_bot = _svg_url(f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'><g transform='rotate(180 {w/2:g} {h/2:g})'>{inner}</g></svg>")
+    return f"{u_top} 50% 0/{w}px {h}px no-repeat,{u_bot} 50% 100%/{w}px {h}px no-repeat"
+
+
+OA_CORNERS = _four_corners(36, (
+    "<path d='M2 34V2h32' fill='none' stroke='#b8862f' stroke-width='2'/>"
+    "<path d='M6 28V6h22' fill='none' stroke='#b8862f' stroke-width='1.1'/>"
+    "<path d='M6 16h7v-6h-3.5v2.8h1.8' fill='none' stroke='#b8862f' stroke-width='1.1'/>"
+    "<path d='M16 6v7h-6' fill='none' stroke='#b8862f' stroke-width='1.1'/>"
+    "<path d='M2 2l6 6' stroke='#d8ae56' stroke-width='1'/>"
+    "<polygon points='6,6 9.5,4 11,6.5 8.5,9.5 6,8' fill='#b8862f'/>"
+    "<circle cx='33' cy='2' r='1.5' fill='#b8862f'/><circle cx='2' cy='33' r='1.5' fill='#b8862f'/>"
+))
+OA_CORNERS_DK = _four_corners(36, (
+    "<path d='M2 34V2h32' fill='none' stroke='#e6ba62' stroke-width='2'/>"
+    "<path d='M6 28V6h22' fill='none' stroke='#d4a24c' stroke-width='1.1'/>"
+    "<path d='M6 16h7v-6h-3.5v2.8h1.8' fill='none' stroke='#e6ba62' stroke-width='1.1'/>"
+    "<path d='M16 6v7h-6' fill='none' stroke='#e6ba62' stroke-width='1.1'/>"
+    "<path d='M2 2l6 6' stroke='#f4d286' stroke-width='1'/>"
+    "<polygon points='6,6 9.5,4 11,6.5 8.5,9.5 6,8' fill='#f0c46a'/>"
+    "<circle cx='33' cy='2' r='1.5' fill='#f0c46a'/><circle cx='2' cy='33' r='1.5' fill='#f0c46a'/>"
+))
+OA_FINIALS = _finial_pair(64, 14, (
+    "<path d='M2 7h20M42 7h20' stroke='#b8862f' stroke-width='1'/>"
+    "<polygon points='32,1 38,7 32,13 26,7' fill='#fbf6ea' stroke='#b8862f' stroke-width='1.3'/>"
+    "<polygon points='32,3.6 35.4,7 32,10.4 28.6,7' fill='#b8862f'/>"
+    "<ellipse cx='20' cy='7' rx='4' ry='1.7' fill='none' stroke='#b8862f' stroke-width='1'/>"
+    "<ellipse cx='44' cy='7' rx='4' ry='1.7' fill='none' stroke='#b8862f' stroke-width='1'/>"
+    "<circle cx='12' cy='7' r='1.3' fill='#b8862f'/><circle cx='52' cy='7' r='1.3' fill='#b8862f'/>"
+))
+OA_FINIALS_DK = _finial_pair(64, 14, (
+    "<path d='M2 7h20M42 7h20' stroke='#d4a24c' stroke-width='1'/>"
+    "<polygon points='32,1 38,7 32,13 26,7' fill='#0f3e47' stroke='#f0c46a' stroke-width='1.3'/>"
+    "<polygon points='32,3.6 35.4,7 32,10.4 28.6,7' fill='#f0c46a'/>"
+    "<ellipse cx='20' cy='7' rx='4' ry='1.7' fill='none' stroke='#e6ba62' stroke-width='1'/>"
+    "<ellipse cx='44' cy='7' rx='4' ry='1.7' fill='none' stroke='#e6ba62' stroke-width='1'/>"
+    "<circle cx='12' cy='7' r='1.3' fill='#f0c46a'/><circle cx='52' cy='7' r='1.3' fill='#f0c46a'/>"
+))
+SC_CORNERS = _four_corners(40, (
+    "<path d='M2 38V10C2 5 5 2 10 2H38' fill='none' stroke='#e0a85a' stroke-width='1.8'/>"
+    "<path d='M6 32V12C6 8.5 8.5 6 12 6H32' fill='none' stroke='#bc8133' stroke-width='1.1'/>"
+    "<path d='M6 19C12 19 16 14 14 9C12 13 9 14 6 14' fill='none' stroke='#e0a85a' stroke-width='1.15'/>"
+    "<path d='M19 6C19 12 14 16 9 14C13 12 14 9 14 6' fill='none' stroke='#e0a85a' stroke-width='1.15'/>"
+    "<polygon points='7,7 11,5 12,8 8,12 5,11' fill='#e0a85a'/>"
+    "<polygon points='38,2 34,0.6 35.5,2 34,3.4' fill='#e0a85a'/>"
+    "<polygon points='2,38 0.6,34 2,35.5 3.4,34' fill='#e0a85a'/>"
+))
+SC_FINIALS = _finial_pair(72, 16, (
+    "<path d='M2 8h22M48 8h22' stroke='#bc8133' stroke-width='1'/>"
+    "<path d='M26 11L29 4L36 9L43 4L46 11Z' fill='#122039' stroke='#e0a85a' stroke-width='1.2' stroke-linejoin='round'/>"
+    "<polygon points='36,1.5 39,8 36,14.5 33,8' fill='#e0a85a'/>"
+    "<circle cx='21' cy='8' r='1.5' fill='#e0a85a'/><circle cx='51' cy='8' r='1.5' fill='#e0a85a'/>"
+))
+BV_CORNERS = _four_corners(38, (
+    "<path d='M2 36V8Q2 2 8 2H36' fill='none' stroke='#d4b47a' stroke-width='1.6'/>"
+    "<path d='M6 30V11Q6 6 11 6H30' fill='none' stroke='#a68b5b' stroke-width='1'/>"
+    "<path d='M2 20Q12 18 18 12Q20 6 20 2' fill='none' stroke='#d4b47a' stroke-width='1.1'/>"
+    "<path d='M9 3.5C9.5 7 11 8.5 14.5 9C11 9.5 9.5 11 9 14.5C8.5 11 7 9.5 3.5 9C7 8.5 8.5 7 9 3.5Z' fill='#d4b47a'/>"
+    "<circle cx='35' cy='2' r='1.3' fill='#d4b47a'/><circle cx='2' cy='35' r='1.3' fill='#d4b47a'/>"
+))
+BV_FINIALS = _finial_pair(64, 14, (
+    "<path d='M2 7h22M40 7h22' stroke='#a68b5b' stroke-width='1'/>"
+    "<path d='M32 0.5C33 5 35 6 39.5 7C35 8 33 9 32 13.5C31 9 29 8 24.5 7C29 6 31 5 32 0.5Z' fill='#d4b47a'/>"
+    "<circle cx='18' cy='7' r='1.4' fill='#a68b5b'/><circle cx='46' cy='7' r='1.4' fill='#a68b5b'/>"
+))
+
 CSS = r"""/* Emberdawn player site. Generated by website/build.py: edit there, not here. */
 :root{--maxw:1240px;--r:22px;--gap:clamp(14px,2vw,22px);--display:"Cinzel",Georgia,serif;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Josefin Sans",system-ui,sans-serif;
  --bg:#0b0b0d;--bg-2:#121217;--panel:#17171d;--text:#e6e0d2;--text-2:#cbc4b5;--dim:#9d978a;--gold:#a68b5b;--gold-hi:#d9b56e;--line:rgba(166,139,91,.42);--link:#d9b56e;
@@ -862,10 +944,12 @@ figure{margin:0}
 /* grids & cards */
 .grid{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--min,270px)),1fr))}
 .card{background:var(--panel);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;position:relative}
-.card .pic{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--bg-2)}
-.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.card:hover .pic img{transform:scale(1.045)}
-.card .pic.blank{display:grid;place-items:center;color:var(--gold)}
+.card .pic{aspect-ratio:4/3;position:relative;background:var(--bg-2)}
+.pic-in{position:relative;width:100%;height:100%;overflow:hidden}
+.pic-in::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1}
+.card .pic img,.pic-in img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .pic img,.card:hover .pic-in img,.framed:hover .pic-in img{transform:scale(1.045)}
+.card .pic.blank .pic-in{display:grid;place-items:center;color:var(--gold);background:var(--bg-2)}
 .card .pic.blank .rose{position:absolute;inset:12%;opacity:.45}
 .card .pic.blank .initial{font-family:var(--display);font-size:3.2rem;color:var(--gold-hi);position:relative}
 .card .body{padding:clamp(16px,2vw,22px) clamp(18px,2vw,24px) clamp(20px,2.2vw,26px);flex:1}
@@ -994,7 +1078,12 @@ body.w-brightvale{background:radial-gradient(1200px 700px at 10% -5%,rgba(42,27,
 .wrow-text p{color:var(--text-2);max-width:72ch}
 .wrow-text .micro{color:var(--gold-hi)}
 @media (min-width:860px){.wrow{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.wrow:nth-child(even) .wrow-pic{order:2}}
-.w-brightvale .card .pic{aspect-ratio:4/5;border-radius:50% 50% 0 0/30% 30% 0 0}
+.w-brightvale .card .pic,.w-brightvale .anc-art{aspect-ratio:4/5;margin:10px 10px 0;padding:9px;border-radius:10px;background:linear-gradient(155deg,#221d2d,#110f17 52%,#1c1726);border:1px solid rgba(212,180,122,.56);box-shadow:inset 0 0 0 1px rgba(255,232,186,.14),inset 0 0 0 4px #0e0c13,inset 0 0 0 5px rgba(166,139,91,.45),0 14px 28px -16px rgba(0,0,0,.85);transition:border-color .35s,box-shadow .35s}
+.w-brightvale .card:hover .pic,.w-brightvale .card:hover .anc-art{border-color:rgba(212,180,122,.88);box-shadow:inset 0 0 0 1px rgba(255,232,186,.22),inset 0 0 0 4px #0e0c13,inset 0 0 0 5px rgba(212,180,122,.68),0 16px 32px -14px rgba(0,0,0,.92)}
+.w-brightvale .card .pic::before,.w-brightvale .anc-art::before{content:"";position:absolute;inset:3px;background:__BV_CORNERS__;pointer-events:none;z-index:2;opacity:.92}
+.w-brightvale .card .pic::after,.w-brightvale .anc-art::after{content:"";position:absolute;inset:-4px 0;background:__BV_FINIALS__;pointer-events:none;z-index:3}
+.w-brightvale .card .pic .pic-in,.w-brightvale .anc-art .pic-in{border-radius:4px;box-shadow:inset 0 0 0 1px rgba(212,180,122,.35)}
+.w-brightvale .card .pic .pic-in::after,.w-brightvale .anc-art .pic-in::after{inset:5px;border-radius:2px;border:1px solid rgba(212,180,122,.3);box-shadow:inset 0 0 24px rgba(6,4,10,.45)}
 .w-brightvale .places{--min:250px}
 .umbra-band{position:relative;isolation:isolate;margin-top:clamp(56px,9vw,110px);padding:1px 0 clamp(60px,9vw,110px);background:#09070c}
 .umbra-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
@@ -1022,7 +1111,7 @@ body.w-brightvale{background:radial-gradient(1200px 700px at 10% -5%,rgba(42,27,
 .anc-head h3{margin:0}.anc-head .sub{margin:2px 0 0}
 .ico{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-hi)}
 .ico svg{width:24px;height:24px}
-.anc-art{aspect-ratio:16/9;overflow:hidden}.anc-art img{width:100%;height:100%;object-fit:cover}
+.w-brightvale .anc-art{aspect-ratio:16/9;position:relative}.anc-art img{width:100%;height:100%;object-fit:cover}
 details>summary{cursor:pointer}
 .anc details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
 .anc summary{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-hi)}
@@ -1038,7 +1127,7 @@ details>summary{cursor:pointer}
 .standing p{color:var(--text-2);font-size:.96em}
 .st-old{border-color:#0062ff}.st-recent{border-color:#2bb3ee}.st-minor{border-color:#9a958b}.st-none{border-color:#5b0f1a}
 .w-brightvale .guilds{--min:300px}
-.w-brightvale .guild .pic{aspect-ratio:16/10;border-radius:0}
+.w-brightvale .guild .pic{aspect-ratio:16/10;border-radius:10px}
 .leader{margin-top:12px;font-size:.92em}.leader .micro{display:block;color:var(--gold-hi)}
 .class-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);-webkit-overflow-scrolling:touch}
 .classes{border-collapse:collapse;width:100%;min-width:720px}
@@ -1129,10 +1218,17 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .oa-who .medallion .rings{color:var(--gold)}
 .oa-who h2{font-family:var(--display);font-size:clamp(1.5rem,1.2rem + 1.2vw,2.2rem);text-transform:uppercase;letter-spacing:.05em;margin-bottom:.5em}
 .oa-who .micro{color:var(--accent)}
-.oa-portrait{max-width:240px;margin-inline:auto;padding:10px;background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.55),0 20px 40px -28px rgba(26,35,51,.6);rotate:2deg}
+.oa-portrait{max-width:240px;margin-inline:auto;rotate:2deg}
 @media (max-width:899px){.oa-portrait{display:none}}
 .w-old-armis .card{background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45),0 22px 44px -34px rgba(26,35,51,.55)}
-.w-old-armis .card .pic{clip-path:polygon(0 11%,50% 0,100% 11%,100% 100%,0 100%);margin:10px 10px 0}
+.w-old-armis .card .pic,.w-old-armis .god-pic,.w-old-armis .framed{position:relative;margin:12px 12px 0;padding:10px;background:linear-gradient(155deg,#efe3c6,#fbf6ea 48%,#e6d5b0);border:1px solid rgba(184,134,47,.78);box-shadow:inset 0 0 0 1px rgba(255,251,240,.9),inset 0 0 0 4px #fbf6ea,inset 0 0 0 5px rgba(184,134,47,.62),0 10px 22px -14px rgba(26,35,51,.45);transition:border-color .35s,box-shadow .35s}
+.w-old-armis .card:hover .pic,.w-old-armis .god:hover .god-pic,.w-old-armis .framed:hover{border-color:#9a6a12;box-shadow:inset 0 0 0 1px rgba(255,251,240,.95),inset 0 0 0 4px #fbf6ea,inset 0 0 0 5px rgba(184,134,47,.88),0 14px 26px -14px rgba(26,35,51,.55)}
+.w-old-armis .card .pic::before,.w-old-armis .god-pic::before,.w-old-armis .framed::before{content:"";position:absolute;inset:3px;background:__OA_CORNERS__;pointer-events:none;z-index:2}
+.w-old-armis .card .pic::after,.w-old-armis .god-pic::after,.w-old-armis .framed::after{content:"";position:absolute;inset:-4px 0;background:__OA_FINIALS__;pointer-events:none;z-index:3}
+.w-old-armis .card .pic .pic-in,.w-old-armis .god-pic .pic-in,.w-old-armis .framed .pic-in{box-shadow:inset 0 0 0 1px rgba(138,94,20,.5)}
+.w-old-armis .card .pic .pic-in::after,.w-old-armis .god-pic .pic-in::after,.w-old-armis .framed .pic-in::after{inset:5px;border:1px solid rgba(244,210,136,.42);box-shadow:inset 0 0 20px rgba(20,28,42,.26)}
+.w-old-armis .framed{margin:0}
+.w-old-armis .oa-portrait.framed{margin-inline:auto}
 .w-old-armis .card .sub{color:var(--accent)}
 .w-old-armis .card h3{font-size:1.1rem}
 .w-old-armis .oa-person .pic{aspect-ratio:1}
@@ -1147,21 +1243,22 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .band .divider .orn{color:var(--gold-hi)}
 .weave-grid{display:grid;gap:clamp(24px,4vw,52px);align-items:start}
 @media (min-width:960px){.weave-grid{grid-template-columns:.95fr 1.05fr}}
-.weave-fig{padding:10px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(212,162,76,.5)}
+.w-old-armis .band .weave-fig,.w-old-armis .god.great .god-pic{background:linear-gradient(155deg,#175560,#0b3139 52%,#113f49);border-color:rgba(240,196,106,.75);box-shadow:inset 0 0 0 1px rgba(255,232,180,.2),inset 0 0 0 4px #0c353d,inset 0 0 0 5px rgba(212,162,76,.58),0 14px 28px -16px rgba(0,0,0,.6)}
+.w-old-armis .band .weave-fig::before,.w-old-armis .god.great .god-pic::before{background:__OA_CORNERS_DK__}
+.w-old-armis .band .weave-fig::after,.w-old-armis .god.great .god-pic::after{background:__OA_FINIALS_DK__}
 .weave-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .weave-items{display:grid;gap:18px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:26px}
 .weave-item h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:1rem;color:var(--gold-hi);margin-bottom:.4em}
 .weave-item p{color:var(--text-2);font-size:.97em}
 .gods-intro{display:grid;gap:clamp(20px,3vw,40px);align-items:center;margin-bottom:var(--gap)}
 @media (min-width:860px){.gods-intro{grid-template-columns:1fr 1.2fr}}
-.gods-intro figure{padding:10px;background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
 .gods-intro img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .three{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.god{position:relative;background:#fbf6ea;padding:22px 20px 20px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45)}
+.god{position:relative;background:#fbf6ea;padding:16px 16px 20px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45)}
 .god h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem;margin-bottom:.35em}
 .god p{font-size:.95em;color:var(--text-2)}
 .god .micro{margin:.6em 0 0;color:var(--accent)}
-.god.great{text-align:center;padding:40px 24px 30px;background:#0f3e47;color:#f3ead2;clip-path:polygon(0 14%,50% 0,100% 14%,100% 100%,0 100%)}
+.god.great{text-align:center;padding:22px 20px 28px;background:#0f3e47;color:#f3ead2;box-shadow:inset 0 0 0 1px rgba(212,162,76,.65),inset 0 0 0 6px #0f3e47,inset 0 0 0 7px rgba(212,162,76,.35)}
 .god.great h3{font-size:1.6rem;color:#f0c46a}
 .god.great p{color:#d8d6c4}
 .god.great .micro{color:#a9c1bd;margin:12px 0 6px}
@@ -1221,15 +1318,21 @@ body.w-shattered-crown{font-weight:400}
 .w-shattered-crown .divider .line{order:3;flex:none;width:min(320px,60%);height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin-top:8px}
 .w-shattered-crown .divider h2{font-size:clamp(1.9rem,1.3rem + 2.4vw,3.2rem)}
 .w-shattered-crown .card{background:transparent;border-radius:0;overflow:visible}
-.w-shattered-crown .card .pic{aspect-ratio:1/1;clip-path:polygon(0 0,100% 0,100% 84%,50% 100%,0 84%);filter:sepia(.18)}
-.w-shattered-crown .card .body{padding:16px 6px 0;text-align:center}
+.w-shattered-crown .card .pic,.w-shattered-crown .framed{position:relative;aspect-ratio:1/1;padding:11px;background:linear-gradient(145deg,#1c3056,#0d172b 52%,#172848);border:1px solid rgba(224,168,90,.72);box-shadow:inset 0 0 0 1px rgba(255,224,160,.2),inset 0 0 0 4px #0b1324,inset 0 0 0 5px rgba(188,129,51,.58),0 20px 36px -18px rgba(0,0,0,.85);transition:border-color .35s,box-shadow .35s}
+.w-shattered-crown .card:hover .pic,.w-shattered-crown .framed:hover{border-color:#f0be74;box-shadow:inset 0 0 0 1px rgba(255,224,160,.32),inset 0 0 0 4px #0b1324,inset 0 0 0 5px rgba(224,168,90,.82),0 24px 40px -16px rgba(0,0,0,.92)}
+.w-shattered-crown .card .pic::before,.w-shattered-crown .framed::before{content:"";position:absolute;inset:3px;background:__SC_CORNERS__;pointer-events:none;z-index:2}
+.w-shattered-crown .card .pic::after,.w-shattered-crown .framed::after{content:"";position:absolute;inset:-5px 0;background:__SC_FINIALS__;pointer-events:none;z-index:3}
+.w-shattered-crown .card .pic .pic-in,.w-shattered-crown .framed .pic-in{box-shadow:inset 0 0 0 1px rgba(224,168,90,.42)}
+.w-shattered-crown .card .pic .pic-in img,.w-shattered-crown .framed .pic-in img{filter:sepia(.12)}
+.w-shattered-crown .card .pic .pic-in::after,.w-shattered-crown .framed .pic-in::after{inset:5px;border:1px solid rgba(224,168,90,.36);box-shadow:inset 0 0 24px rgba(6,10,20,.42)}
+.w-shattered-crown .card .body{padding:18px 6px 0;text-align:center}
 .w-shattered-crown .card h3{font-size:1.45rem}
 .w-shattered-crown .card .sub{font-family:"IM Fell English",serif;font-style:italic;letter-spacing:0;text-transform:none;font-size:1rem;color:var(--gold-hi)}
 .w-shattered-crown .card p{text-align:left}
 .w-shattered-crown .realm,.w-shattered-crown .frontier{--min:250px;gap:clamp(26px,4vw,44px) var(--gap)}
 .legend{display:grid;gap:clamp(24px,4vw,48px);align-items:center}
 @media (min-width:900px){.legend{grid-template-columns:1fr 1.25fr}}
-.legend-fig{background:#f4efe4;padding:12px;rotate:-1.2deg;box-shadow:0 20px 40px -20px #000}
+.w-shattered-crown .legend-fig{aspect-ratio:auto;rotate:-1.1deg}
 .legend .parchment{font-size:1.08em}
 .annals-band{position:relative;isolation:isolate;margin-top:clamp(56px,9vw,110px);padding:1px 0 clamp(60px,8vw,100px)}
 .annals-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
@@ -1257,8 +1360,8 @@ body.w-shattered-crown{font-weight:400}
 .w-shattered-crown .closing{color:var(--gold-hi)}
 .w-shattered-crown .btn,.w-shattered-crown .pill.solid{background:var(--accent);border-color:var(--accent)}
 .w-shattered-crown .foot{border-top-color:rgba(188,129,51,.3)}
-.god-pic{margin:-22px -20px 14px;aspect-ratio:4/5;overflow:hidden}.god.great .god-pic{margin:-40px -24px 18px}.god-pic img{width:100%;height:100%;object-fit:cover}
-.ten .god-pic{margin:-22px -20px 14px;aspect-ratio:1}
+.w-old-armis .god-pic{margin:0 0 16px;aspect-ratio:4/5}.w-old-armis .god.great .god-pic{margin:0 0 18px}.god-pic img{width:100%;height:100%;object-fit:cover}
+.w-old-armis .ten .god-pic{margin:0 0 14px;aspect-ratio:1}
 .faction-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:clamp(26px,4vw,40px) 0 0}
 .faction-nav a{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:9px 14px 8px;background:#fbf6ea}
 .faction-nav a:hover{background:var(--accent);color:#fff}
@@ -1283,7 +1386,11 @@ body.w-shattered-crown{font-weight:400}
 
 def write_css():
     css = (CSS.replace("__GRAIN__", GRAIN).replace("__MARBLE__", MARBLE)
-           .replace("__MEANDER__", MEANDER).replace("__STARS__", STARS))
+           .replace("__MEANDER__", MEANDER).replace("__STARS__", STARS)
+           .replace("__OA_CORNERS__", OA_CORNERS).replace("__OA_CORNERS_DK__", OA_CORNERS_DK)
+           .replace("__OA_FINIALS__", OA_FINIALS).replace("__OA_FINIALS_DK__", OA_FINIALS_DK)
+           .replace("__SC_CORNERS__", SC_CORNERS).replace("__SC_FINIALS__", SC_FINIALS)
+           .replace("__BV_CORNERS__", BV_CORNERS).replace("__BV_FINIALS__", BV_FINIALS))
     (HERE / "site.css").write_text(css, encoding="utf-8")
 
 

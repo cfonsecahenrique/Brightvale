@@ -31,14 +31,14 @@
   "h": 689
  },
  "card_sc": {
-  "src": "Assets/ui/library/shattered-crown/shattered crown2.jpg",
-  "mtime": 1795774503.8808963,
+  "src": "Assets/ui/library/web/card_sc.jpg",
+  "mtime": 1796599728.5482354,
   "ws": [
    480,
-   960
+   896
   ],
-  "w": 960,
-  "h": 536
+  "w": 896,
+  "h": 1200
  },
  "home_medal": {
   "src": "Assets/ui/home/world-map.jpg",
@@ -72,14 +72,15 @@
   "h": 540
  },
  "oa_armis_caen": {
-  "src": "Assets/ui/library/old-armis/Armisian Empire cities.jpg",
-  "mtime": 1795774503.7958088,
+  "src": "Assets/images/Old Armis.webp",
+  "mtime": 1790091699.3013995,
   "ws": [
    480,
-   960
+   960,
+   1480
   ],
-  "w": 960,
-  "h": 701
+  "w": 1480,
+  "h": 1062
  },
  "oa_pattis": {
   "src": "Assets/ui/library/old-armis/pattis.jpg",
@@ -133,13 +134,14 @@
  },
  "oa_zergas": {
   "src": "Assets/ui/library/web/oa_zergas.jpg",
-  "mtime": 1796488170.9098074,
+  "mtime": 1796598088.6621208,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 717
+  "w": 1600,
+  "h": 1194
  },
  "oa_athregal": {
   "src": "Assets/ui/library/old-armis/athregalian town.jpg",
@@ -183,23 +185,25 @@
  },
  "oa_anhiseret_people": {
   "src": "Assets/ui/library/web/oa_anhiseret_people.jpg",
-  "mtime": 1796424512.1850474,
+  "mtime": 1796598087.7374225,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 960
+  "w": 1600,
+  "h": 1600
  },
  "oa_aldari": {
-  "src": "Assets/ui/library/old-armis/northern aldari town.jpg",
-  "mtime": 1795774503.8357902,
+  "src": "Assets/ui/library/web/oa_aldari.jpg",
+  "mtime": 1796599744.9051018,
   "ws": [
    480,
-   960
+   960,
+   1024
   ],
-  "w": 960,
-  "h": 412
+  "w": 1024,
+  "h": 1024
  },
  "oa_dwarf": {
   "src": "Assets/ui/library/old-armis/athregalian warchief.jpg",
@@ -344,14 +348,15 @@
   "h": 1451
  },
  "oa_aelunos": {
-  "src": "Assets/ui/library/old-armis/Armisian Cities 2.jpg",
-  "mtime": 1795774503.7901256,
+  "src": "Assets/ui/library/web/oa_aelunos.jpg",
+  "mtime": 1796599733.5614865,
   "ws": [
    480,
-   736
+   960,
+   1200
   ],
-  "w": 736,
-  "h": 975
+  "w": 1200,
+  "h": 896
  },
  "oa_thespis": {
   "src": "Assets/ui/library/old-armis/armisian city.jpg",
@@ -364,15 +369,15 @@
   "h": 1024
  },
  "oa_asimo": {
-  "src": "Assets/ui/library/old-armis/Exotic far cities.jpg",
-  "mtime": 1795774503.8062162,
+  "src": "Assets/ui/library/web/oa_asimo.jpg",
+  "mtime": 1796599733.5775628,
   "ws": [
    480,
    960,
-   1024
+   1200
   ],
-  "w": 1024,
-  "h": 440
+  "w": 1200,
+  "h": 896
  },
  "oa_aldergaard": {
   "src": "Assets/ui/library/old-armis/aldergaard.webp",
@@ -583,14 +588,15 @@
   "h": 642
  },
  "oa_zir_coast": {
-  "src": "Assets/ui/library/old-armis/ziaramatian coast 2.jpg",
-  "mtime": 1795774503.83843,
+  "src": "Assets/ui/library/web/oa_zir_coast.jpg",
+  "mtime": 1796599730.4015746,
   "ws": [
    480,
-   640
+   960,
+   1200
   ],
-  "w": 640,
-  "h": 419
+  "w": 1200,
+  "h": 896
  },
  "oa_asharhadae": {
   "src": "Assets/ui/library/old-armis/ziramatian mountains.jpg",
@@ -1064,10 +1070,11 @@
   "mtime": 1795774503.7741804,
   "ws": [
    480,
-   960
+   960,
+   1006
   ],
-  "w": 960,
-  "h": 1431
+  "w": 1006,
+  "h": 1500
  },
  "bv_orcs": {
   "src": "Assets/ui/library/shared/orcenfolk.jpg",
@@ -1250,13 +1257,14 @@
  },
  "oa_elves": {
   "src": "Assets/ui/library/web/oa_elves.jpg",
-  "mtime": 1796424513.0273745,
+  "mtime": 1796598087.922003,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 960
+  "w": 1600,
+  "h": 1600
  },
  "oa_god_aelun": {
   "src": "Assets/ui/library/web/oa_god_aelun.jpg",
