@@ -5,7 +5,7 @@
   // Inject Studio Editor CSS
   const style = d.createElement("style");
   style.textContent = `
-    body.editing a.age, body.editing a.chapter { cursor: default; }
+    body.editing a.age, body.editing a.chapter, body.editing a.oa-link { cursor: default; }
     body.editing [data-e] {
       outline: 1px dashed transparent;
       outline-offset: 3px;
@@ -216,6 +216,7 @@
 
   // Build floating Studio Toolbar
   const pageName = location.pathname.split("/").pop() || "index.html";
+  const isOaCulture = /^oa-[a-z]+\.html$/.test(pageName);
   const pages = [
     ["index.html", "Home"],
     ["old-armis.html", "Old Armis"],
@@ -227,7 +228,7 @@
   bar.id = "ed-bar";
   bar.innerHTML = `
     <span class="ed-tag">Studio</span>
-    ${pages.map(([f, label]) => `<a href="${f}?edit=1" class="${pageName === f ? "on" : ""}" data-ed-nav>${label}</a>`).join("")}
+    ${pages.map(([f, label]) => `<a href="${f}?edit=1" class="${pageName === f || (isOaCulture && f === "old-armis.html") ? "on" : ""}" data-ed-nav>${label}</a>`).join("")}
     <span class="ed-sep"></span>
     <button type="button" id="ed-mode" class="on" title="Toggle between Edit and Preview">Editing</button>
     <div class="ed-img-ctrl" id="ed-img-ctrl">
@@ -394,10 +395,26 @@
     }, { passive: false });
   });
 
-  // Prevent link navigation on .age / .chapter cards while editing
-  d.querySelectorAll("a.age, a.chapter").forEach(a => {
+  // Prevent link navigation on .age / .chapter / .oa-link cards while editing;
+  // keep ?edit=1 when following intra-site links (e.g. culture switcher or Preview-mode clicks)
+  function keepEditParam(a) {
+    const raw = a.getAttribute("href") || "";
+    if (!raw || raw.startsWith("#") || /^(?:https?:|mailto:|javascript:)/i.test(raw)) return;
+    const [base, hash] = raw.split("#");
+    if (!/\.html$/i.test(base) || base.includes("edit=1")) return;
+    a.setAttribute("href", base + "?edit=1" + (hash ? "#" + hash : ""));
+  }
+  d.querySelectorAll(".cult-nav a, .topbar a.brand, footer a, a.oa-link, a.age, a.chapter").forEach(a => {
+    keepEditParam(a);
+    const isCard = a.matches("a.age, a.chapter, a.oa-link");
     a.addEventListener("click", e => {
-      if (editing) e.preventDefault();
+      if (editing && isCard) {
+        e.preventDefault();
+        return;
+      }
+      if (dirtyCount() > 0 && !confirm("You have unsaved changes on this page. Switch pages anyway?")) {
+        e.preventDefault();
+      }
     });
   });
 

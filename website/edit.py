@@ -34,6 +34,7 @@ import build  # noqa: E402
 MODULE_FILES = {
     "bp": HERE / "build.py",
     "oa": HERE / "content" / "old_armis.py",
+    "oc": HERE / "content" / "old_armis_cultures.py",
     "sc": HERE / "content" / "shattered_crown.py",
     "bv": HERE / "content" / "brightvale_data.py",
 }

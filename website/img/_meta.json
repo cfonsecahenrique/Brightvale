@@ -164,24 +164,26 @@
   "h": 524
  },
  "oa_adamantis": {
-  "src": "Assets/ui/library/old-armis/adamantis.jpg",
-  "mtime": 1795774503.8163898,
+  "src": "Assets/ui/library/web/oa_adamantis.jpg",
+  "mtime": 1796663145.388875,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 524
+  "w": 1600,
+  "h": 893
  },
  "oa_rhetor": {
-  "src": "Assets/ui/library/old-armis/armisian rhetor.jpg",
-  "mtime": 1795774503.822227,
+  "src": "Assets/ui/library/web/oa_rhetor.jpg",
+  "mtime": 1796663694.2158313,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 960
+  "w": 1600,
+  "h": 1600
  },
  "oa_anhiseret_people": {
   "src": "Assets/ui/library/web/oa_anhiseret_people.jpg",
@@ -206,24 +208,26 @@
   "h": 1024
  },
  "oa_dwarf": {
-  "src": "Assets/ui/library/old-armis/athregalian warchief.jpg",
-  "mtime": 1795774503.8298717,
+  "src": "Assets/ui/library/web/oa_dwarf.jpg",
+  "mtime": 1796663694.0316246,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 960
+  "w": 1600,
+  "h": 1600
  },
  "oa_dragonkin": {
-  "src": "Assets/ui/library/old-armis/Ziramati adventurer.jpg",
-  "mtime": 1795774503.8163898,
+  "src": "Assets/ui/library/web/oa_dragonkin.jpg",
+  "mtime": 1796663869.6112928,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 960
+  "w": 1600,
+  "h": 1600
  },
  "oa_admiral": {
   "src": "Assets/ui/library/old-armis/armisian admiral.jpg",
@@ -1270,6 +1274,72 @@
   "w": 1600,
   "h": 893
  },
+ "oa_cult_aldari": {
+  "src": "Assets/ui/library/web/oa_cult_aldari.jpg",
+  "mtime": 1796670366.6400626,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
+ "oa_cult_anhiseret": {
+  "src": "Assets/ui/library/web/oa_cult_anhiseret.jpg",
+  "mtime": 1796670367.2324548,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
+ "oa_cult_athregal": {
+  "src": "Assets/ui/library/web/oa_cult_athregal.jpg",
+  "mtime": 1796670367.0170648,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
+ "oa_cult_elves": {
+  "src": "Assets/ui/library/web/oa_cult_elves.jpg",
+  "mtime": 1796670366.4684074,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
+ "oa_cult_steppes": {
+  "src": "Assets/ui/library/web/oa_cult_steppes.jpg",
+  "mtime": 1796670366.8118353,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
+ "oa_cult_ziramat": {
+  "src": "Assets/ui/library/web/oa_cult_ziramat.jpg",
+  "mtime": 1796663869.7652528,
+  "ws": [
+   800,
+   1400,
+   2000
+  ],
+  "w": 2000,
+  "h": 1116
+ },
  "oa_elves": {
   "src": "Assets/ui/library/web/oa_elves.jpg",
   "mtime": 1796598087.922003,
@@ -1422,9 +1492,31 @@
   "w": 1600,
   "h": 893
  },
+ "oa_hoplonesos": {
+  "src": "Assets/ui/library/web/oa_hoplonesos.jpg",
+  "mtime": 1796663694.3626473,
+  "ws": [
+   480,
+   960,
+   1600
+  ],
+  "w": 1600,
+  "h": 893
+ },
  "oa_orcenfolk": {
   "src": "Assets/ui/library/web/oa_orcenfolk.jpg",
   "mtime": 1796508821.0671773,
+  "ws": [
+   480,
+   960,
+   1600
+  ],
+  "w": 1600,
+  "h": 893
+ },
+ "oa_venagillium": {
+  "src": "Assets/ui/library/web/oa_venagillium.jpg",
+  "mtime": 1796663694.5121677,
   "ws": [
    480,
    960,

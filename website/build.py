@@ -41,6 +41,7 @@ SITE_URL = "https://cfonsecahenrique.github.io/Brightvale/"
 sys.path.insert(0, str(HERE / "content"))
 import brightvale_data as BV  # noqa: E402
 import old_armis as OA  # noqa: E402
+import old_armis_cultures as OC  # noqa: E402
 import shattered_crown as SC  # noqa: E402
 
 # ─── Art ──────────────────────────────────────────────────────────────────────
@@ -186,7 +187,10 @@ def systems(world, cls="systems"):
 HERO_W = (800, 1400, 2000)
 MAP_W = (900, 1800, 2800)
 CARD_W = (480, 960, 1600)
-HEROES = {"bv_w1", "oa_hero", "sc_hero", "bv_hero", "bv_umbra", "oa_forum", "sc_castle"}
+HEROES = {
+    "bv_w1", "oa_hero", "sc_hero", "bv_hero", "bv_umbra", "oa_forum", "sc_castle",
+    "oa_cult_aldari", "oa_cult_elves", "oa_cult_anhiseret", "oa_cult_athregal", "oa_cult_steppes", "oa_cult_ziramat",
+}
 MAPS = {"world_map", "bv_map"}
 META = {}
 FOCUS_FILE = HERE / "focus.json"
@@ -360,11 +364,11 @@ def head(world, title, desc, og_img):
 """
 
 
-def topbar(name, nav):
+def topbar(name, nav, back_href="index.html", back_label="All worlds"):
     chips = "".join(f'<a class="chip" href="#{i}">{l}</a>' for i, l in nav)
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="index.html"><span aria-hidden="true">&larr;</span> All worlds</a>
+  <a class="brand" href="{back_href}"><span aria-hidden="true">&larr;</span> {back_label}</a>
   <span class="top-name">{name}</span>
   <nav class="chips" aria-label="Sections">{chips}</nav>
 </div></header>
@@ -381,11 +385,15 @@ def divider(id_, label, cap="", ornament=SPARK):
 SIZES_CARD = "(min-width:1200px) 640px, (min-width:620px) 55vw, 96vw"
 
 
-def card(key, title, sub, text, cls="", alt=None, slot=None, e_title=None, e_sub=None, e_text=None):
+def card(key, title, sub, text, cls="", alt=None, slot=None, e_title=None, e_sub=None, e_text=None, href=None, cta=None):
     p = (f'<div class="pic"><div class="pic-in">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD, slot=slot)}</div></div>' if key in META
          else f'<div class="pic blank"><div class="pic-in">{svg(ROSETTE, "rose")}<span class="initial">{strip_tags(title).replace("The ", "")[0]}</span></div></div>')
     s = f'<p class="sub"{ed(e_sub)}>{sub}</p>' if sub else ""
-    return f'<article class="card reveal {cls}">{p}<div class="body"><h3{ed(e_title)}>{title}</h3>{s}<p{ed(e_text)}>{text}</p></div></article>'
+    foot = f'<span class="card-cta">{cta} <span aria-hidden="true">&rarr;</span></span>' if cta else ""
+    inner = f'{p}<div class="body"><h3{ed(e_title)}>{title}</h3>{s}<p{ed(e_text)}>{text}</p>{foot}</div>'
+    if href:
+        return f'<a class="card reveal {cls}" href="{href}">{inner}</a>'
+    return f'<article class="card reveal {cls}">{inner}</article>'
 
 
 def medallion(key, alt, cls=""):
@@ -401,11 +409,12 @@ def atlas(key, caption, alt, e_cap=None):
 </figure>"""
 
 
-def footer(name):
+def footer(name, extra_link=None):
+    ext = f'<a href="{extra_link[0]}">{extra_link[1]}</a>' if extra_link else ""
     return f"""<footer class="foot"><div class="wrap foot-in">
   {svg(SPARK, "orn")}
   <p>{"Emberdawn &middot; a player's primer" if name == "Emberdawn" else name + " &middot; a world of Emberdawn"}. These pages hold what your character would know. Your GM keeps the rest.</p>
-  <div class="foot-links"><a href="#top">Back to the top</a><a href="index.html">All worlds</a></div>
+  <div class="foot-links"><a href="#top">Back to the top</a>{ext}<a href="index.html">All worlds</a></div>
 </div></footer>
 <dialog id="lightbox" aria-label="Illustration">
   <div class="lb-shell">
@@ -512,6 +521,11 @@ const extractItem=(el)=>{
   title='The Gods';
   const l=q(el.closest('.gods-intro'),'.lead');
   body=l?l.outerHTML:'';
+ }else if(el.closest('.cult-extra')){
+  const ce=el.closest('.cult-extra');
+  title=q(ce,'.cult-extra-text h3')?q(ce,'.cult-extra-text h3').innerHTML:'';
+  sub=q(ce,'.cult-extra-text .micro')?q(ce,'.cult-extra-text .micro').innerHTML:'';
+  body=[...ce.querySelectorAll('.cult-extra-text p:not(.micro)')].map(p=>'<p>'+p.innerHTML+'</p>').join('');
  }else if(el.closest('.legend-fig')){
   title='The Legend of the Crown';
   const pa=q(el.closest('.legend'),'.parchment');
@@ -671,50 +685,35 @@ def page_home():
 """ + footer("Emberdawn"))
 
 
-# ─── Old Armis ────────────────────────────────────────────────────────────────
+# ─── Old Armis (Hub + Culture Pages) ──────────────────────────────────────────
+def _oa_god_pic(n, sizes="(min-width:980px) 380px, 92vw"):
+    slug = re.sub(r"[^a-z0-9]", "", html.unescape(strip_tags(n)).lower().replace("ē", "e").replace("š", "s").replace("â", "a"))
+    k = "oa_god_" + slug
+    return f'<div class="god-pic pic"><div class="pic-in">{pic(k, strip_tags(n), sizes)}</div></div>' if k in META else ""
+
+
+def _culture_switcher(active_id=None):
+    links = "".join(
+        f'<a href="{c["slug"]}" class="{"on" if c["id"] == active_id else ""}">{c["short"]}</a>'
+        for c in OC.CULTURES
+    )
+    return f'<nav class="cult-nav reveal" aria-label="Cultures of Old Armis">{links}</nav>'
+
+
 def page_old_armis():
-    nav = [("premise", "Premise"), ("world", "Known World"), ("peoples", "Peoples"), ("weave", "The Weave"),
-           ("gods", "The Gods"), ("designs", "Designs"), ("chronicle", "Chronicle")]
+    nav = [("premise", "Premise"), ("world", "Atlas"), ("peoples", "Peoples &amp; Cultures"),
+           ("frontiers", "Frontiers"), ("weave", "The Weave"), ("designs", "Designs"), ("chronicle", "Chronicle")]
     premise = "".join(f'<p{ed(f"oa:PREMISE[{i}]")}>{p}</p>' for i, p in enumerate(OA.PREMISE))
-    def gallery(items, base):
-        return f'<div class="grid g3 places">{"".join(card(k, n, s, t, "oa-card", e_title=f"{base}[{ii}][1]", e_sub=f"{base}[{ii}][2]", e_text=f"{base}[{ii}][3]") for ii, (k, n, s, t) in enumerate(items))}</div>'
-    fac_nav = "".join(f'<a href="#f-{f["id"]}">{f["name"]}</a>' for f in OA.FACTIONS)
-    factions = ""
-    for fi, f in enumerate(OA.FACTIONS):
-        body = ""
-        fbase = f"oa:FACTIONS[{fi}]"
-        for gi, g in enumerate(f["groups"]):
-            has4 = len(g) == 4
-            gname, gsub, gintro, items = g if has4 else (None, None, None, g[2])
-            gbase = f"{fbase}['groups'][{gi}]"
-            if gname:
-                body += (f'<div class="realm-head reveal"><h4{ed(f"{gbase}[0]")}>{gname}</h4>'
-                         f'<p class="micro"{ed(f"{gbase}[1]")}>{gsub}</p>'
-                         f'<p class="realm-intro"{ed(f"{gbase}[2]")}>{gintro}</p></div>')
-            body += gallery(items, f"{gbase}[{3 if has4 else 2}]")
-        ek = f"{fbase}['kicker']"
-        en = f"{fbase}['name']"
-        ei = f"{fbase}['intro']"
-        factions += (f'<section class="faction" id="f-{f["id"]}"><header class="faction-head reveal">'
-                     f'<p class="micro"{ed(ek)}>{f["kicker"]}</p>'
-                     f'<h3{ed(en)}>{f["name"]}</h3>'
-                     f'<p{ed(ei)}>{f["intro"]}</p></header>{body}</section>')
-    peoples = "".join(card(k, n, s, t, "oa-card oa-person",
+    peoples = "".join(card(k, n, s, t, "oa-card oa-person oa-link",
                            slot=(f"oa_{k}" if not k.startswith("oa_") else k),
-                           e_title=f"oa:PEOPLES[{i}][1]", e_sub=f"oa:PEOPLES[{i}][2]", e_text=f"oa:PEOPLES[{i}][3]")
-                      for i, (k, n, s, t) in enumerate(OA.PEOPLES))
+                           e_title=f"oa:PEOPLES[{i}][1]", e_sub=f"oa:PEOPLES[{i}][2]", e_text=f"oa:PEOPLES[{i}][3]",
+                           href=href, cta=("Explore Halflings" if "#halflings" in href else "Explore culture"))
+                      for i, (k, n, s, t, href) in enumerate(OA.PEOPLES))
+    frontiers = "".join(card(k, n, s, t, "oa-card",
+                             e_title=f"oa:FRONTIERS[{i}][1]", e_sub=f"oa:FRONTIERS[{i}][2]", e_text=f"oa:FRONTIERS[{i}][3]")
+                        for i, (k, n, s, t) in enumerate(OA.FRONTIERS))
     weave = "".join(f'<div class="weave-item reveal"><h3{ed(f"oa:WEAVE[{i}][0]")}>{t}</h3><p{ed(f"oa:WEAVE[{i}][1]")}>{x}</p></div>'
                     for i, (t, x) in enumerate(OA.WEAVE))
-    def god_pic(n, sizes="(min-width:980px) 380px, 92vw"):
-        slug = re.sub(r"[^a-z0-9]", "", html.unescape(strip_tags(n)).lower().replace("ē", "e"))
-        k = "oa_god_" + slug
-        return f'<div class="god-pic pic"><div class="pic-in">{pic(k, strip_tags(n), sizes)}</div></div>' if k in META else ""
-    three = "".join(f'<article class="god great reveal">{god_pic(n)}<p class="micro">Patron of <span{ed(f"oa:THREE[{i}][2]")}>{c}</span></p><h3{ed(f"oa:THREE[{i}][0]")}>{n}</h3><p{ed(f"oa:THREE[{i}][1]")}>{d}</p></article>'
-                    for i, (n, d, c) in enumerate(OA.THREE))
-    ten = "".join(f'<article class="god reveal">{god_pic(n, "(min-width:980px) 240px, 46vw")}<h3{ed(f"oa:TEN[{i}][0]")}>{n}</h3><p{ed(f"oa:TEN[{i}][1]")}>{d}</p><p class="micro"{ed(f"oa:TEN[{i}][2]")}>{c}</p></article>'
-                  for i, (n, d, c) in enumerate(OA.TEN))
-    rites = "".join(f'<article class="rite reveal"><h3{ed(f"oa:RITES[{i}][0]")}>{t}</h3><p{ed(f"oa:RITES[{i}][1]")}>{x}</p></article>'
-                    for i, (t, x) in enumerate(OA.RITES))
     hooks = "".join(f"""<li class="hook reveal"><div class="pic">{pic(k, strip_tags(t), SIZES_CARD, slot=f"oa_hook_{i}")}</div>
       <div class="body"><span class="hook-n">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i]}</span><h3{ed(f"oa:HOOKS[{i}][1]")}>{t}</h3><p{ed(f"oa:HOOKS[{i}][2]")}>{x}</p></div></li>"""
                     for i, (k, t, x) in enumerate(OA.HOOKS))
@@ -723,7 +722,7 @@ def page_old_armis():
     who = "".join(f'<p{ed(f"oa:WHO[{i}]")}>{p}</p>' for i, p in enumerate(OA.WHO))
     return (head("old-armis", "Old Armis: An Age of Azure and Gold",
                  "The player's primer for Old Armis: the Armisian Empire at its zenith, 4850 years after the Founding.", "oa_hero")
-            + '<body class="w-old-armis" id="top">\n' + topbar("Old Armis", nav) + f"""
+            + '<body class="w-old-armis c-armis" id="top">\n' + topbar("Old Armis", nav) + f"""
 <main id="main">
 <section class="oa-hero">
   <div class="oa-hero-img">{pic("oa_hero", "Armis-Caen seen from the sea: a ringed harbour city of white stone", "100vw", eager=True)}</div>
@@ -746,12 +745,12 @@ def page_old_armis():
     <div class="oa-who-text"><p class="micro">This is where you come in</p><h2>Venturers of the West</h2>{who}</div>
     <figure class="oa-portrait framed"><div class="pic-in">{pic("oa_admiral", "An Armisian admiral holding a compass", "(min-width:960px) 260px, 50vw")}</div></figure>
   </section>
-  {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
+  {divider("world", "The Known World", "the chart of 4850 AF", LAUREL)}
   {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world", e_cap="oa:ATLAS_CAPTION")}
-  <nav class="faction-nav reveal" aria-label="Factions">{fac_nav}</nav>
-  <div data-gallery="Known World">{factions}</div>
-  {divider("peoples", "Peoples of the Age", "who you might be, and who you will meet", LAUREL)}
-  <div class="grid g3 peoples" data-gallery="Peoples of the Age">{peoples}</div>
+  {divider("peoples", "Peoples &amp; Cultures of the Age", "choose a people to explore their lands, customs, and gods", LAUREL)}
+  <div class="grid g3 peoples">{peoples}</div>
+  {divider("frontiers", "Beyond Any Crown", "contested waters and uncharted margins", LAUREL)}
+  <div class="grid g3 places" data-gallery="Beyond Any Crown">{frontiers}</div>
 </div>
 <section class="band" id="weave">
   <div class="wrap">
@@ -763,12 +762,6 @@ def page_old_armis():
   </div>
 </section>
 <div class="wrap">
-  {divider("gods", "The Gods", "Three great, Ten lesser, one city each", LAUREL)}
-  <div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead"{ed("oa:GODS_INTRO")}>{OA.GODS_INTRO}</p></div>
-  <div data-gallery="The Gods"><div class="three">{three}</div>
-  <div class="ten">{ten}</div></div>
-  <h3 class="subhead reveal">Voyage-Rites, the heart of the faith</h3>
-  <div class="rites">{rites}</div>
   {divider("designs", "Designs in Motion", "the work waiting for those willing to sail", LAUREL)}
   <ol class="hooks g3" data-gallery="Designs in Motion">{hooks}</ol>
   {divider("chronicle", "What Every Citizen Knows", "the story the Empire tells about itself", LAUREL)}
@@ -777,6 +770,112 @@ def page_old_armis():
 </div>
 </main>
 """ + footer("Old Armis"))
+
+
+def page_culture(ci, c):
+    base = f"oc:CULTURES[{ci}]"
+    nav = [("overview", "Overview"), ("places", "Lands &amp; Places")]
+    if c.get("extra"):
+        nav.append((c["extra"]["id"], strip_tags(c["extra"]["title"])))
+    nav.append(("faith", "Faith &amp; Gods"))
+    hero_key = f"oa_cult_{c['id']}" if f"oa_cult_{c['id']}" in META else c["hero"]
+    intro = ""
+    for i, p in enumerate(c["intro"]):
+        ref = f"{base}['intro'][{i}]"
+        intro += f'<p{ed(ref)}>{p}</p>'
+    pillars = ""
+    for i, (t, x) in enumerate(c["pillars"]):
+        rt, rx = f"{base}['pillars'][{i}][0]", f"{base}['pillars'][{i}][1]"
+        pillars += f'<article class="pillar reveal"><h3{ed(rt)}>{t}</h3><p{ed(rx)}>{x}</p></article>'
+    groups_html = ""
+    for gi, (gname, gsub, gintro, items) in enumerate(c["groups"]):
+        gbase = f"{base}['groups'][{gi}]"
+        if gname:
+            r0, r1, r2 = f"{gbase}[0]", f"{gbase}[1]", f"{gbase}[2]"
+            groups_html += (f'<div class="realm-head reveal"><h4{ed(r0)}>{gname}</h4>'
+                            f'<p class="micro"{ed(r1)}>{gsub}</p>'
+                            f'<p class="realm-intro"{ed(r2)}>{gintro}</p></div>')
+        cards_html = ""
+        for ii, (k, n, s, t) in enumerate(items):
+            ib = f"{gbase}[3][{ii}]"
+            cards_html += card(k, n, s, t, "oa-card", e_title=f"{ib}[1]", e_sub=f"{ib}[2]", e_text=f"{ib}[3]")
+        groups_html += f'<div class="grid g3 places">{cards_html}</div>'
+    extra_html = ""
+    if c.get("extra"):
+        ex = c["extra"]
+        eb = f"{base}['extra']"
+        ep = "".join(f'<p{ed(f"{eb}[{chr(39)}paragraphs{chr(39)}][{i}]")}>{p}</p>' for i, p in enumerate(ex["paragraphs"]))
+        ek, et = f"{eb}['kicker']", f"{eb}['title']"
+        extra_html = f"""
+  {divider(ex["id"], ex["title"], ex["kicker"], LAUREL)}
+  <section class="cult-extra reveal">
+    <figure class="framed"><div class="pic-in">{pic(ex["img"], ex["alt"], "(min-width:960px) 44vw, 100vw")}</div></figure>
+    <div class="cult-extra-text"><p class="micro"{ed(ek)}>{ex["kicker"]}</p><h3{ed(et)}>{ex["title"]}</h3>{ep}</div>
+  </section>"""
+    fi_ref = f"{base}['faith_intro']"
+    if c.get("faith_fig"):
+        fk, fa = c["faith_fig"]
+        faith_head = f'<div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic(fk, fa, "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead"{ed(fi_ref)}>{c["faith_intro"]}</p></div>'
+    else:
+        faith_head = f'<p class="lead reveal cult-lead"{ed(fi_ref)}>{c["faith_intro"]}</p>'
+    great_html = ""
+    if c.get("gods_great"):
+        gcards = ""
+        for i, (n, d, seat) in enumerate(c["gods_great"]):
+            gb = f"{base}['gods_great'][{i}]"
+            gcards += f'<article class="god great reveal">{_oa_god_pic(n)}<p class="micro"{ed(f"{gb}[2]")}>{seat}</p><h3{ed(f"{gb}[0]")}>{n}</h3><p{ed(f"{gb}[1]")}>{d}</p></article>'
+        great_html = f'<div class="three">{gcards}</div>'
+    lesser_html = ""
+    if c.get("gods"):
+        lcards = ""
+        for i, (n, d, seat) in enumerate(c["gods"]):
+            lb = f"{base}['gods'][{i}]"
+            lcards += f'<article class="god reveal">{_oa_god_pic(n, "(min-width:980px) 240px, 46vw")}<h3{ed(f"{lb}[0]")}>{n}</h3><p{ed(f"{lb}[1]")}>{d}</p><p class="micro"{ed(f"{lb}[2]")}>{seat}</p></article>'
+        lesser_html = f'<div class="ten">{lcards}</div>'
+    rites_html = ""
+    if c.get("rites"):
+        rcards = ""
+        for i, (t, x) in enumerate(c["rites"]):
+            rb = f"{base}['rites'][{i}]"
+            rcards += f'<article class="rite reveal"><h3{ed(f"{rb}[0]")}>{t}</h3><p{ed(f"{rb}[1]")}>{x}</p></article>'
+        rt_ref = f"{base}['rites_title']"
+        rites_html = f'<h3 class="subhead reveal"{ed(rt_ref)}>{c["rites_title"]}</h3><div class="rites">{rcards}</div>'
+    rk, rn, rtag, rclose = f"{base}['kicker']", f"{base}['name']", f"{base}['tagline']", f"{base}['closing']"
+    plain_name = strip_tags(c["name"])
+    return (head("old-armis", f"{plain_name} · Old Armis",
+                 f"{plain_name} in 4850 AF: {strip_tags(c['tagline'])}", hero_key)
+            + f'<body class="w-old-armis {c["theme"]}" id="top">\n'
+            + topbar(c["name"], nav, back_href="old-armis.html#peoples", back_label="Old Armis")
+            + f"""
+<main id="main">
+<section class="oa-hero">
+  <div class="oa-hero-img">{pic(hero_key, c["hero_alt"], "100vw", eager=True, slot=f"hero_{c['id']}")}</div>
+  <div class="wrap">
+    <div class="stele" id="overview">
+      {svg(SUN, "sun")}
+      <p class="micro"{ed(rk)}>{c["kicker"]}</p>
+      <h1 class="display"{ed(rn)}>{c["name"]}</h1>
+      <p class="hero-sub"{ed(rtag)}>{c["tagline"]}</p>
+      <div class="meander" aria-hidden="true"></div>
+      <div class="stele-text">{intro}</div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  {_culture_switcher(c["id"])}
+  <div class="pillars">{pillars}</div>
+  {divider("places", c["locations_title"], c["locations_cap"], LAUREL)}
+  <div data-gallery="{esc(strip_tags(c['locations_title']))}">{groups_html}</div>
+  {extra_html}
+  {divider("faith", c["faith_title"], c["faith_cap"], LAUREL)}
+  {faith_head}
+  <div data-gallery="{esc(strip_tags(c['faith_title']))}">{great_html}{lesser_html}</div>
+  {rites_html}
+  <p class="closing reveal"{ed(rclose)}>{c["closing"]}</p>
+  {_culture_switcher(c["id"])}
+</div>
+</main>
+""" + footer(f"{plain_name} &middot; Old Armis", extra_link=("old-armis.html", "Old Armis")))
 
 
 # ─── The Shattered Crown ──────────────────────────────────────────────────────
@@ -1454,10 +1553,16 @@ details>summary{cursor:pointer}
 .tome-body table{border-collapse:collapse;width:100%;font-size:.92em;display:block;overflow-x:auto}
 .tome-body th,.tome-body td{border-bottom:1px solid rgba(166,139,91,.2);padding:8px 10px;text-align:left;vertical-align:top}
 
-/* ══════════════ OLD ARMIS: azure, ivory marble and gold ══════════════ */
-.w-old-armis{--bg:#f2e9d6;--bg-2:#e6d9bd;--panel:#fbf6ea;--text:#1a2333;--text-2:#2f3846;--dim:#6b6a66;--gold:#b8862f;--gold-hi:#9a6a12;--line:rgba(160,112,32,.42);--link:#1e6e74;--paper:#0f3e47;--paper-ink:#f6ecd6;--accent:#1e6e74;--chip-ink:#fff;--r:3px}
-body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gradient(1100px 600px at 85% -10%,rgba(30,110,116,.12),transparent 60%);background-attachment:fixed}
-.w-old-armis .top{background:color-mix(in srgb,#f6efe0 86%,transparent)}
+/* ══════════════ OLD ARMIS: azure, ivory marble and gold (+ culture accent themes) ══════════════ */
+.w-old-armis{--bg:#f2e9d6;--bg-2:#e6d9bd;--panel:#fbf6ea;--text:#1a2333;--text-2:#2f3846;--dim:#6b6a66;--gold:#b8862f;--gold-hi:#9a6a12;--line:rgba(160,112,32,.42);--link:#1e6e74;--paper:#0f3e47;--paper-ink:#f6ecd6;--accent:#1e6e74;--great-bg:#0f3e47;--glow:rgba(30,110,116,.12);--chip-ink:#fff;--r:3px}
+.w-old-armis.c-aldari{--bg:#efeade;--panel:#f9f5eb;--accent:#2a5a3b;--link:#2a5a3b;--gold:#a3782c;--gold-hi:#825c19;--great-bg:#1c3b28;--glow:rgba(42,90,59,.13)}
+.w-old-armis.c-elves{--bg:#edf1ec;--panel:#f8faf6;--accent:#2d5c52;--link:#2d5c52;--gold:#9c8444;--gold-hi:#7a652e;--great-bg:#1b3834;--glow:rgba(45,92,82,.13)}
+.w-old-armis.c-anhiseret{--bg:#f3e7cf;--panel:#fcf5e6;--accent:#1d4872;--link:#1d4872;--gold:#bc8724;--gold-hi:#966712;--great-bg:#15314f;--glow:rgba(29,72,114,.14)}
+.w-old-armis.c-athregal{--bg:#ebeef0;--panel:#f7f9fa;--accent:#294f69;--link:#294f69;--gold:#9c7036;--gold-hi:#7a5422;--great-bg:#193142;--glow:rgba(41,79,105,.14)}
+.w-old-armis.c-steppes{--bg:#f2ebd9;--panel:#fbf7ec;--accent:#245c7a;--link:#245c7a;--gold:#b27626;--gold-hi:#8c5915;--great-bg:#183b4e;--glow:rgba(36,92,122,.13)}
+.w-old-armis.c-ziramat{--bg:#f3e5db;--panel:#fcf4ee;--accent:#8c2d23;--link:#8c2d23;--gold:#b5742c;--gold-hi:#8f561a;--great-bg:#4d1b18;--glow:rgba(140,45,35,.14)}
+body.w-old-armis{background-color:var(--bg);background-image:__MARBLE__,radial-gradient(1100px 600px at 85% -10%,var(--glow),transparent 60%);background-attachment:fixed}
+.w-old-armis .top{background:color-mix(in srgb,var(--panel) 86%,transparent)}
 .w-old-armis .chip.on,.w-old-armis .chip:hover{background:var(--accent);border-color:var(--accent);color:#fff}
 .w-old-armis .top-name,.w-old-armis .divider h2,.w-old-armis .card h3,.w-old-armis .display{text-transform:uppercase;letter-spacing:.06em}
 .w-old-armis .divider{flex-direction:column;align-items:center;text-align:center;gap:8px}
@@ -1467,9 +1572,9 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .meander{height:14px;background:__MEANDER__ repeat-x center;opacity:.85;margin:22px auto}
 .oa-hero-img{height:clamp(320px,64svh,680px);position:relative;overflow:hidden}
 .oa-hero-img img{width:100%;height:100%;object-fit:cover;--fp:50% 40%}
-.oa-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(242,233,214,0) 55%,#f2e9d6)}
-.stele{position:relative;margin:calc(-1*clamp(110px,16vw,190px)) auto 0;max-width:1160px;text-align:center;background:#fbf6ea;padding:clamp(34px,5vw,64px) clamp(20px,5vw,64px) clamp(30px,4vw,50px);box-shadow:0 30px 60px -36px rgba(26,35,51,.55),inset 0 0 0 1px rgba(184,134,47,.55),inset 0 0 0 7px #fbf6ea,inset 0 0 0 8px rgba(184,134,47,.45)}
-.stele .sun{position:absolute;width:86px;height:86px;left:50%;top:-43px;translate:-50% 0;color:var(--gold);background:#fbf6ea;border-radius:50%;padding:6px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
+.oa-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--bg))}
+.stele{position:relative;margin:calc(-1*clamp(110px,16vw,190px)) auto 0;max-width:1160px;text-align:center;background:var(--panel);padding:clamp(34px,5vw,64px) clamp(20px,5vw,64px) clamp(30px,4vw,50px);box-shadow:0 30px 60px -36px rgba(26,35,51,.55),inset 0 0 0 1px rgba(184,134,47,.55),inset 0 0 0 7px var(--panel),inset 0 0 0 8px rgba(184,134,47,.45)}
+.stele .sun{position:absolute;width:86px;height:86px;left:50%;top:-43px;translate:-50% 0;color:var(--gold);background:var(--panel);border-radius:50%;padding:6px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
 .stele .micro{color:var(--accent);margin-top:12px}
 .stele .display{font-size:clamp(2.1rem,1.1rem + 4.6vw,4.9rem);line-height:1.02;color:#14202f}
 .roman{font-family:var(--display);letter-spacing:.42em;color:var(--gold);font-size:.85rem;margin:.9em 0 0}
@@ -1486,7 +1591,12 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .oa-who .micro{color:var(--accent)}
 .oa-portrait{max-width:240px;margin-inline:auto;rotate:2deg}
 @media (max-width:899px){.oa-portrait{display:none}}
-.w-old-armis .card{background:#fbf6ea;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45),0 22px 44px -34px rgba(26,35,51,.55)}
+.w-old-armis .card{background:var(--panel);box-shadow:inset 0 0 0 1px rgba(184,134,47,.45),0 22px 44px -34px rgba(26,35,51,.55)}
+a.oa-link{text-decoration:none;color:inherit;transition:transform .25s ease,box-shadow .25s ease}
+a.oa-link:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px var(--accent),0 26px 48px -30px rgba(26,35,51,.62)}
+a.oa-link .body{display:flex;flex-direction:column}
+.card-cta{margin-top:auto;padding-top:14px;font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:inline-flex;align-items:center;gap:6px}
+a.oa-link:hover .card-cta{text-decoration:underline;text-underline-offset:4px}
 .w-old-armis .card .pic,.w-old-armis .god-pic,.w-old-armis .framed{position:relative;margin:12px 12px 0;padding:10px;background:linear-gradient(155deg,#efe3c6,#fbf6ea 48%,#e6d5b0);border:1px solid rgba(184,134,47,.78);box-shadow:inset 0 0 0 1px rgba(255,251,240,.9),inset 0 0 0 4px #fbf6ea,inset 0 0 0 5px rgba(184,134,47,.62),0 10px 22px -14px rgba(26,35,51,.45);transition:border-color .35s,box-shadow .35s}
 .w-old-armis .card:hover .pic,.w-old-armis .god:hover .god-pic,.w-old-armis .framed:hover{border-color:#9a6a12;box-shadow:inset 0 0 0 1px rgba(255,251,240,.95),inset 0 0 0 4px #fbf6ea,inset 0 0 0 5px rgba(184,134,47,.88),0 14px 26px -14px rgba(26,35,51,.55)}
 .w-old-armis .card .pic::before,.w-old-armis .god-pic::before,.w-old-armis .framed::before{content:"";position:absolute;inset:3px;background:__OA_CORNERS__;pointer-events:none;z-index:2}
@@ -1520,14 +1630,26 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 @media (min-width:860px){.gods-intro{grid-template-columns:1fr 1.2fr}}
 .gods-intro img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .three{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.god{position:relative;background:#fbf6ea;padding:16px 16px 20px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45)}
+.god{position:relative;background:var(--panel);padding:16px 16px 20px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.45)}
 .god h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:1.05rem;margin-bottom:.35em}
 .god p{font-size:.95em;color:var(--text-2)}
 .god .micro{margin:.6em 0 0;color:var(--accent)}
-.god.great{text-align:center;padding:22px 20px 28px;background:#0f3e47;color:#f3ead2;box-shadow:inset 0 0 0 1px rgba(212,162,76,.65),inset 0 0 0 6px #0f3e47,inset 0 0 0 7px rgba(212,162,76,.35)}
+.god.great{text-align:center;padding:22px 20px 28px;background:var(--great-bg);color:#f3ead2;box-shadow:inset 0 0 0 1px rgba(212,162,76,.65),inset 0 0 0 6px var(--great-bg),inset 0 0 0 7px rgba(212,162,76,.35)}
 .god.great h3{font-size:1.6rem;color:#f0c46a}
 .god.great p{color:#d8d6c4}
-.god.great .micro{color:#a9c1bd;margin:12px 0 6px}
+.god.great .micro{color:#d0c4a8;margin:12px 0 6px}
+.cult-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:clamp(28px,4vw,44px) 0 0}
+.cult-nav a{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:9px 14px 8px;background:var(--panel);transition:background .18s,color .18s,border-color .18s}
+.cult-nav a:hover,.cult-nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.pillars{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:clamp(28px,4vw,42px)}
+.pillar{background:var(--panel);padding:20px 22px;border-top:2px solid var(--accent);box-shadow:inset 0 0 0 1px rgba(184,134,47,.38)}
+.pillar h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:1rem;color:var(--accent);margin-bottom:.45em}
+.pillar p{font-size:.96em;color:var(--text-2)}
+.cult-lead{margin:0 auto clamp(20px,3vw,30px);text-align:center;max-width:68ch}
+.cult-extra{display:grid;gap:clamp(22px,4vw,48px);align-items:center}
+@media (min-width:860px){.cult-extra{grid-template-columns:1fr 1.15fr}}
+.cult-extra-text h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(1.35rem,1.1rem + .9vw,1.9rem);margin-bottom:.5em;color:var(--accent)}
+.cult-extra-text p{color:var(--text-2)}
 .ten{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));margin-top:var(--gap)}
 .subhead{font-family:var(--display);text-transform:uppercase;letter-spacing:.06em;font-size:clamp(1.15rem,1rem + .5vw,1.4rem);text-align:center;margin:clamp(40px,6vw,64px) 0 18px}
 .rites{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
@@ -1664,6 +1786,7 @@ def main():
     load_focus()
     importlib.reload(BV)
     importlib.reload(OA)
+    importlib.reload(OC)
     importlib.reload(SC)
     print("Resizing art...")
     build_images()
@@ -1674,6 +1797,8 @@ def main():
         "shattered-crown.html": page_shattered_crown(),
         "brightvale.html": page_brightvale(),
     }
+    for ci, c in enumerate(OC.CULTURES):
+        pages[c["slug"]] = page_culture(ci, c)
     for name, content in pages.items():
         (ROOT / name).write_text(content, encoding="utf-8")
         print(f"  wrote {name} ({len(content.encode()) // 1024} KB)")

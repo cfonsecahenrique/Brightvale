@@ -20,13 +20,13 @@ to every prompt in its section. None of them contains text or lettering.
 
 ### Location illustrations (addendum for places & landscapes)
 
-Applies to: `card_sc`, `oa_zergas`, `oa_lyx`, `oa_reef`, `oa_venagillium`, `oa_hoplonesos`, `oa_asimo`, `oa_aelunos`, `oa_zir_coast`, `sc_thornfield`, `sc_krieghorn`, `sc_woods`, `sc_mountains`, `sc_pass`, `sc_alder`, `sc_lyx`, `sc_castle`.
+Applies to: `card_sc`, `oa_zergas`, `oa_lyx`, `oa_reef`, `oa_venagillium`, `oa_hoplonesos`, `oa_asimo`, `oa_aelunos`, `oa_zir_coast`, `oa_adamantis`, `oa_cult_aldari`, `oa_cult_elves`, `oa_cult_anhiseret`, `oa_cult_athregal`, `oa_cult_steppes`, `oa_cult_ziramat`, `sc_thornfield`, `sc_krieghorn`, `sc_woods`, `sc_mountains`, `sc_pass`, `sc_alder`, `sc_lyx`, `sc_castle`.
 
 > Grounded natural hillside or elevated cliffside vantage point (never an artificial toy-like isometric diorama): anchor the lower or side foreground with dark shadowed natural foliage, grass, stone walls, or boulders opening out onto massive, realistic human geography. Settlements must look genuinely lived-in and properly scaled—dozens to hundreds of tightly packed vernacular roofs following real terrain contours, stone walls hugging ridges and river cliffs, arched stone bridges, dirt cart roads, hedged patchwork farmland, orchards, grazing pastures, timber fences, outlying farmsteads, and distant forests or mountains receding into cool atmospheric haze.
 
 ### Peoples, scenes & ancestry illustrations (addendum for non-locations)
 
-Applies to all Old Armis & Shattered Crown character and group entries (`oa_elves`, `oa_anhiseret_people`, `oa_aldari`, `sc_roderic`).
+Applies to all Old Armis & Shattered Crown character and group entries (`oa_rhetor`, `oa_elves`, `oa_anhiseret_people`, `oa_aldari`, `oa_dwarf`, `oa_dragonkin`, `sc_roderic`).
 
 > Avoid close-up RPG hero portraits, dramatic posing, ornate protagonist gear, or hyper-detailed faces staring at the camera. Instead compose as a quiet, candid environmental wide or medium-wide shot showing understated, anonymous, representative everyday folk (a solitary figure or small group of 2–4 ordinary people seen from three-quarter distance, side profile, or mid-distance going about daily life), rendered with simple, restrained anime cel/matte shading seamlessly scaled inside their richly painted homeland, architecture, and landscape so their culture and environment define the people. Keep the focal figures centred in the middle third so cards crop cleanly.
 
@@ -116,5 +116,44 @@ New and replacement illustrations queued for generation. Use the style block abo
 | `oa_aelunos` | 4:3 | Aelunos card, *replaces* | A quiet, ancient Armisian coastal city on a sheltered southeastern bay at calm blue-hour moonrise: pale moonlit limestone terraces, narrow stair-streets and colonnaded houses descending to a glassy tidal harbour with moored wooden fishing boats, and rising on the headland above the tide the open-courtyard white marble Temple of Aelun (the Dreaming Court) with pale silver-blue oil lamps glowing softly in its arches; a large pale moon hangs over the still sea casting a long silver reflection across the water, hushed and faintly otherworldly |
 | `oa_zir_coast` | 4:3 | The Crimson Coast card, *replaces* | An arid crimson desert coast of towering iron-red sandstone cliffs and sculpted mesas plunging straight into a vivid turquoise-blue sea (Hormuz coast geology): tiered terraced colonnades, pillared doorways and weathered carved dragon reliefs hewn directly into the red rock cliff-faces above a rocky cove, narrow stepped stairs descending to red-stone quays, sparse coastal palms, two small bronze-prowed Armisian scouting galleys approaching cautiously across the bright water, and jagged red mountains receding into warm desert haze |
 | `oa_aldari` | 1:1 | Peoples of the Age (The Aldari), *replaces* | A quiet candid mid-distance scene of three ordinary Aldari hill-folk (an elder clan-mother in a deep green woven wool cloak with a bronze clasp, a bearded clansman in a weathered linen tunic and fur-trimmed mantle, and a young woman with braided hair) standing on a mossy hillside path beside an ancient oak grove and steep-roofed timber longhouses in the misty green highlands of a northern peninsula, hedged pastures and rain-washed mountains receding into cool pale mist, understated and quietly proud |
+| `oa_adamantis` | 4:3 | Beyond Any Crown (Adamantis), *replaces* | Elevated coastal cliff vantage looking inland over an untamed, primeval western island-continent: sheer dark basalt cliffs and lush emerald-jade rainforest rising from a turquoise-slate surf into misty volcanic ridges; half-swallowed by creeping vines and colossal ancient trees stand weathered, nameless cyclopean stone monoliths and sunken terraced ruins far older than any empire, while faint translucent ribbons of pale luminescent aether-mist curl softly out of a deep mossy canyon; down on a narrow crescent cove at the bottom edge of the frame sit tiny, precarious timber stockades, white canvas supply tents, and two small Armisian scouting galleys anchored offshore—emphasizing how tiny the new colonists are against a vast, watchful, unmapped land |
+| `oa_rhetor` | 1:1 | Peoples of the Age (Armisians), *replaces* | A quiet candid mid-distance scene on the sunlit travertine steps of a colonnaded Mediterranean forum above a terraced white-stone imperial city: three ordinary Armisian citizens (a draped older senator or magistrate in cream-and-saffron linen speaking calmly, a young scribe holding wax tablets, and a merchant woman in a terracotta mantle carrying a woven basket) going about their morning beneath cypress trees, red-tiled roofs, and sunlit coastal hills fading into bright cerulean sky |
+| `oa_dwarf` | 1:1 | Peoples of the Age (Dwarves of Athregal), *replaces* | A quiet candid mid-distance scene on a cold, mist-swept stone quay beneath towering glacier-cut fjords and carved granite cliff-halls: three stocky, broad-shouldered bearded dwarven shipwrights and mariners in heavy slate-wool tunics, sea-weathered leather aprons, and braided beards checking oak hull-planks and coiled hemp mooring ropes beside a sturdy broad-beamed wooden seagoing vessel, snow-dusted mountains and cold teal sea-mist receding behind them |
+| `oa_dragonkin` | 1:1 | Peoples of the Age (Ziramati Dragonkin), *replaces* | A quiet candid mid-distance scene on the broad stone terrace of an Achaemenid-inspired Persian palace portico overlooking arid crimson-sandstone mesas and a distant turquoise sea: two tall, poised reptilian dragonkin figures (scaled in warm bronze-ochre and deep carnelian-crimson) dressed in classic Achaemenid Persian attire—long, finely pleated wide-sleeved court robes (*kandys*) in saffron-gold, ivory, deep lapis-indigo, and crimson trimmed with geometric rosette borders, woven patterned sashes, hammered gold armlets, and pleated Persian fabric headdresses—pausing calmly in conversation beside a shallow stone garden water-channel and slender cypresses; directly behind them rise tall fluted Achaemenid stone columns crowned with carved double-headed dragon-and-bull capitals, monumental symmetrical stone staircases with bas-relief processions, and polychrome glazed-brick friezes in turquoise, ochre, and lapis |
+
+## Old Armis Culture Pages — Optional Dedicated Hero Banners (*new slots*)
+
+Each culture subpage (`oa-*.html`) works immediately using its primary location/culture art as its hero banner (`oa-armis.html` uses `oa_hero`). Drop any of these optional `16:9` widescreen scenes into `Assets/ui/library/web/` to give that culture page its own dedicated panoramic header (append the Old Armis *Frieren* Matte Gouache style block + Location addendum).
+
+| File | Aspect | Used for | Prompt |
+|---|---|---|---|
+| `oa_cult_aldari` | 16:9 | Aldari culture banner, *new slot* | Wide autumn northern highland panorama of a rain-washed peninsula in late October: a sacred hillside ring of colossal ancient oaks blazing in burnt amber, russet gold, and copper leaves overlooking a clustered steep-roofed timber-hall village, stone-walled grazing pastures dusted with golden heather and russet bracken, winding mud-and-gravel ridge roads, pale mist drifting off steel-blue highland lakes, and distant blue-slate mountains beneath a cool crisp autumn sky |
+| `oa_cult_elves` | 16:9 | Elder Country (Elves & Halflings) banner, *new slot* | Wide twilight-dusk panorama of a colossal primeval woodland valley where sunlit mossy standing stones and slender pale-stone elven spires rise quietly out of an ocean of ancient oaks and pines, faint pale twilight mist weaving through the canopy, and along the sunny lower river-meadows a small cluster of warm turf-roofed halfling farmsteads and hedged orchards resting in quiet harmony |
+| `oa_cult_anhiseret` | 16:9 | An'Hiseret culture banner, *new slot* | Wide late-afternoon panorama of a monumental desert river valley: a broad slow jade-blue river winding through narrow green date-palm floodplains flanked by golden-sandstone cliff-temples, sun-bleached obelisks, flat-roofed mudbrick towns, felucca sails catching the amber breeze, and vast pale-ochre dunes receding into heat-shimmered horizon haze |
+| `oa_cult_athregal` | 16:9 | Athregal culture banner, *new slot* | Wide crisp northern panorama of a dramatic glaciated mountain coast: massive stepped granite harbour halls and rune-carved seawalls built directly into sheer dark cliffs above a deep indigo fjord, sturdy wooden seagoing ships moored along stone breakwaters, waterfalls tumbling down mossy crags, and snow-crowned peaks catching pale silver-gold morning light |
+| `oa_cult_steppes` | 16:9 | The Eastern Steppes culture banner, *new slot* | Wide sweeping golden-hour panorama of an endless wind-rippled sea of amber and sage steppe grass beneath an enormous pale cerulean sky with towering soft white clouds: a distant arc of round felt yurts and horse-corral fences nestled beside a shallow silver steppe river, herds of sturdy shaggy horses grazing across rolling hills, and lone distant outriders silhouetted along a ridge |
+| `oa_cult_ziramat` | 16:9 | Ziramat culture banner, *new slot* | Wide arid-horizon panorama of a grand Achaemenid-inspired desert empire built against towering iron-red sandstone cliffs and sculpted mesas above a distant turquoise gulf: crowning a colossal carved stone terrace platform stands a Persepolis-like hypostyle palace citadel of tall fluted stone columns with carved double-headed dragon-and-bull capitals, grand symmetrical double-ramp staircases adorned with bas-relief carvings, polychrome turquoise-and-ochre glazed-brick gateway arches, and walled cypress-and-palm *pairidaeza* oasis gardens fed by stone water channels; monumental rock-cut royal facades are hewn into the crimson cliffside behind, while flat-roofed ochre and terracotta mudbrick town quarters, domed cisterns, and winding caravan roads stretch down across the sun-baked plain beneath a vast luminous pale desert sky |
+
+---
+
+## Future Roadmap — Brightvale Noble House Crests
+
+Planned heraldic crests/blazons to develop later for `brightvale.html` (source blazons live in `website/content/brightvale_data.py`):
+
+- **Old Houses (6)**:
+  - **Aerincorvus** — Crow on silver ivy
+  - **Aurelian** — Golden eagle above a half-submerged sun
+  - **Iyengar** — Crossed blade and quill over an open fist
+  - **Kaewdyn** — Silver lion holding a pale dragon's scale
+  - **Lugner** — Lidded eye over a burning candle
+  - **Von Zoltraak** — Flame in an open hand
+- **Recent Houses (5)**:
+  - **Ashwood** — Great oak with extending roots
+  - **Drevorn** — Closed fist gripping scales
+  - **Kaze** — *(blazon to be designed — Orcenfolk horse-messenger relay)*
+  - **Ravenna** — Crow in flight over a forked road
+  - **Thalum** — Pickaxe and mason's level crossed
+- **Dwarven Clans of Hvergi (3)** *(optional companion clan seals)*:
+  - **Stiórmund** · **Hjalrim** · **Sigr**
 
 Any file you drop into `Assets/ui/library/web/` is picked up under its own name, so a file named after any key in `IMAGES` (in `website/build.py`) replaces that image.

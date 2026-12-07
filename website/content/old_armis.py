@@ -179,24 +179,42 @@ FACTIONS = [
     },
 ]
 
-# (image key or None, name, subtitle, text)
+# Neutral/contested frontiers on the Old Armis hub (do not belong to a single culture)
+FRONTIERS = [
+    ("oa_adamantis", "Adamantis", "The contested isle",
+     "A large, dangerous, unexplored island in the western waters, where the reaches of all three powers overlap. To Armis it is <em>Adamantis</em>, the Untamed; to Athregal <em>Rei&eth;rey</em>, the Wrath-Isle; to Ziramat <em>Ti&acirc;mtu</em>, after the World-Mother of dragons. All three have footholds on its shores, and it bleeds raw Aether. None has reached its heart."),
+    ("oa_reef", "Borkum Reef", "Haven of the cast-off",
+     "A maze of low islets, hidden channels and drowned wrecks two days west of the Titan's Sword, astride the sea-lanes the western voyages depend on. Deserters, exiles, smugglers and escaped bondsmen have made it a haven, and the Reef-Born are becoming a power."),
+    ("oa_wildlands", "The Wildlands", "Beyond the Mountains of Roderic",
+     "The cold, empty country north of Wallia: highland, peat bog and tundra, then a second mountain wall. The tribes who live there are goblinoids, and the land is as dangerous as they are. Only two high passes lead south."),
+]
+
+# (image key or None, name, subtitle, text, culture page href)
 PEOPLES = [
     ("oa_rhetor", "Armisians", "Children of the Empire",
-     "Merchants, philosophers, shipwrights and admirals of a confederation more than a monolith: an imperial core ringed by proud, half-independent city-states, each with a god of its own. Restless, brilliant and certain that the horizon is a promise."),
+     "Merchants, philosophers, shipwrights and admirals of a confederation more than a monolith: an imperial core ringed by proud, half-independent city-states, each with a god of its own. Restless, brilliant and certain that the horizon is a promise.",
+     "oa-armis.html"),
     ("oa_anhiseret_people", "An'Hisereti", "The old south",
-     "A conquered people who were ancient when Armis was a fishing town. They bow to the Empire's governors and keep their own rites of the dead, and they remember the centuries when their god-princes did not die."),
+     "A conquered people who were ancient when Armis was a fishing town. They bow to the Empire's governors and keep their own rites of the dead, and they remember the centuries when their god-princes did not die.",
+     "oa-anhiseret.html"),
     ("oa_aldari", "The Aldari", "People of the grove",
-     "Hill and forest clans of the northwestern peninsula, who kept the faith of Elda under their clan-mothers long before Armis existed. Armisians call them barbarians. Every Aldari alive can name the year their family stopped being free."),
+     "Hill and forest clans of the northwestern peninsula, who kept the faith of Elda under their clan-mothers long before Armis existed. Armisians call them barbarians. Every Aldari alive can name the year their family stopped being free.",
+     "oa-aldari.html"),
     ("oa_elves", "The Elves", "The elder people",
-     "A conquered people, assimilated into a younger empire, who live two or three thousand years. Humans call them deathless. They tend monuments older than their own memory and remember first-hand ages that Armisians know only as myth."),
+     "A conquered people, assimilated into a younger empire, who live two or three thousand years. Humans call them deathless. They tend monuments older than their own memory and remember first-hand ages that Armisians know only as myth.",
+     "oa-elves.html"),
     ("oa_halflings", "The Halflings", "The quiet hill-folk",
-     "Small, stubborn farmers and singers of the high green valleys around Medessos, who dig their homes into the hillsides and keep songs older than any empire. They are the oldest neighbours of the Fae, and they have survived by being too quiet and too remote for Armis to bother conquering."),
+     "Small, stubborn farmers and singers of the high green valleys around Medessos, who dig their homes into the hillsides and keep songs older than any empire. They are the oldest neighbours of the Fae, and they have survived by being too quiet and too remote for Armis to bother conquering.",
+     "oa-elves.html#halflings"),
     ("oa_orcenfolk", "Orcenfolk", "Horse-lords of the Eastern Steppes",
-     "Nomad riders and mounted archers of the vast grass plains east of the heartland, worshipping the Endless Sky and moving with their herds and felt tents. Divided, they trade horses and eastern wares at imperial gates; united under a Great Kha, they are the frontier the Empire buys off and calls it gifts."),
+     "Nomad riders and mounted archers of the vast grass plains east of the heartland, worshipping the Endless Sky and moving with their herds and felt tents. Divided, they trade horses and eastern wares at imperial gates; united under a Great Kha, they are the frontier the Empire buys off and calls it gifts.",
+     "oa-steppes.html"),
     ("oa_dwarf", "Dwarves of Athregal", "The newest neighbours",
-     "Iron-masters from across the ocean. First contact at Zergas began as a war and became an uneasy trade; small Dwarven quarters are only now appearing in Pattis and Armis. Their craft is a new luxury, and a new dependency."),
+     "Iron-masters from across the ocean. First contact at Zergas began as a war and became an uneasy trade; small Dwarven quarters are only now appearing in Pattis and Armis. Their craft is a new luxury, and a new dependency.",
+     "oa-athregal.html"),
     ("oa_dragonkin", "Ziramati Dragonkin", "Brood of the Dragon-Queen",
-     "Scaled, draconic folk of the crimson deserts, reckoned the lesser kin of the Dragon-Queen they serve. Their society passes authority through the female line, and they weave Aether in ways the Empire's scholars cannot yet account for."),
+     "Scaled, draconic folk of the crimson deserts, reckoned the lesser kin of the Dragon-Queen they serve. Their society passes authority through the female line, and they weave Aether in ways the Empire's scholars cannot yet account for.",
+     "oa-ziramat.html"),
 ]
 
 WEAVE_INTRO = "Two and a half centuries ago Armisian arcanists learned to command the Weave at full flood, drawing power directly and reliably from the elemental planes. Everything that defines the Empire's height, its fleets, its wealth, its wonders, flows from that single breakthrough."

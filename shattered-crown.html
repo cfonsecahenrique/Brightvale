@@ -177,6 +177,11 @@ const extractItem=(el)=>{
   title='The Gods';
   const l=q(el.closest('.gods-intro'),'.lead');
   body=l?l.outerHTML:'';
+ }else if(el.closest('.cult-extra')){
+  const ce=el.closest('.cult-extra');
+  title=q(ce,'.cult-extra-text h3')?q(ce,'.cult-extra-text h3').innerHTML:'';
+  sub=q(ce,'.cult-extra-text .micro')?q(ce,'.cult-extra-text .micro').innerHTML:'';
+  body=[...ce.querySelectorAll('.cult-extra-text p:not(.micro)')].map(p=>'<p>'+p.innerHTML+'</p>').join('');
  }else if(el.closest('.legend-fig')){
   title='The Legend of the Crown';
   const pa=q(el.closest('.legend'),'.parchment');
