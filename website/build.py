@@ -23,6 +23,7 @@ To add or swap art: edit IMAGES below (key -> path in the vault). Resized copies
 regenerated only when the source is newer than the copy.
 """
 import html
+import importlib
 import json
 import pathlib
 import re
@@ -188,6 +189,22 @@ CARD_W = (480, 960, 1600)
 HEROES = {"bv_w1", "oa_hero", "sc_hero", "bv_hero", "bv_umbra", "oa_forum", "sc_castle"}
 MAPS = {"world_map", "bv_map"}
 META = {}
+FOCUS_FILE = HERE / "focus.json"
+FOCUS = {}
+
+
+def load_focus():
+    FOCUS.clear()
+    if FOCUS_FILE.exists():
+        try:
+            data = json.loads(FOCUS_FILE.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                FOCUS.update(data)
+        except Exception as e:
+            print(f"  ! could not read {FOCUS_FILE.name}: {e}")
+
+
+load_focus()
 
 
 def build_images():
@@ -233,7 +250,11 @@ def strip_tags(s):
     return re.sub(r"<[^>]+>", "", html.unescape(s))
 
 
-def pic(key, alt="", sizes="100vw", cls="", eager=False):
+def ed(ref):
+    return f' data-e="{esc(ref)}"' if ref else ""
+
+
+def pic(key, alt="", sizes="100vw", cls="", eager=False, slot=None):
     m = META.get(key)
     if not m:
         return ""
@@ -242,8 +263,23 @@ def pic(key, alt="", sizes="100vw", cls="", eager=False):
     mid = ws[min(1, len(ws) - 1)]
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ""
+    cid = slot or key
+    f = FOCUS.get(cid) or FOCUS.get(key)
+    st = ""
+    if isinstance(f, dict):
+        parts = []
+        if f.get("pos"):
+            parts.append(f'--fp:{f["pos"]}')
+        z = f.get("zoom")
+        if z is not None and abs(float(z) - 1.0) > 0.005:
+            parts.append(f'--fz:{float(z):.3g}')
+        if parts:
+            st = f' style="{";".join(parts)}"'
+    elif isinstance(f, str) and f.strip():
+        st = f' style="--fp:{esc(f.strip())}"'
     return (f'<img{c} src="website/img/{key}-{mid}.jpg" srcset="{srcset}" sizes="{sizes}" '
-            f'width="{m["w"]}" height="{m["h"]}" alt="{esc(alt)}" data-full="website/img/{key}-{ws[-1]}.jpg" {load} decoding="async">')
+            f'width="{m["w"]}" height="{m["h"]}" alt="{esc(alt)}" data-full="website/img/{key}-{ws[-1]}.jpg" '
+            f'data-crop="{esc(cid)}"{st} {load} decoding="async">')
 
 
 def biggest(key):
@@ -344,11 +380,11 @@ def divider(id_, label, cap="", ornament=SPARK):
 SIZES_CARD = "(min-width:1200px) 400px, (min-width:620px) 48vw, 92vw"
 
 
-def card(key, title, sub, text, cls="", alt=None):
-    p = (f'<div class="pic"><div class="pic-in">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD)}</div></div>' if key in META
+def card(key, title, sub, text, cls="", alt=None, slot=None, e_title=None, e_sub=None, e_text=None):
+    p = (f'<div class="pic"><div class="pic-in">{pic(key, alt if alt is not None else strip_tags(title), SIZES_CARD, slot=slot)}</div></div>' if key in META
          else f'<div class="pic blank"><div class="pic-in">{svg(ROSETTE, "rose")}<span class="initial">{strip_tags(title).replace("The ", "")[0]}</span></div></div>')
-    s = f'<p class="sub">{sub}</p>' if sub else ""
-    return f'<article class="card reveal {cls}">{p}<div class="body"><h3>{title}</h3>{s}<p>{text}</p></div></article>'
+    s = f'<p class="sub"{ed(e_sub)}>{sub}</p>' if sub else ""
+    return f'<article class="card reveal {cls}">{p}<div class="body"><h3{ed(e_title)}>{title}</h3>{s}<p{ed(e_text)}>{text}</p></div></article>'
 
 
 def medallion(key, alt, cls=""):
@@ -356,11 +392,11 @@ def medallion(key, alt, cls=""):
             f'{svg(RINGS, "rings")}</figure>')
 
 
-def atlas(key, caption, alt):
+def atlas(key, caption, alt, e_cap=None):
     return f"""<figure class="atlas reveal">
   <a href="{biggest(key)}" data-lightbox data-alt="{esc(alt)}" aria-label="Open the full map">{pic(key, alt, "(min-width:1240px) 1240px, 100vw")}</a>
   {svg(RINGS, "atlas-rings")}
-  <figcaption><span class="micro">The Atlas</span><span class="atlas-cap">{caption}</span><span class="atlas-hint">Tap to enlarge</span></figcaption>
+  <figcaption><span class="micro">The Atlas</span><span class="atlas-cap"{ed(e_cap)}>{caption}</span><span class="atlas-hint">Tap to enlarge</span></figcaption>
 </figure>"""
 
 
@@ -387,16 +423,17 @@ if('IntersectionObserver' in window){
  reveals.forEach(el=>rv.observe(el));
 }else reveals.forEach(el=>el.classList.add('in'));
 const dlg=d.getElementById('lightbox');
-const show=(src,alt)=>{if(!dlg||!dlg.showModal)return false;const i=dlg.querySelector('img');i.src=src;i.alt=alt||'';dlg.querySelector('.lb-cap').textContent=alt||'';dlg.showModal();return true};
-d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(show(a.href,a.dataset.alt))e.preventDefault()}));
+const show=(src,alt)=>{if(d.body.classList.contains('editing')||!dlg||!dlg.showModal)return false;const i=dlg.querySelector('img');i.src=src;i.alt=alt||'';dlg.querySelector('.lb-cap').textContent=alt||'';dlg.showModal();return true};
+d.querySelectorAll('a[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{if(d.body.classList.contains('editing')){e.preventDefault();return}if(show(a.href,a.dataset.alt))e.preventDefault()}));
 d.querySelectorAll('img[data-full]').forEach(im=>{if(im.closest('a,.umbra-bg,.annals-bg'))return;const host=im.closest('.shards')||im;
  host.classList.add('zoomable');if(host.dataset.zoom)return;host.dataset.zoom=1;host.tabIndex=0;host.setAttribute('role','button');host.setAttribute('aria-label','View full size'+(im.alt?': '+im.alt:''));
- const go=()=>show(im.dataset.full,im.alt||host.getAttribute('aria-label').replace(/^View full size:? ?/,''));
+ const go=()=>{if(d.body.classList.contains('editing'))return;show(im.dataset.full,im.alt||host.getAttribute('aria-label').replace(/^View full size:? ?/,''))};
  host.addEventListener('click',go);host.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 if(dlg)dlg.addEventListener('click',()=>dlg.close());
 d.querySelectorAll('[data-era-filter]').forEach(b=>b.addEventListener('click',()=>{const era=b.dataset.eraFilter;
  d.querySelectorAll('[data-era-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
  d.querySelectorAll('.tl-item').forEach(li=>{li.hidden=!(era==='all'||li.dataset.era===era)})}));
+if(/[?&](edit|crop)=1/.test(location.search)){const s=d.createElement('script');s.src='website/editor.js';d.body.appendChild(s)}
 })();"""
 
 
@@ -417,9 +454,9 @@ def page_home():
     cards = "".join(f"""
     <a class="age reveal" data-world="{k}" href="{href}">
       <div class="age-arch"><div class="age-img">{pic(img, "", "(min-width:1100px) 400px, (min-width:700px) 31vw, 92vw")}</div><span class="age-num">{num}</span></div>
-      <div class="age-plaque"><p class="micro">{label}</p><h2>{name}</h2><p class="age-text">{blurb}</p>
+      <div class="age-plaque"><p class="micro"{ed(f'bp:WORLD_CARDS[{idx}][4]')}>{label}</p><h2{ed(f'bp:WORLD_CARDS[{idx}][5]')}>{name}</h2><p class="age-text"{ed(f'bp:WORLD_CARDS[{idx}][6]')}>{blurb}</p>
         <div class="age-foot">{"".join(f'<span class="sys">{x}</span>' for x in SYSTEMS[k])}<span class="enter">Enter <span aria-hidden="true">&rarr;</span></span></div></div>
-    </a>""" for k, href, img, num, label, name, blurb in WORLD_CARDS)
+    </a>""" for idx, (k, href, img, num, label, name, blurb) in enumerate(WORLD_CARDS))
     tables = "".join(f'<li><a href="{href}">{name}</a><span>{" or ".join(SYSTEMS[k])}</span></li>' for k, href, _i, _n, _l, name, _b in WORLD_CARDS)
     return (head("home", "Emberdawn: Choose Your World",
                  "The player's primer for the worlds of Emberdawn: Old Armis, The Shattered Crown and Brightvale.", "card_bv")
@@ -459,38 +496,52 @@ def page_home():
 def page_old_armis():
     nav = [("premise", "Premise"), ("world", "Known World"), ("peoples", "Peoples"), ("weave", "The Weave"),
            ("gods", "The Gods"), ("designs", "Designs"), ("chronicle", "Chronicle")]
-    premise = "".join(f"<p>{p}</p>" for p in OA.PREMISE)
-    def gallery(items):
-        return f'<div class="grid g3 places">{"".join(card(k, n, s, t, "oa-card") for k, n, s, t in items)}</div>'
+    premise = "".join(f'<p{ed(f"oa:PREMISE[{i}]")}>{p}</p>' for i, p in enumerate(OA.PREMISE))
+    def gallery(items, base):
+        return f'<div class="grid g3 places">{"".join(card(k, n, s, t, "oa-card", e_title=f"{base}[{ii}][1]", e_sub=f"{base}[{ii}][2]", e_text=f"{base}[{ii}][3]") for ii, (k, n, s, t) in enumerate(items))}</div>'
     fac_nav = "".join(f'<a href="#f-{f["id"]}">{f["name"]}</a>' for f in OA.FACTIONS)
     factions = ""
-    for f in OA.FACTIONS:
+    for fi, f in enumerate(OA.FACTIONS):
         body = ""
-        for gname, gsub, gintro, items in ([(g[0], g[1], g[2], g[3]) for g in f["groups"]] if len(f["groups"][0]) == 4
-                                          else [(None, None, None, g[2]) for g in f["groups"]]):
+        fbase = f"oa:FACTIONS[{fi}]"
+        for gi, g in enumerate(f["groups"]):
+            has4 = len(g) == 4
+            gname, gsub, gintro, items = g if has4 else (None, None, None, g[2])
+            gbase = f"{fbase}['groups'][{gi}]"
             if gname:
-                body += (f'<div class="realm-head reveal"><h4>{gname}</h4><p class="micro">{gsub}</p>'
-                         f'<p class="realm-intro">{gintro}</p></div>')
-            body += gallery(items)
+                body += (f'<div class="realm-head reveal"><h4{ed(f"{gbase}[0]")}>{gname}</h4>'
+                         f'<p class="micro"{ed(f"{gbase}[1]")}>{gsub}</p>'
+                         f'<p class="realm-intro"{ed(f"{gbase}[2]")}>{gintro}</p></div>')
+            body += gallery(items, f"{gbase}[{3 if has4 else 2}]")
+        ek = f"{fbase}['kicker']"
+        en = f"{fbase}['name']"
+        ei = f"{fbase}['intro']"
         factions += (f'<section class="faction" id="f-{f["id"]}"><header class="faction-head reveal">'
-                     f'<p class="micro">{f["kicker"]}</p><h3>{f["name"]}</h3><p>{f["intro"]}</p></header>{body}</section>')
-    peoples = "".join(card(k, n, s, t, "oa-card oa-person") for k, n, s, t in OA.PEOPLES)
-    weave = "".join(f'<div class="weave-item reveal"><h3>{t}</h3><p>{x}</p></div>' for t, x in OA.WEAVE)
+                     f'<p class="micro"{ed(ek)}>{f["kicker"]}</p>'
+                     f'<h3{ed(en)}>{f["name"]}</h3>'
+                     f'<p{ed(ei)}>{f["intro"]}</p></header>{body}</section>')
+    peoples = "".join(card(k, n, s, t, "oa-card oa-person",
+                           slot=(f"oa_{k}" if not k.startswith("oa_") else k),
+                           e_title=f"oa:PEOPLES[{i}][1]", e_sub=f"oa:PEOPLES[{i}][2]", e_text=f"oa:PEOPLES[{i}][3]")
+                      for i, (k, n, s, t) in enumerate(OA.PEOPLES))
+    weave = "".join(f'<div class="weave-item reveal"><h3{ed(f"oa:WEAVE[{i}][0]")}>{t}</h3><p{ed(f"oa:WEAVE[{i}][1]")}>{x}</p></div>'
+                    for i, (t, x) in enumerate(OA.WEAVE))
     def god_pic(n, sizes="(min-width:980px) 380px, 92vw"):
         slug = re.sub(r"[^a-z0-9]", "", html.unescape(strip_tags(n)).lower().replace("ē", "e"))
         k = "oa_god_" + slug
         return f'<div class="god-pic pic"><div class="pic-in">{pic(k, strip_tags(n), sizes)}</div></div>' if k in META else ""
-    three = "".join(f'<article class="god great reveal">{god_pic(n)}<p class="micro">Patron of {c}</p><h3>{n}</h3><p>{d}</p></article>'
-                    for n, d, c in OA.THREE)
-    ten = "".join(f'<article class="god reveal">{god_pic(n, "(min-width:980px) 240px, 46vw")}<h3>{n}</h3><p>{d}</p><p class="micro">{c}</p></article>'
-                  for n, d, c in OA.TEN)
-    rites = "".join(f'<article class="rite reveal"><h3>{t}</h3><p>{x}</p></article>' for t, x in OA.RITES)
-    hooks = "".join(f"""<li class="hook reveal"><div class="pic">{pic(k, strip_tags(t), SIZES_CARD)}</div>
-      <div class="body"><span class="hook-n">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i]}</span><h3>{t}</h3><p>{x}</p></div></li>"""
+    three = "".join(f'<article class="god great reveal">{god_pic(n)}<p class="micro">Patron of <span{ed(f"oa:THREE[{i}][2]")}>{c}</span></p><h3{ed(f"oa:THREE[{i}][0]")}>{n}</h3><p{ed(f"oa:THREE[{i}][1]")}>{d}</p></article>'
+                    for i, (n, d, c) in enumerate(OA.THREE))
+    ten = "".join(f'<article class="god reveal">{god_pic(n, "(min-width:980px) 240px, 46vw")}<h3{ed(f"oa:TEN[{i}][0]")}>{n}</h3><p{ed(f"oa:TEN[{i}][1]")}>{d}</p><p class="micro"{ed(f"oa:TEN[{i}][2]")}>{c}</p></article>'
+                  for i, (n, d, c) in enumerate(OA.TEN))
+    rites = "".join(f'<article class="rite reveal"><h3{ed(f"oa:RITES[{i}][0]")}>{t}</h3><p{ed(f"oa:RITES[{i}][1]")}>{x}</p></article>'
+                    for i, (t, x) in enumerate(OA.RITES))
+    hooks = "".join(f"""<li class="hook reveal"><div class="pic">{pic(k, strip_tags(t), SIZES_CARD, slot=f"oa_hook_{i}")}</div>
+      <div class="body"><span class="hook-n">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][i]}</span><h3{ed(f"oa:HOOKS[{i}][1]")}>{t}</h3><p{ed(f"oa:HOOKS[{i}][2]")}>{x}</p></div></li>"""
                     for i, (k, t, x) in enumerate(OA.HOOKS))
-    chron = "".join(f'<li class="reveal"><span class="when">{w}</span><div><h3>{t}</h3><p>{x}</p></div></li>'
-                    for w, t, x in OA.CHRONICLE)
-    who = "".join(f"<p>{p}</p>" for p in OA.WHO)
+    chron = "".join(f'<li class="reveal"><span class="when"{ed(f"oa:CHRONICLE[{i}][0]")}>{w}</span><div><h3{ed(f"oa:CHRONICLE[{i}][1]")}>{t}</h3><p{ed(f"oa:CHRONICLE[{i}][2]")}>{x}</p></div></li>'
+                    for i, (w, t, x) in enumerate(OA.CHRONICLE))
+    who = "".join(f'<p{ed(f"oa:WHO[{i}]")}>{p}</p>' for i, p in enumerate(OA.WHO))
     return (head("old-armis", "Old Armis: An Age of Azure and Gold",
                  "The player's primer for Old Armis: the Armisian Empire at its zenith, 4850 years after the Founding.", "oa_hero")
             + '<body class="w-old-armis" id="top">\n' + topbar("Old Armis", nav) + f"""
@@ -500,10 +551,10 @@ def page_old_armis():
   <div class="wrap">
     <div class="stele" id="premise">
       {svg(SUN, "sun")}
-      <p class="micro">{OA.KICKER}</p>
-      <h1 class="display">{OA.TITLE}</h1>
-      <p class="roman" aria-hidden="true">{OA.ROMAN}</p>
-      <p class="hero-sub">{OA.TAGLINE}</p>
+      <p class="micro"{ed("oa:KICKER")}>{OA.KICKER}</p>
+      <h1 class="display"{ed("oa:TITLE")}>{OA.TITLE}</h1>
+      <p class="roman" aria-hidden="true"{ed("oa:ROMAN")}>{OA.ROMAN}</p>
+      <p class="hero-sub"{ed("oa:TAGLINE")}>{OA.TAGLINE}</p>
       {systems("old-armis")}
       <div class="meander" aria-hidden="true"></div>
       <div class="stele-text">{premise}</div>
@@ -517,7 +568,7 @@ def page_old_armis():
     <figure class="oa-portrait framed"><div class="pic-in">{pic("oa_admiral", "An Armisian admiral holding a compass", "(min-width:960px) 260px, 50vw")}</div></figure>
   </section>
   {divider("world", "The Known World", "cities, seas and the edge of the map", LAUREL)}
-  {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world")}
+  {atlas("world_map", OA.ATLAS_CAPTION, "Map of the known world", e_cap="oa:ATLAS_CAPTION")}
   <nav class="faction-nav reveal" aria-label="Factions">{fac_nav}</nav>
   {factions}
   {divider("peoples", "Peoples of the Age", "who you might be, and who you will meet", LAUREL)}
@@ -528,13 +579,13 @@ def page_old_armis():
     {divider("", "The Weave", "the engine of the golden age", SUN)}
     <div class="weave-grid">
       <figure class="weave-fig framed reveal"><div class="pic-in">{pic("oa_weave", "An aetherweaver channelling light before a temple", "(min-width:960px) 45vw, 100vw")}</div></figure>
-      <div><p class="lead reveal">{OA.WEAVE_INTRO}</p><div class="weave-items">{weave}</div></div>
+      <div><p class="lead reveal"{ed("oa:WEAVE_INTRO")}>{OA.WEAVE_INTRO}</p><div class="weave-items">{weave}</div></div>
     </div>
   </div>
 </section>
 <div class="wrap">
   {divider("gods", "The Gods", "Three great, Ten lesser, one city each", LAUREL)}
-  <div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead">{OA.GODS_INTRO}</p></div>
+  <div class="gods-intro reveal"><figure class="framed"><div class="pic-in">{pic("oa_temples", "Columns and altars beneath a starry sky", "(min-width:960px) 40vw, 100vw")}</div></figure><p class="lead"{ed("oa:GODS_INTRO")}>{OA.GODS_INTRO}</p></div>
   <div class="three">{three}</div>
   <div class="ten">{ten}</div>
   <h3 class="subhead reveal">Voyage-Rites, the heart of the faith</h3>
@@ -543,7 +594,7 @@ def page_old_armis():
   <ol class="hooks g3">{hooks}</ol>
   {divider("chronicle", "What Every Citizen Knows", "the story the Empire tells about itself", LAUREL)}
   <ol class="frieze">{chron}</ol>
-  <p class="closing reveal">{OA.CLOSING}</p>
+  <p class="closing reveal"{ed("oa:CLOSING")}>{OA.CLOSING}</p>
 </div>
 </main>
 """ + footer("Old Armis"))
@@ -553,16 +604,19 @@ def page_old_armis():
 def page_shattered_crown():
     nav = [("premise", "Premise"), ("realm", "The Realm"), ("frontier", "Frontier"), ("legend", "The Legend"),
            ("history", "History"), ("faith", "Faith"), ("board", "Bounties")]
-    premise = "".join(f"<p>{p}</p>" for p in SC.PREMISE)
-    realm = "".join(card(k, n, s, t, "sc-card") for k, n, s, t in SC.REALM)
-    frontier = "".join(card(k, n, s, t, "sc-card") for k, n, s, t in SC.FRONTIER)
-    legend = "".join(f"<p>{p}</p>" for p in SC.LEGEND)
-    hist = "".join(f'<li class="reveal"><span class="num">{n}</span><div><h3>{t}</h3><p>{x}</p></div></li>'
-                   for n, t, x in SC.HISTORY)
-    faith = "".join(f'<article class="faith reveal">{svg(TREE, "tree")}<h3>{t}</h3><p>{x}</p></article>' for t, x in SC.FAITH)
+    premise = "".join(f'<p{ed(f"sc:PREMISE[{i}]")}>{p}</p>' for i, p in enumerate(SC.PREMISE))
+    realm = "".join(card(k, n, s, t, "sc-card", e_title=f"sc:REALM[{i}][1]", e_sub=f"sc:REALM[{i}][2]", e_text=f"sc:REALM[{i}][3]")
+                    for i, (k, n, s, t) in enumerate(SC.REALM))
+    frontier = "".join(card(k, n, s, t, "sc-card", e_title=f"sc:FRONTIER[{i}][1]", e_sub=f"sc:FRONTIER[{i}][2]", e_text=f"sc:FRONTIER[{i}][3]")
+                       for i, (k, n, s, t) in enumerate(SC.FRONTIER))
+    legend = "".join(f'<p{ed(f"sc:LEGEND[{i}]")}>{p}</p>' for i, p in enumerate(SC.LEGEND))
+    hist = "".join(f'<li class="reveal"><span class="num"{ed(f"sc:HISTORY[{i}][0]")}>{n}</span><div><h3{ed(f"sc:HISTORY[{i}][1]")}>{t}</h3><p{ed(f"sc:HISTORY[{i}][2]")}>{x}</p></div></li>'
+                   for i, (n, t, x) in enumerate(SC.HISTORY))
+    faith = "".join(f'<article class="faith reveal">{svg(TREE, "tree")}<h3{ed(f"sc:FAITH[{i}][0]")}>{t}</h3><p{ed(f"sc:FAITH[{i}][1]")}>{x}</p></article>'
+                    for i, (t, x) in enumerate(SC.FAITH))
     rots = ["-1.6deg", "1.2deg", "-.6deg", "1.8deg"]
     notices = "".join(f"""<article class="notice reveal" style="--rot:{rots[i % 4]}"><span class="pin" aria-hidden="true"></span>
-      <p class="micro">Bounty</p><h3>{t}</h3><p class="by">Posted by {b}</p><p>{x}</p></article>""" for i, (t, b, x) in enumerate(SC.NOTICES))
+      <p class="micro">Bounty</p><h3{ed(f"sc:NOTICES[{i}][0]")}>{t}</h3><p class="by">Posted by <span{ed(f"sc:NOTICES[{i}][1]")}>{b}</span></p><p{ed(f"sc:NOTICES[{i}][2]")}>{x}</p></article>""" for i, (t, b, x) in enumerate(SC.NOTICES))
     shard = pic("sc_hero", "", "(min-width:1240px) 1240px, 100vw", eager=True)
     return (head("shattered-crown", "The Shattered Crown: The Aldari Realm",
                  "The player's primer for The Shattered Crown: the Aldari Realm, the northern frontier, and the legend of Roderic's broken crown.", "sc_hero")
@@ -574,15 +628,15 @@ def page_shattered_crown():
   </div>
   <div class="sc-cap">
     {svg(CROWN, "crown")}
-    <p class="micro">{SC.KICKER}</p>
-    <h1 class="display">{SC.TITLE}</h1>
-    <p class="hero-sub">{SC.TAGLINE}</p>
+    <p class="micro"{ed("sc:KICKER")}>{SC.KICKER}</p>
+    <h1 class="display"{ed("sc:TITLE")}>{SC.TITLE}</h1>
+    <p class="hero-sub"{ed("sc:TAGLINE")}>{SC.TAGLINE}</p>
     {systems("shattered-crown")}
   </div>
 </section>
 <div class="wrap">
   <section class="sc-premise" id="premise">
-    <article class="parchment dropcap reveal">{premise}<p class="start">{SC.START}</p></article>
+    <article class="parchment dropcap reveal">{premise}<p class="start"{ed("sc:START")}>{SC.START}</p></article>
     {medallion("sc_medal", "A ruined tower on a green hill", "reveal")}
   </section>
   {divider("realm", "The Realm", "Ezaro, and the cities everyone is watching", CROWN)}
@@ -603,11 +657,11 @@ def page_shattered_crown():
   </div>
 </section>
 <div class="wrap">
-  {divider("faith", "The Old Faith", SC.FAITH_INTRO, TREE)}
+  {divider("faith", "The Old Faith", f'<span{ed("sc:FAITH_INTRO")}>{SC.FAITH_INTRO}</span>', TREE)}
   <div class="faiths">{faith}</div>
   {divider("board", "The Thornfield Board", "bounties posted this season", CROWN)}
   <div class="board">{notices}</div>
-  <p class="closing reveal">{SC.CLOSING}</p>
+  <p class="closing reveal"{ed("sc:CLOSING")}>{SC.CLOSING}</p>
 </div>
 </main>
 """ + footer("The Shattered Crown"))
@@ -676,41 +730,45 @@ def page_brightvale():
     chap = "".join(f"""<a class="chapter reveal" href="#{i}"><div class="arch">{pic(k, "", "(min-width:1100px) 150px, 45vw")}<span class="num">{n + 1:02d}</span></div>
       <div class="plaque"><span class="title">{t}</span><span class="sub">{s}</span></div></a>""" for n, (i, t, s, k) in enumerate(chapters))
 
-    places = "".join(card(PLACE_IMG[k], n, "", d, "bv-card") for k, n, d in BV.PLACES)
-    stages = "".join(f'<li class="reveal"><span class="stage-n">{i + 1}</span><h3>{n}</h3><p>{d}</p></li>' for i, (n, d) in enumerate(BV.UMBRA_STAGES))
+    places = "".join(card(PLACE_IMG[k], n, "", d, "bv-card", e_title=f"bv:PLACES[{i}][1]", e_text=f"bv:PLACES[{i}][2]")
+                     for i, (k, n, d) in enumerate(BV.PLACES))
+    stages = "".join(f'<li class="reveal"><span class="stage-n">{i + 1}</span><h3{ed(f"bv:UMBRA_STAGES[{i}][0]")}>{n}</h3><p{ed(f"bv:UMBRA_STAGES[{i}][1]")}>{d}</p></li>'
+                     for i, (n, d) in enumerate(BV.UMBRA_STAGES))
     beasts = "".join(f'<figure class="beast">{pic(f"bv_m{i}", "An Umbra-touched creature", "(min-width:700px) 240px, 60vw")}</figure>' for i in range(1, 11))
     beasts += f'<figure class="beast">{pic("bv_hdragon", "A hollowed dragon", "(min-width:700px) 240px, 60vw")}</figure>'
 
-    def ancestry(key, name, sub, lead, magic, names):
+    def ancestry(i, key, name, sub, lead, magic, names):
         k = f"bv_anc_{key}" if f"bv_anc_{key}" in META else ("bv_orcs" if key == "orcenfolk" else None)
         art = f'<div class="anc-art pic"><div class="pic-in">{pic(k, name, SIZES_CARD)}</div></div>' if k else ""
-        return f"""<article class="card anc reveal">{art}<div class="body"><div class="anc-head"><span class="ico">{ICONS[key]}</span><div><h3>{name}</h3><p class="sub">{sub}</p></div></div>
-      <p>{lead}</p><details><summary>Magic &amp; tradition</summary><p>{magic}</p><p class="names"><span class="micro">Names</span> {names}</p></details></div></article>"""
-    ancestries = "".join(ancestry(*a) for a in BV.ANCESTRIES)
-    communities = "".join(f'<div class="community reveal"><h4>{n}</h4><p>{d}</p></div>' for n, d in BV.COMMUNITIES)
-    standings = "".join(f'<article class="standing reveal st-{k.lower()}"><h3>{n}</h3><p>{d}</p></article>' for k, n, d in BV.STANDINGS)
+        return f"""<article class="card anc reveal">{art}<div class="body"><div class="anc-head"><span class="ico">{ICONS[key]}</span><div><h3{ed(f"bv:ANCESTRIES[{i}][1]")}>{name}</h3><p class="sub"{ed(f"bv:ANCESTRIES[{i}][2]")}>{sub}</p></div></div>
+      <p{ed(f"bv:ANCESTRIES[{i}][3]")}>{lead}</p><details><summary>Magic &amp; tradition</summary><p{ed(f"bv:ANCESTRIES[{i}][4]")}>{magic}</p><p class="names"><span class="micro">Names</span> <span{ed(f"bv:ANCESTRIES[{i}][5]")}>{names}</span></p></details></div></article>"""
+    ancestries = "".join(ancestry(i, *a) for i, a in enumerate(BV.ANCESTRIES))
+    communities = "".join(f'<div class="community reveal"><h4{ed(f"bv:COMMUNITIES[{i}][0]")}>{n}</h4><p{ed(f"bv:COMMUNITIES[{i}][1]")}>{d}</p></div>'
+                          for i, (n, d) in enumerate(BV.COMMUNITIES))
+    standings = "".join(f'<article class="standing reveal st-{k.lower()}"><h3{ed(f"bv:STANDINGS[{i}][1]")}>{n}</h3><p{ed(f"bv:STANDINGS[{i}][2]")}>{d}</p></article>'
+                        for i, (k, n, d) in enumerate(BV.STANDINGS))
     guilds = "".join(f"""<article class="card guild reveal"><div class="pic"><div class="pic-in">{pic(GUILD_IMG[k], strip_tags(n), SIZES_CARD)}</div></div>
-      <div class="body"><div class="anc-head"><span class="ico">{ICONS[k]}</span><div><h3>{n}</h3><p class="sub">{s}</p></div></div><p>{b}</p>
-      <p class="leader"><span class="micro">Leadership</span> {l}</p></div></article>""" for k, n, s, b, l in BV.GUILDS)
+      <div class="body"><div class="anc-head"><span class="ico">{ICONS[k]}</span><div><h3{ed(f"bv:GUILDS[{i}][1]")}>{n}</h3><p class="sub"{ed(f"bv:GUILDS[{i}][2]")}>{s}</p></div></div><p{ed(f"bv:GUILDS[{i}][3]")}>{b}</p>
+      <p class="leader"><span class="micro">Leadership</span> <span{ed(f"bv:GUILDS[{i}][4]")}>{l}</span></p></div></article>""" for i, (k, n, s, b, l) in enumerate(BV.GUILDS))
     gkeys = ["explorers", "slayers", "caretakers", "aetherweavers", "emberguard"]
     gnames = {"explorers": "Explorers", "slayers": "Slayers", "caretakers": "Caretakers", "aetherweavers": "Academy", "emberguard": "Emberguard"}
     rows = "".join(
-        f'<tr><th scope="row"><strong>{n}</strong><span>{b}</span></th>'
+        f'<tr><th scope="row"><strong{ed(f"bv:CLASSES[{i}][0]")}>{n}</strong><span{ed(f"bv:CLASSES[{i}][2]")}>{b}</span></th>'
         + "".join(f'<td class="{"on" if g in gs else "off"}" data-label="{gnames[g]}"><span aria-label="{"open to" if g in gs else "not open to"} {gnames[g]}">{"&#10022;" if g in gs else "&middot;"}</span></td>' for g in gkeys)
-        + "</tr>" for n, gs, b in BV.CLASSES)
+        + "</tr>" for i, (n, gs, b) in enumerate(BV.CLASSES))
     classes = f"""<div class="class-wrap reveal"><table class="classes"><thead><tr><th scope="col">Class</th>{"".join(f'<th scope="col">{gnames[g]}</th>' for g in gkeys)}</tr></thead><tbody>{rows}</tbody></table></div>"""
 
-    def house(prefix, n, motto, body, hooks):
-        mt = f'<p class="motto">&ldquo;{motto}&rdquo;</p>' if motto != "(none recorded)" else '<p class="motto none">No motto recorded</p>'
-        return f'<article class="house reveal"><h4>{prefix} {n}</h4>{mt}<p>{body}</p><p class="good"><span class="micro">Good for</span> {hooks}</p></article>'
-    old = "".join(house("House", *h) for h in BV.OLD_HOUSES)
-    recent = "".join(house("House", *h) for h in BV.RECENT_HOUSES)
-    clans = "".join(house("Clan", *h) for h in BV.DWARVEN_CLANS)
+    def house(var, i, prefix, n, motto, body, hooks):
+        mt = f'<p class="motto">&ldquo;<span{ed(f"bv:{var}[{i}][1]")}>{motto}</span>&rdquo;</p>' if motto != "(none recorded)" else f'<p class="motto none"><span{ed(f"bv:{var}[{i}][1]")}>No motto recorded</span></p>'
+        return f'<article class="house reveal"><h4>{prefix} <span{ed(f"bv:{var}[{i}][0]")}>{n}</span></h4>{mt}<p{ed(f"bv:{var}[{i}][2]")}>{body}</p><p class="good"><span class="micro">Good for</span> <span{ed(f"bv:{var}[{i}][3]")}>{hooks}</span></p></article>'
+    old = "".join(house("OLD_HOUSES", i, "House", *h) for i, h in enumerate(BV.OLD_HOUSES))
+    recent = "".join(house("RECENT_HOUSES", i, "House", *h) for i, h in enumerate(BV.RECENT_HOUSES))
+    clans = "".join(house("DWARVEN_CLANS", i, "Clan", *h) for i, h in enumerate(BV.DWARVEN_CLANS))
 
     era_btns = '<button type="button" data-era-filter="all" aria-pressed="true">All eras</button>' + "".join(
         f'<button type="button" data-era-filter="{k}" aria-pressed="false">{n} <span>{y}</span></button>' for k, n, y in ERAS)
-    tl = "".join(f"""<li class="tl-item reveal" data-era="{e}"><span class="tl-year">{esc(y)}</span><div class="tl-body"><h3>{esc(t)}</h3><p>{esc(d)}</p>{f'<span class="tl-sig">{esc(s)}</span>' if s else ''}</div></li>"""
-                 for e, t, d, s, y in BV.TIMELINE)
+    tl = "".join(f"""<li class="tl-item reveal" data-era="{e}"><span class="tl-year"{ed(f"bv:TIMELINE[{i}][4]")}>{esc(y)}</span><div class="tl-body"><h3{ed(f"bv:TIMELINE[{i}][1]")}>{esc(t)}</h3><p{ed(f"bv:TIMELINE[{i}][2]")}>{esc(d)}</p>{f'<span class="tl-sig"{ed(f"bv:TIMELINE[{i}][3]")}>{esc(s)}</span>' if s else ''}</div></li>"""
+                 for i, (e, t, d, s, y) in enumerate(BV.TIMELINE))
     tomes = "".join(f"""<details class="tome reveal"><summary><span class="micro">{i + 1:02d}</span><span class="tome-t">{t}</span><span class="tome-s">{s}</span></summary>
       <div class="tome-body">{md((WWW_MD / f).read_text(encoding="utf-8"))}</div></details>""" for i, (t, s, f) in enumerate(RESOURCES))
     questions = [("Why did you become a Venturer?", "Duty? Desperation? Curiosity? Debt? Glory? A death wish that hasn't been granted yet?"),
@@ -948,7 +1006,9 @@ figure{margin:0}
 .pic-in{position:relative;width:100%;height:100%;overflow:hidden}
 .pic-in::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1}
 .card .pic img,.pic-in img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.card:hover .pic img,.card:hover .pic-in img,.framed:hover .pic-in img{transform:scale(1.045)}
+img[data-crop]{object-position:var(--fp,50% 50%);transform-origin:var(--fp,50% 50%);transform:scale(var(--fz,1))}
+.card:hover .pic img,.card:hover .pic-in img,.framed:hover .pic-in img{transform:scale(calc(var(--fz,1) * 1.045))}
+body.editing .card:hover .pic img,body.editing .card:hover .pic-in img,body.editing .framed:hover .pic-in img,body.editing .age:hover .age-img img,body.editing .chapter:hover .arch img{transform:scale(var(--fz,1))}
 .card .pic.blank .pic-in{display:grid;place-items:center;color:var(--gold);background:var(--bg-2)}
 .card .pic.blank .rose{position:absolute;inset:12%;opacity:.45}
 .card .pic.blank .initial{font-family:var(--display);font-size:3.2rem;color:var(--gold-hi);position:relative}
@@ -1027,7 +1087,7 @@ dialog#lightbox .lb-cap{text-align:center;color:#eee;font-style:italic;margin:10
 .age-img{position:relative;height:100%;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid var(--gold);border-bottom:0}
 .age-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .age-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 70%,color-mix(in srgb,var(--tint) 80%,transparent))}
-.age:hover .age-img img,.age:focus-visible .age-img img{transform:scale(1.05)}
+.age:hover .age-img img,.age:focus-visible .age-img img{transform:scale(calc(var(--fz,1) * 1.05))}
 .age-num{position:absolute;left:50%;top:26px;translate:-50% 0;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-size:1.15rem;color:#e9cf93;background:rgba(40,38,40,.62);border:1px solid var(--gold-hi);box-shadow:0 0 0 4px rgba(40,38,40,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .age-plaque{background:var(--tint);border:1px solid var(--gold);border-radius:0 0 18px 18px;padding:24px 22px 22px;text-align:center;box-shadow:0 0 0 4px var(--bg),0 0 0 5px rgba(166,139,91,.5);display:flex;flex-direction:column;align-items:center;flex:1}
 .age-plaque .micro{color:var(--gold-hi);margin-bottom:8px}
@@ -1065,7 +1125,7 @@ body.w-brightvale{background:radial-gradient(1200px 700px at 10% -5%,rgba(42,27,
 .chapter{text-decoration:none;color:var(--text);display:block}
 .arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--line)}
 .arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.chapter:hover .arch img{transform:scale(1.06)}
+.chapter:hover .arch img{transform:scale(calc(var(--fz,1) * 1.06))}
 .arch .num{position:absolute;left:50%;top:16%;translate:-50% 0;font-family:var(--display);font-size:1.1rem;color:#f0e2c2;text-shadow:0 2px 10px #000}
 .chapter .plaque{display:block;margin:-26px 8px 0;position:relative;text-align:center;background-color:var(--paper);background-image:__GRAIN__;color:var(--paper-ink);border-radius:12px;padding:11px 10px 10px}
 .chapter .title{display:block;font-family:var(--display);font-size:.98rem}
@@ -1200,7 +1260,7 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .w-old-armis .divider::after{content:"";width:min(420px,70%);height:14px;background:__MEANDER__ repeat-x center;opacity:.8;margin-top:6px}
 .meander{height:14px;background:__MEANDER__ repeat-x center;opacity:.85;margin:22px auto}
 .oa-hero-img{height:clamp(320px,64svh,680px);position:relative;overflow:hidden}
-.oa-hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.oa-hero-img img{width:100%;height:100%;object-fit:cover;--fp:50% 40%}
 .oa-hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(242,233,214,0) 55%,#f2e9d6)}
 .stele{position:relative;margin:calc(-1*clamp(110px,16vw,190px)) auto 0;max-width:1160px;text-align:center;background:#fbf6ea;padding:clamp(34px,5vw,64px) clamp(20px,5vw,64px) clamp(30px,4vw,50px);box-shadow:0 30px 60px -36px rgba(26,35,51,.55),inset 0 0 0 1px rgba(184,134,47,.55),inset 0 0 0 7px #fbf6ea,inset 0 0 0 8px rgba(184,134,47,.45)}
 .stele .sun{position:absolute;width:86px;height:86px;left:50%;top:-43px;translate:-50% 0;color:var(--gold);background:#fbf6ea;border-radius:50%;padding:6px;box-shadow:inset 0 0 0 1px rgba(184,134,47,.5)}
@@ -1232,7 +1292,7 @@ body.w-old-armis{background-color:#f2e9d6;background-image:__MARBLE__,radial-gra
 .w-old-armis .card .sub{color:var(--accent)}
 .w-old-armis .card h3{font-size:1.1rem}
 .w-old-armis .oa-person .pic{aspect-ratio:1}
-.w-old-armis .oa-person .pic img{object-position:50% 25%}
+.w-old-armis .oa-person .pic img{--fp:50% 25%}
 .w-old-armis .atlas{box-shadow:inset 0 0 0 1px rgba(184,134,47,.5),0 30px 60px -40px rgba(26,35,51,.6);padding:10px;background:#fbf6ea}
 .w-old-armis .atlas img{border-radius:2px}
 .w-old-armis .atlas figcaption{left:10px;right:10px;bottom:10px}
@@ -1395,6 +1455,10 @@ def write_css():
 
 
 def main():
+    load_focus()
+    importlib.reload(BV)
+    importlib.reload(OA)
+    importlib.reload(SC)
     print("Resizing art...")
     build_images()
     write_css()

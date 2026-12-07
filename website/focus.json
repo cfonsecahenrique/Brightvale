@@ -1,0 +1,215 @@
+{
+  "bv_academy": {
+    "pos": "49.2% 61.1%"
+  },
+  "bv_aeldenbarrow": {
+    "pos": "60.6% 41%"
+  },
+  "bv_anc_dwarvenkind": {
+    "pos": "47.5% 50%"
+  },
+  "bv_anc_halflings": {
+    "pos": "77.6% 47.8%"
+  },
+  "bv_anc_humankind": {
+    "pos": "76.8% 47.4%"
+  },
+  "bv_anc_infernis": {
+    "pos": "66.7% 48.7%"
+  },
+  "bv_anc_orcenfolk": {
+    "pos": "69.8% 48.5%"
+  },
+  "bv_aurore": {
+    "pos": "36.6% 40.1%"
+  },
+  "bv_emberfort": {
+    "pos": "60% 0%"
+  },
+  "bv_emberguard": {
+    "pos": "52.8% 27.8%"
+  },
+  "bv_explorers": {
+    "pos": "45.5% 62.5%"
+  },
+  "bv_hearthlands": {
+    "pos": "63.1% 27.1%"
+  },
+  "bv_hvergi": {
+    "pos": "45% 37%"
+  },
+  "bv_m1": {
+    "pos": "41.6% 4.5%"
+  },
+  "bv_m2": {
+    "pos": "42.4% 24.9%"
+  },
+  "bv_m3": {
+    "pos": "57.1% 26%"
+  },
+  "bv_m4": {
+    "pos": "63% 44.1%"
+  },
+  "bv_m5": {
+    "pos": "72.3% 44.4%"
+  },
+  "bv_villages": {
+    "pos": "0% 48.2%"
+  },
+  "oa_adamantis": {
+    "pos": "51.1% 41.9%"
+  },
+  "oa_aelunos": {
+    "pos": "76.4% 51.5%"
+  },
+  "oa_aldar_ruins": {
+    "pos": "0% 0%"
+  },
+  "oa_aldari": {
+    "pos": "63.6% 14.5%"
+  },
+  "oa_anhiseret_land": {
+    "pos": "100% 42.7%"
+  },
+  "oa_anhiseret_people": {
+    "pos": "100% 21.6%"
+  },
+  "oa_arakses": {
+    "pos": "0% 13.7%"
+  },
+  "oa_armis_caen": {
+    "pos": "0% 51.2%"
+  },
+  "oa_asharhadae": {
+    "pos": "60.5% 40%"
+  },
+  "oa_athregal": {
+    "pos": "48.5% 83.8%"
+  },
+  "oa_atir": {
+    "pos": "0% 20.7%"
+  },
+  "oa_bv_anc_halflings": {
+    "pos": "95.2% 25.3%"
+  },
+  "oa_bv_anc_orcenfolk": {
+    "pos": "77.8% 23.6%"
+  },
+  "oa_elves": {
+    "pos": "100% 23.9%"
+  },
+  "oa_ezaro": {
+    "pos": "0% 19.5%"
+  },
+  "oa_god_aelun": {
+    "pos": "63% 0%"
+  },
+  "oa_god_aetheon": {
+    "pos": "52.7% 0%"
+  },
+  "oa_god_elenne": {
+    "pos": "40.8% 0%"
+  },
+  "oa_god_kerdous": {
+    "pos": "45.7% 0%"
+  },
+  "oa_god_korax": {
+    "pos": "40.2% 0%"
+  },
+  "oa_god_kothar": {
+    "pos": "53.3% 0%"
+  },
+  "oa_god_kythera": {
+    "pos": "48.9% 19.1%"
+  },
+  "oa_god_setharis": {
+    "pos": "45.1% 0%"
+  },
+  "oa_god_terra": {
+    "pos": "52.2% 0%"
+  },
+  "oa_god_thespis": {
+    "pos": "55.4% 36.4%"
+  },
+  "oa_himilkos": {
+    "pos": "34.1% 28%"
+  },
+  "oa_hiraks": {
+    "pos": "27.9% 63.9%"
+  },
+  "oa_lissipos": {
+    "pos": "47.8% 61.6%"
+  },
+  "oa_lyx": {
+    "pos": "90% 0%"
+  },
+  "oa_old_forest": {
+    "pos": "0% 29.5%"
+  },
+  "oa_orierba": {
+    "pos": "87.7% 46.1%"
+  },
+  "oa_orierba_river": {
+    "pos": "0% 46.9%"
+  },
+  "oa_pattis": {
+    "pos": "56.8% 6.8%"
+  },
+  "oa_saidz": {
+    "pos": "0% 29.2%"
+  },
+  "oa_seretis": {
+    "pos": "78.1% 50.8%"
+  },
+  "oa_telmutos": {
+    "pos": "0% 41.9%"
+  },
+  "oa_temples": {
+    "pos": "64.5% 0%"
+  },
+  "oa_thespis": {
+    "pos": "44.6% 44.2%"
+  },
+  "oa_triverium": {
+    "pos": "70.1% 7.5%"
+  },
+  "oa_wallgant": {
+    "pos": "52.8% 21.4%"
+  },
+  "oa_warchief": {
+    "pos": "42.1% 72.8%"
+  },
+  "oa_xol": {
+    "pos": "41.2% 0%"
+  },
+  "oa_yaviks": {
+    "pos": "0% 33%"
+  },
+  "oa_zergas": {
+    "pos": "50% 19.9%"
+  },
+  "sc_ezaro": {
+    "pos": "44.4% 35.1%"
+  },
+  "sc_himilkos": {
+    "pos": "52.9% 48.4%"
+  },
+  "sc_lissipos": {
+    "pos": "34.8% 50.3%"
+  },
+  "sc_lyx": {
+    "pos": "84.3% 44.2%"
+  },
+  "sc_mountains": {
+    "pos": "65.7% 49.7%"
+  },
+  "sc_pass": {
+    "pos": "54.5% 50%"
+  },
+  "sc_thornfield": {
+    "pos": "0% 21.1%"
+  },
+  "sc_woods": {
+    "pos": "77% 65.5%"
+  }
+}
