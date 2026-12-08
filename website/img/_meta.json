@@ -72,25 +72,26 @@
   "h": 540
  },
  "oa_armis_caen": {
-  "src": "Assets/images/Old Armis.webp",
-  "mtime": 1790091699.3013995,
+  "src": "Assets/ui/library/web/oa_armis_caen.jpg",
+  "mtime": 1796673448.445289,
   "ws": [
    480,
    960,
-   1480
+   1600
   ],
-  "w": 1480,
-  "h": 1062
+  "w": 1600,
+  "h": 893
  },
  "oa_pattis": {
-  "src": "Assets/ui/library/old-armis/pattis.jpg",
-  "mtime": 1795774503.83843,
+  "src": "Assets/ui/library/web/oa_pattis.jpg",
+  "mtime": 1796678121.1557207,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 540
+  "w": 1600,
+  "h": 1194
  },
  "oa_himilkos": {
   "src": "Assets/ui/library/old-armis/Himilkos.jpg",
@@ -144,14 +145,15 @@
   "h": 1194
  },
  "oa_athregal": {
-  "src": "Assets/ui/library/old-armis/athregalian town.jpg",
-  "mtime": 1795774503.8278656,
+  "src": "Assets/ui/library/web/oa_athregal.jpg",
+  "mtime": 1796684954.3585622,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 1431
+  "w": 1600,
+  "h": 1200
  },
  "oa_ziramat": {
   "src": "Assets/ui/library/old-armis/Ziramatian city.jpg",
@@ -290,14 +292,15 @@
   "h": 383
  },
  "oa_warchief": {
-  "src": "Assets/ui/library/shattered-crown/Athregalian cities.jpg",
-  "mtime": 1795774503.8680859,
+  "src": "Assets/ui/library/web/oa_warchief.jpg",
+  "mtime": 1796684954.17127,
   "ws": [
    480,
-   960
+   960,
+   1600
   ],
-  "w": 960,
-  "h": 587
+  "w": 1600,
+  "h": 1200
  },
  "oa_forum": {
   "src": "Assets/ui/library/old-armis/old armis center.jpg",
@@ -603,67 +606,70 @@
   "h": 896
  },
  "oa_asharhadae": {
-  "src": "Assets/ui/library/old-armis/ziramatian mountains.jpg",
-  "mtime": 1795774503.8635256,
+  "src": "Assets/ui/library/web/oa_asharhadae.jpg",
+  "mtime": 1796684953.7894144,
   "ws": [
    480,
-   750
+   960,
+   1600
   ],
-  "w": 750,
-  "h": 1000
+  "w": 1600,
+  "h": 1200
  },
  "oa_elikrys": {
-  "src": "Assets/ui/library/old-armis/ziramatian cities 3.jpg",
-  "mtime": 1795774503.8615203,
+  "src": "Assets/ui/library/web/oa_elikrys.jpg",
+  "mtime": 1796684953.6109557,
   "ws": [
    480,
-   736
+   960,
+   1600
   ],
-  "w": 736,
-  "h": 414
+  "w": 1600,
+  "h": 1200
  },
  "oa_hiraks": {
-  "src": "Assets/ui/library/old-armis/ziramatian cities.jpg",
-  "mtime": 1795774503.8615203,
+  "src": "Assets/ui/library/web/oa_hiraks.jpg",
+  "mtime": 1796684953.4135091,
   "ws": [
    480,
-   736
+   960,
+   1600
   ],
-  "w": 736,
-  "h": 1308
+  "w": 1600,
+  "h": 1200
  },
  "oa_arakses": {
-  "src": "Assets/ui/library/old-armis/ziramat 3.jpg",
-  "mtime": 1795774503.8549395,
+  "src": "Assets/ui/library/web/oa_arakses.jpg",
+  "mtime": 1796684953.2303448,
   "ws": [
    480,
    960,
-   1199
+   1600
   ],
-  "w": 1199,
-  "h": 678
+  "w": 1600,
+  "h": 1200
  },
  "oa_yaviks": {
-  "src": "Assets/ui/library/old-armis/Ziramatian city.jpg",
-  "mtime": 1795774503.8163898,
+  "src": "Assets/ui/library/web/oa_yaviks.jpg",
+  "mtime": 1796684953.97639,
   "ws": [
    480,
    960,
-   1408
+   1600
   ],
-  "w": 1408,
-  "h": 768
+  "w": 1600,
+  "h": 1200
  },
  "oa_eldion": {
-  "src": "Assets/ui/library/old-armis/Eldion.webp",
-  "mtime": 1796552463.5306244,
+  "src": "Assets/ui/library/web/oa_eldion.jpg",
+  "mtime": 1796686089.1968899,
   "ws": [
    480,
    960,
-   1000
+   1600
   ],
-  "w": 1000,
-  "h": 557
+  "w": 1600,
+  "h": 1200
  },
  "oa_medessos": {
   "src": "Assets/ui/library/old-armis/halfling village.jpg",

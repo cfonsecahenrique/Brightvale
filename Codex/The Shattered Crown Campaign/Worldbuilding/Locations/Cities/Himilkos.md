@@ -11,7 +11,7 @@ ruler: A council of archivist-priests and elected magistrates
 
 Himilkos stands inland on the **Messenios Peninsula**, where the **Eas River**, descending from **[[Eldion]]** and the old Elven forests, meets the **Setharion**, which runs down from the **Erebos Mountains**. Named for **[[Setharis]]**, patron of wisdom and writing, the Setharion joins the Eas beneath the city. Himilkos was one of the first four city-states of the Messenian League and remains the world's great city of archives, scholarship, and the spoken truth.
 
-By the **Apex Wars (5600–5950 AF)**, the old imperial chronology counts Himilkos among the free cities whose loyalties shape the war between Pattis and the Aldari Realm. The city's exact allegiance in that conflict remains open. See [[Timeline (Armis)]] and [[Apostasy]].
+In **5107 AF** (*The Shattered Crown* campaign present), Himilkos is counted among the old free cities whose loyalties shape the brewing cold war between Pattis and the young Aldari Realm — a contest that will carry all the way into the **Apex Wars (5600–5950 AF)**. The city's exact allegiance remains open. See [[Timeline (Armis)]] and [[Apostasy]].
 
 ## The City at the Meeting of Rivers
 
@@ -35,7 +35,7 @@ Archivist-priests and elected magistrates share civic authority. Scribes, teache
 
 The city's height and mist can make it seem remote, even as its archives reach into every court. Its deep stacks are not fully catalogued; some texts predate the Awakening, and even the priests cannot say what lies in every sealed chamber. The river bridges are busy by day, but at dawn the fog can erase the far bank and leave the great halls apparently suspended above a blank, soundless gulf.
 
-Himilkos survives the end of the Armisian Empire as an old free city, and in the Apex Wars both successor powers have reason to court it. Its library can authenticate a claim, expose a lie, or preserve knowledge neither side wants remembered. Whether the city sides with Pattis, the Aldari Realm, or itself is a question for the campaign.
+Himilkos survives the end of the Armisian Empire as an old free city, and in **5107 AF** both successor powers have every reason to court it through envoys and quiet politics. Its library can authenticate a claim, expose a lie, or preserve knowledge neither side wants remembered. Whether the city sides with Pattis, the Aldari Realm, or itself is a question for the campaign.
 
 ## Hooks (GM)
 

@@ -11,6 +11,6 @@ A third campaign setting in the world of **Old Armis**, set after the Armisian E
 - `Worldbuilding/` — campaign setting overview and shared historical context.
 - `Quests/The Shattered Crown/` — the existing quest arc, moved here from Old Armis.
 
-The campaign uses the Old Armis **AF (After Founding)** calendar. Its working era is the **Apex Wars (5600–5950 AF)**, after the Sundering (5000–5001 AF) and before the Apostasy. The exact opening year is still to be placed. See [[Timeline (Armis)]].
+The campaign uses the Old Armis **AF (After Founding)** calendar and opens in **5107 AF** — 107 years after the Sack of Armis–Caen (**5000 AF**), early in the **Cold Centuries (5001–5600 AF)**. The Aldari Realm at Ezaro is still young, and the cold war with Pattis is brewing through international politics. See [[Timeline (Armis)]].
 
 Campaign notes use Obsidian wikilinks. Shared historical notes remain in `Old Armis Campaign/Worldbuilding/` and are linked from this campaign rather than duplicated.

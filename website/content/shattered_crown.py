@@ -1,18 +1,18 @@
 """The Shattered Crown page content (player-facing).
 
-Written from inside the Aldari Realm: what a frontier villager or a well-read traveller
-could know. No GM notes, no secrets of the Crown, nothing about what the age is heading
-toward. The campaign year is still open, so history is told in relative time.
+Written from inside the Aldari Realm in 5107 AF (107 years after the Sack of Armis-Caen):
+what a frontier villager or a well-read traveller could know. No GM notes, no secrets of
+the Crown, nothing about what the age is heading toward.
 Edit freely; build.py reads it. Strings may contain simple inline HTML.
 """
 
 NAME = "The Shattered Crown"
 TITLE = "The Shattered Crown"
-KICKER = "The Aldari Realm"
+KICKER = "The Aldari Realm &middot; 5107 AF"
 TAGLINE = "The Empire is gone. On the northern frontier, a broken circlet remembers who should rule."
 
 PREMISE = [
-    "The Armisian Empire is gone. Centuries ago the Aldari rose, sacked its capital, and took back their homeland, raising their own realm in the stones of the old imperial city of <strong>Ezaro</strong>. But the old imperial world has not settled into peace. Across the lands the Empire once held, loyalties are shifting and old claims are being remembered, and far across the sea <strong>Pattis</strong> still calls itself the Empire's only rightful heir.",
+    "The Armisian Empire is gone. A century ago the Aldari rose, sacked its capital, and took back their homeland, raising their own realm in the stones of the old imperial city of <strong>Ezaro</strong>. The realm is still young, and the old imperial world has not settled into peace. Across the lands the Empire once held, loyalties are shifting and old claims are being remembered, while far across the sea <strong>Pattis</strong> still calls itself the Empire's only rightful heir, feeding a cold rivalry through envoys, treaties, and contested free cities.",
     "On the northern frontier, the quiet village of <strong>Thornfield</strong> is pulled into a struggle over a lost crown. What begins with a raid and a missing child leads through the <strong>Whispering Woods</strong>, the ruins of the <strong>Old King's keep</strong>, and the story of a broken circlet whose pieces were meant to stay lost.",
     "This is a story about ordinary people caught in the wake of empire: who deserves loyalty, what a kingdom owes its people, and whether an old symbol can unite a land without consuming it.",
 ]
@@ -71,10 +71,10 @@ HISTORY = [
      "At Wulfsgard, Hazi Winter Falcon refused the Empire's recall and broke its skyship assault. While the Empire tore itself apart in its own civil war, Aldari armies and the Winter Horde came down from the plateau and sacked Armis&ndash;Caen."),
     ("VIII", "The Founding of the Realm",
      "The Aldari took Ezaro and made it their capital. Pattis, across the sea, declared itself the Empire's only legitimate heir, and has never withdrawn the claim."),
-    ("IX", "The Cold Centuries",
-     "Six centuries of wary growth followed, the Aldari Realm on one side and Pattis on the other. There were proxy wars over distant shores and the odd full war of little import, but never the great one."),
-    ("X", "Now",
-     "The old peace is wearing thin. The free cities are being asked to choose, old claims are being dusted off, and on the northern frontier the story of the Old King's crown is about to matter again."),
+    ("IX", "The Young Realm",
+     "A century of wary rebuilding has followed, the Aldari Realm in Ezaro on one side and Pattis across the sea on the other. Neither power is ready for open war; instead, both court the old free cities and measure each other through envoys, trade, and quiet pressure."),
+    ("X", "Now &middot; 5107 AF",
+     "A hundred and seven years after the Sack of Armis&ndash;Caen, the cold war with Pattis is still brewing through international politics. The free cities are being asked to choose, old claims are being dusted off, and on the northern frontier the story of the Old King's crown is about to matter again."),
 ]
 
 FAITH_INTRO = "The Aldari keep no marble temples. Their faith is practised in grove sanctuaries, spoken in verse, and kept by clan-mothers who hold the old ways."

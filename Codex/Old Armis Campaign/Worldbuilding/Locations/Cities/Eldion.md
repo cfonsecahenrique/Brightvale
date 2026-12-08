@@ -2,20 +2,32 @@
 
 The **oldest of the Elven barrow-towns** — a settlement of the elder people
 that was ancient before the [[The Armisian Empire|Armisian Empire]] was founded, set in the greener
-north-eastern reaches where the Elves remain most numerous. Once a seat of the
-elder civilisation that raised cities and walked the threshold of the Fae,
-Eldion is now a small place: quieter, poorer, and far smaller than Venagillium,
-the Elven city downriver that chose a different path.
+north-eastern reaches where the Elves remain most numerous. Eldion rises on a
+**walled island at the centre of a still, circular Elven-holy lake**, joined to
+the wooded mainland by a **single slender, curving stone causeway** — a
+deliberate water-threshold separating the elder sanctuary from the younger
+world. Once a seat of the elder civilisation that raised cities and walked the
+threshold of the Fae, Eldion is now a small place: quieter, poorer, and far
+smaller than Venagillium, the Elven city downriver that chose a different path.
 
-## A Town Built on Graves
+## The Holy Lake and the Barrows
+
+The circular lake around Eldion is itself sacred — mirror-clear alpine water
+held in a basin of forested hills beneath distant snow-capped peaks, sacred to
+**[[_Elven Faith and the Fae#Danu — The Deep Current|Danu]]** and treated by the
+druids as a natural threshold between the waking world and the Otherworld. A
+single curving stone causeway carries travellers from the shore to the low
+stone walls and slender central spire of the island-town; no imperial ferry or
+harbour-work is permitted on the sacred water.
 
 Eldion is named for its barrows — the turf-mounded tombs of the elder dead,
-which ring the town and rise among its houses, tended by druids who keep rites
-older than any Armisian god. To the Elves of Eldion the barrows are not relics
-but neighbours: the boundary between the living town and its honoured dead is
+which ring the wooded lake-shores, crown the hills above the water, and rise
+among the island's oldest terraces, tended by druids who keep rites older than
+any Armisian god. To the Elves of Eldion the barrows are not relics but
+neighbours: the boundary between the living town and its honoured dead is
 deliberately thin, and at the right seasons it thins further. The standing
-stones on the high ground above the town still mark the turnings of the year,
-and the Faewilds are said to touch the world here more easily than almost
+stones on the high ground overlooking the lake still mark the turnings of the
+year, and the Faewilds are said to touch the world here more easily than almost
 anywhere in the Empire.
 
 ## The Old Way, Held

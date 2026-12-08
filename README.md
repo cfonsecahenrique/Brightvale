@@ -7,7 +7,7 @@ Welcome to the **Brightvale** lore repository, an expansive chronicling of a wor
 
 - **[[Codex/Brightvale Campaign/Worldbuilding/Overview|Brightvale]]** — the post-apocalyptic valley after the Apostasy.
 - **[[Codex/Old Armis Campaign/Worldbuilding/Overview|Old Armis]]** — the Armisian Empire during its golden age.
-- **[[Codex/The Shattered Crown Campaign/Worldbuilding/Overview|The Shattered Crown]]** — the Aldari Realm in the Century of Blood, after the Empire's fall.
+- **[[Codex/The Shattered Crown Campaign/Worldbuilding/Overview|The Shattered Crown]]** — the young Aldari Realm in 5107 AF, a century after the Empire's fall.
 
 ---
 

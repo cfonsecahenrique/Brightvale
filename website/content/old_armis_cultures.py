@@ -229,8 +229,8 @@ CULTURES = [
         "locations_cap": "standing stones, forest forges, and the high green north",
         "groups": [
             (None, None, None, [
-                ("oa_eldion", "Eldion", "The oldest barrow-town",
-                 "Ancient before the Empire was founded, ringed by the turf-mounded tombs of the elder dead and watched by standing stones that still mark the turning of the year. Where others assimilated, Eldion endured: its people keep the old tongue, the druidic faith, the blue woad marks and the living bond with the Fae, and the Faewilds are said to touch the world here more easily than almost anywhere. It pays its taxes and keeps the imperial peace, and otherwise turns its back on the younger world."),
+                ("oa_eldion", "Eldion", "The holy lake-isle",
+                 "Ancient before the Empire was founded, rising on a quiet walled island at the centre of a circular Elven-holy lake, linked to the wooded shore by a single slender curving causeway and ringed across the surrounding hills by turf-mounded barrows and standing stones. Where others assimilated, Eldion endured: its people keep the old tongue, the druidic faith, the blue woad marks and the living bond with the Fae, and the Faewilds are said to touch the world here more easily than almost anywhere. It pays its taxes and keeps the imperial peace, and otherwise turns its back on the younger world."),
                 ("oa_venagillium", "Venagillium", "The Empire's forge",
                  "An ancient Elven city that took the Empire's hand: its harbor edges follow Armisian models and its nobles speak court Armisian. The Senate made Kothar, god of fine craft, its patron for the city's famous Elven craftsmanship, and built his Forgehall over the oldest smithing pits; the city's Elves, who had never heard of him, pay it its dues and little else. Much of the fleet's ironwork is made here, under a permanent haze of smoke."),
                 ("oa_medessos", "Medessos", "A Halfling vale",

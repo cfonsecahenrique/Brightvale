@@ -2,7 +2,7 @@
 
 **Ezaro** stands at the mouth of the **River Kytherion**, where the Aldari highlands descend to the Central Sea. Once one of the four founding cities of the **Messenian League** and the Armisian Empire's city of Aetherweaving, it became the Aldari capital in **5001 AF**, after the sack of Armis-Caen. Its stonework still bears the imperial age; its crown, rites, and daily life belong to the Aldari Realm.
 
-In the Apex Wars (**5600–5950 AF**), Ezaro is one of the two successor powers at the heart of the world's final war: the capital of the Aldari Realm, facing Pattis across a conflict between the gods and the mortal bid for divinity. See [[Timeline (Armis)]] and [[Apostasy]].
+In **5107 AF** (*The Shattered Crown* campaign present), Ezaro is the still-young capital of the Aldari Realm, locked in a brewing political cold war with Pattis over trade, envoys, and the old free cities. Centuries later, in the Apex Wars (**5600–5950 AF**), it will stand as one of the two successor powers at the heart of the world's final war. See [[Timeline (Armis)]] and [[Apostasy]].
 
 ## The City at the River Mouth
 
@@ -32,7 +32,7 @@ Ezaro's people include old Ezarian families, Aldari officials and nobles, Eldamo
 
 ## Hooks (GM)
 
-- Ezaro resents Pattis's claim to the League and the Awakening, even as the two successor empires face one another in the Apex Wars.
+- Ezaro resents Pattis's claim to the League and the Awakening, even as the two successor powers circle one another through diplomacy and proxy politics.
 - The temple foundations predate both the League and the oldest surviving city records. Something beneath them still answers the Kytherion.
 - A ship arriving at the river mouth during a storm finds the channel lit from below, though no Aetherweaver admits to working it.
 - Ezaro stands with the Aldari Realm in the war for the gods. Its citadels, Weave-works, and ancient faith make it both sanctuary and fortress.

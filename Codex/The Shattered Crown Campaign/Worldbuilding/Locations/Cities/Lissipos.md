@@ -13,7 +13,7 @@ Lissipos is a populous, close-knit coastal city on the southeastern shore of the
 
 > **Origins (GM).** Lissipos began as **Elissipolis**, founded on the cliffs by the survivors of **Krea** after [[The Great Eruption]] (c. 1450 AF), and named for **Elissa**, the demigod daughter of Merene who led them there. The name wore down to **Elissipos**, and then to **Lissipos**.
 
-The city’s fate and allegiance after the Armisian collapse have not yet been established. In the Apex Wars (**5600–5950 AF**), its harbor, priesthood, and records could matter to both successor powers. This entry leaves its political alignment open.
+The city’s fate and allegiance after the Armisian collapse have not yet been established. In **5107 AF** (*The Shattered Crown*), as the cold war between Ezaro and Pattis brews through international politics, its harbor, priesthood, and records could matter to both successor powers. This entry leaves its political alignment open.
 
 ## The City Above the Water
 
