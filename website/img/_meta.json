@@ -1407,6 +1407,28 @@
   "w": 960,
   "h": 1192
  },
+ "oa_god_halla": {
+  "src": "Assets/ui/library/web/oa_god_halla.jpg",
+  "mtime": 1796777026.8328383,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
+ },
+ "oa_god_hrimvald": {
+  "src": "Assets/ui/library/web/oa_god_hrimvald.jpg",
+  "mtime": 1796777027.043558,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
+ },
  "oa_god_kerdous": {
   "src": "Assets/ui/library/web/oa_god_kerdous.jpg",
   "mtime": 1796514166.878374,
@@ -1447,6 +1469,28 @@
   "w": 960,
   "h": 1192
  },
+ "oa_god_ragna": {
+  "src": "Assets/ui/library/web/oa_god_ragna.jpg",
+  "mtime": 1796777026.6302826,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
+ },
+ "oa_god_rundal": {
+  "src": "Assets/ui/library/web/oa_god_rundal.jpg",
+  "mtime": 1796810898.9464834,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
+ },
  "oa_god_setharis": {
   "src": "Assets/ui/library/web/oa_god_setharis.jpg",
   "mtime": 1796514166.7036285,
@@ -1456,6 +1500,17 @@
   ],
   "w": 960,
   "h": 1192
+ },
+ "oa_god_skallagrim": {
+  "src": "Assets/ui/library/web/oa_god_skallagrim.jpg",
+  "mtime": 1796810899.6166883,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
  },
  "oa_god_terra": {
   "src": "Assets/ui/library/web/oa_god_terra.jpg",
@@ -1486,6 +1541,28 @@
   ],
   "w": 960,
   "h": 1192
+ },
+ "oa_god_tjaldisilverbeard": {
+  "src": "Assets/ui/library/web/oa_god_tjaldisilverbeard.jpg",
+  "mtime": 1796772953.1106205,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
+ },
+ "oa_god_vlaki": {
+  "src": "Assets/ui/library/web/oa_god_vlaki.jpg",
+  "mtime": 1796810899.2733452,
+  "ws": [
+   480,
+   960,
+   1500
+  ],
+  "w": 1500,
+  "h": 2000
  },
  "oa_halflings": {
   "src": "Assets/ui/library/web/oa_halflings.jpg",

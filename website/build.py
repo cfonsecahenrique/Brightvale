@@ -1786,6 +1786,7 @@ body.w-shattered-crown{font-weight:400}
 .w-shattered-crown .foot{border-top-color:rgba(188,129,51,.3)}
 .w-old-armis .god-pic{margin:0 0 16px;aspect-ratio:4/5}.w-old-armis .god.great .god-pic{margin:0 0 18px}.god-pic img{width:100%;height:100%;object-fit:cover}
 .w-old-armis .ten .god-pic{margin:0 0 14px;aspect-ratio:1}
+.w-old-armis.c-athregal .god-pic,.w-old-armis.c-athregal .ten .god-pic{aspect-ratio:3/4}
 .faction-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:clamp(26px,4vw,40px) 0 0}
 .faction-nav a{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:9px 14px 8px;background:#fbf6ea}
 .faction-nav a:hover{background:var(--accent);color:#fff}
